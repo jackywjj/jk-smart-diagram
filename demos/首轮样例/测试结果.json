@@ -1,0 +1,93 @@
+{
+  "browser": "158.0.8127.108",
+  "output": [
+    {
+      "folder": "01-教程步骤图",
+      "width": 1600,
+      "height": 1080,
+      "editable_text": 26,
+      "svg_sha256": "ca995c5e9117557addcae301024c16ab429abdc055273ed6d7e8d4815bbe83eb",
+      "viewport_overflow": 0,
+      "page_errors": 0,
+      "png_sha256": "5309402ce2317caba4d377c35cde2e8c412bf11f7ff87db20b7af289e8069e28"
+    },
+    {
+      "folder": "02-课程板书图",
+      "width": 1600,
+      "height": 960,
+      "editable_text": 23,
+      "svg_sha256": "7df27fc568efbfc07faf50fa7963f1bb5f9c4b7b6ad30e47b5dbe8123feb1621",
+      "viewport_overflow": 0,
+      "page_errors": 0,
+      "png_sha256": "1d52581773d0645b3544d6bbc4bd6ab23886072f4051b89bd8ffefe296c404a8"
+    },
+    {
+      "folder": "03-结构剖面与工作原理图",
+      "width": 1680,
+      "height": 1120,
+      "editable_text": 32,
+      "svg_sha256": "6a2c863bb440b3527e8eba66156f58a5f3c12c20461a307db9bd0c2d358beda5",
+      "viewport_overflow": 0,
+      "page_errors": 0,
+      "png_sha256": "1c910c71b4dc317b901d7be46b3fb18cf0bb5eba51068f528a6a469f1a39a912"
+    }
+  ],
+  "geometry": {
+    "geometry_sources": 4,
+    "guide_axes_y_mm": [
+      -21,
+      21
+    ],
+    "travel_extremes_mm": [
+      83,
+      179
+    ],
+    "lead_mm": 4,
+    "movement_tests_mm": [
+      8,
+      -4
+    ]
+  },
+  "tutorial": {
+    "browser": "158.0.8127.108",
+    "initial": 202,
+    "filtered": 150,
+    "selected": 1,
+    "parallel_branches": 3,
+    "waits_at": 4,
+    "workflow_nodes": 7,
+    "recovery": "pass",
+    "page_errors": 0
+  },
+  "http": [
+    {
+      "case": "initial",
+      "request_etag": null,
+      "response_status": 200,
+      "etag": "\"v1\"",
+      "response_body": "resource v1"
+    },
+    {
+      "case": "matching",
+      "request_etag": "\"v1\"",
+      "response_status": 304,
+      "etag": "\"v1\"",
+      "response_body": ""
+    },
+    {
+      "case": "changed",
+      "request_etag": "\"v1\"",
+      "response_status": 200,
+      "etag": "\"v2\"",
+      "response_body": "resource v2"
+    },
+    {
+      "case": "weak-comparison",
+      "request_etag": "\"v1\"",
+      "response_status": 304,
+      "etag": "W/\"v1\"",
+      "response_body": ""
+    }
+  ],
+  "python": "3.11.15"
+}

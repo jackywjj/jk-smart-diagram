@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960" role="img" aria-labelledby="art-title art-desc">
+<title id="art-title">ETag 条件请求 课程板书</title>
+<desc id="art-desc">先保存初次GET的正文与ETag，之后发出条件GET。当前ETag匹配返回304无正文，失配返回200和新正文。</desc>
+<defs>
+<marker id="arr-teal" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#176650"/></marker>
+<marker id="arr-aqua" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#86ecce"/></marker>
+<marker id="arr-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#ffd186"/></marker>
+<marker id="arr-blue" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#275e81"/></marker>
+<marker id="arr-navy" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#243b52"/></marker>
+<pattern id="steel" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e4edf5"/><path d="M 0 0 V 12" stroke="#88a6bf" stroke-width="2"/></pattern>
+<pattern id="cut-base" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e8edf1"/><path d="M 0 0 V 12" stroke="#9babb8" stroke-width="2"/></pattern>
+<pattern id="nut" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#eff7ed"/><path d="M 0 0 V 12" stroke="#83aa8c" stroke-width="2"/></pattern>
+<pattern id="slider" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e4f3f9"/><path d="M 0 0 V 12" stroke="#8bb9cb" stroke-width="2"/></pattern>
+</defs><g font-family="'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<rect x="0" y="0" width="1600" height="960" rx="0" fill="#142431" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1600" height="8" rx="0" fill="#86ecce" stroke="none" stroke-width="1" />
+<text x="72" y="58" fill="#86ecce" font-size="22" font-weight="700" text-anchor="start">课程板书  /  HTTP 缓存验证</text>
+<text x="72" y="135" fill="#f1f8fc" font-size="56" font-weight="740" text-anchor="start">ETag 对得上，为什么返回 304？</text>
+<text x="74" y="184" fill="#b6ccda" font-size="23" font-weight="500" text-anchor="start">学习目标  ·  给定请求中的标签和服务端当前标签，判断状态码、正文和缓存后续动作。</text>
+<g id="initial-get">
+<rect x="72" y="220" width="1456" height="125" rx="12" fill="#1d3343" stroke="#3d5869" stroke-width="1" />
+<text x="99" y="263" fill="#86ecce" font-size="24" font-weight="700" text-anchor="start">01  首次获取</text>
+<text x="104" y="310" fill="#f1f8fc" font-size="26" font-weight="650" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">GET</text>
+<path d="M 254 300 L 425 300" fill="none" stroke="#86ecce" stroke-width="3" marker-end="url(#arr-aqua)"/>
+<text x="462" y="309" fill="#f1f8fc" font-size="25" font-weight="600" text-anchor="start">200 OK   ETag: &quot;v1&quot;   + 正文</text>
+<text x="1456" y="309" fill="#b6ccda" font-size="23" font-weight="550" text-anchor="end">客户端缓存正文和标签</text>
+</g>
+<g id="conditional-get">
+<text x="72" y="399" fill="#86ecce" font-size="24" font-weight="700" text-anchor="start">02  重新验证</text>
+<text x="280" y="398" fill="#f1f8fc" font-size="28" font-weight="650" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">GET   If-None-Match: &quot;v1&quot;</text>
+<path d="M 754 391 L 1040 391" fill="none" stroke="#86ecce" stroke-width="3" marker-end="url(#arr-aqua)"/>
+<text x="1069" y="399" fill="#b6ccda" font-size="24" font-weight="600" text-anchor="start">服务端比较当前 ETag</text>
+<path d="M 800 419 V 437 H 420 V 466" fill="none" stroke="#86ecce" stroke-width="3" marker-end="url(#arr-aqua)"/>
+<path d="M 800 437 H 1177 V 466" fill="none" stroke="#ffd186" stroke-width="3" marker-end="url(#arr-amber)"/>
+</g>
+<g id="match-304">
+<rect x="72" y="474" width="700" height="245" rx="13" fill="#1d3343" stroke="#405768" stroke-width="1" />
+<rect x="72" y="474" width="700" height="5" rx="2" fill="#86ecce" stroke="none" stroke-width="1" />
+<text x="96" y="523" fill="#b6ccda" font-size="23" font-weight="620" text-anchor="start">当前 ETag = &quot;v1&quot;  ·  匹配</text>
+<text x="96" y="617" fill="#86ecce" font-size="77" font-weight="740" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">304</text>
+<text x="312" y="581" fill="#f1f8fc" font-size="29" font-weight="700" text-anchor="start">响应没有正文</text>
+<text x="312" y="630" fill="#b6ccda" font-size="22" font-weight="500" text-anchor="start">客户端复用已缓存的 v1 正文</text>
+</g>
+<g id="changed-200">
+<rect x="828" y="474" width="700" height="245" rx="13" fill="#1d3343" stroke="#405768" stroke-width="1" />
+<rect x="828" y="474" width="700" height="5" rx="2" fill="#ffd186" stroke="none" stroke-width="1" />
+<text x="852" y="523" fill="#b6ccda" font-size="23" font-weight="620" text-anchor="start">当前 ETag = &quot;v2&quot;  ·  不匹配</text>
+<text x="852" y="617" fill="#ffd186" font-size="77" font-weight="740" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">200</text>
+<text x="1068" y="581" fill="#f1f8fc" font-size="29" font-weight="700" text-anchor="start">响应带更新后的正文</text>
+<text x="1068" y="630" fill="#b6ccda" font-size="22" font-weight="500" text-anchor="start">客户端用新正文和标签更新缓存</text>
+</g>
+<g id="practice">
+<rect x="72" y="752" width="1456" height="113" rx="12" fill="#2b3c48" stroke="#536271" stroke-width="1" />
+<text x="98" y="792" fill="#ffd186" font-size="23" font-weight="700" text-anchor="start">03  随堂判断</text>
+<text x="312" y="792" fill="#f1f8fc" font-size="23" font-weight="500" text-anchor="start">请求仍发 &quot;v1&quot;，当前标签变成 W/&quot;v1&quot;，会返回什么？</text>
+<g id="teacher-answer">
+<text x="312" y="835" fill="#d6f5e9" font-size="22" font-weight="500" text-anchor="start">答  ·  304。If-None-Match 使用弱比较，这两个标签匹配。</text>
+</g>
+</g>
+<text x="73" y="918" fill="#b6ccda" font-size="18" font-weight="500" text-anchor="start">板书范围：GET 重新验证，且客户端已有缓存。</text>
+<text x="1528" y="918" fill="#b6ccda" font-size="18" font-weight="500" text-anchor="end" font-family="'SFMono-Regular',Menlo,monospace">RFC 9110 §8.8.3 / §13.1.2 / §15.4.5</text>
+</g></svg>

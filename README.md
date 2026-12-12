@@ -1,0 +1,61 @@
+# 智能流程图解
+
+把集团的跨部门工作流程、工厂的作业指导书和岗位 SOP 做成可编辑的图解。用泳道图看谁负责、交给谁，用岗位操作卡看每步怎么做、做到什么标准，用异常判断图查退回和升级路径。
+
+也支持教程步骤图与信息图、课程配图与板书、结构剖面与工作原理图。图上的关键步骤、数字和箭头可回查到原始资料。
+
+**运行入口** [SKILL.md](SKILL.md)
+
+**可视化使用指南** [快速上手、现场海报、六个图解案例与画风对照](demos/index.html)
+
+**作者** [Jacky Wu](references/author.md)
+
+## 使用与交付
+
+- **使用方式** 提供企业 SOP、作业指导书、岗位操作手册、教程、教案或技术材料，并说明受众、图的用途及目标尺寸。可指定 PB 画风、独立配色或其原始变体。工程剖面需已确认、可获准使用的几何基准。
+- **交付物** 图像预览、可编辑源稿、逐元素来源和复核状态。三类图解分别按各自的步骤、术语或几何核对。
+- **资料** [教程](references/tutorial.md) · [企业 SOP](references/enterprise-sop.md) · [课程](references/lesson.md) · [工程](references/engineering.md) · [配色与画风](references/visual-styles.md)
+
+## 可打印 PDF
+
+教程、课程板书、工程示意图和现场 SOP 均支持[打印版交付](references/print.md)。纸型和方向由用户指定。未指定时看板优先 A3，讲义和手填单优先 A4。可直接这样提需求。
+
+> 用 $jk-smart-diagram 把这份教程做成可打印 PDF，A4 横向，一步一页，按操作顺序合并。只交付 PDF。
+
+已有最终 PNG 或 JPEG 时，可在项目根目录运行下列命令。生成的 PDF 每图一页，输出目录已由 Git 忽略。
+
+```sh
+python3 scripts/print_pdf.py --paper A4 --output outputs/checklist.pdf demos/出猪现场海报/03-交接核对.png
+```
+
+## 现场 SOP 宣传与打印
+
+将同一份作业文件按张贴位置拆开。班前看板讲作业顺序，操作点提醒何时暂停和上报，交接台提供可手写的勾选单。支持 A3/A4 打印 PDF、可编辑 SVG、高清 PNG 和逐项来源。详见[现场打印规则](references/enterprise-sop.md#现场宣传与打印)。
+
+**猪场出猪 Demo**　[图文使用指南](demos/index.html#posters) · [A3 三页打印稿](demos/出猪现场海报/出猪现场海报-A3.pdf) · [A4 三页打印稿](demos/出猪现场海报/出猪现场海报-A4.pdf) · [单页文件、源稿与复用指令](demos/出猪现场海报/README.md)
+
+三张样稿分别采用 PB-38 等距流程图解、PB-17 小豆人涂鸦和 PB-15 极简线稿。可直接试印，实际张贴前请用本场有效制度核对内容，补齐联系人并完成审批。
+
+## 模型、素材和依赖
+
+基础制图可以独立运行，**没有必装的其他 Skill**。需要插画时默认使用宿主内置工具，也可以按[模型配置示例](config.example.json)接入外部服务。公司 Logo、二维码及其他定制内容必须由客户指定文件，使用 Python 在本地合成。详见[素材清单示例](assets.example.json)和[配置、命令与验收](references/image-workflow.md)。
+
+| 工具或 Skill | 使用范围 |
+| --- | --- |
+| Python + Pillow | 外接生图和本地图片合成脚本需要。纯 SVG 手工制图无需安装 |
+| [位图转打印 PDF](scripts/print_pdf.py) | 此脚本另需 ReportLab。直接使用现有 PDF 或由矢量编辑器导出时无需安装 |
+| `imagegen` | 可选，宿主提供时用于无品牌插画底图 |
+| `jk-illustration-styles` | 已收录所用[画风和配色](references/visual-styles.md)，仅扩展其他风格时按需使用 |
+| `baoyu-diagram`、`baoyu-infographic` | 可选的 SVG 制图和信息图布局参考，流程不会自动调用 |
+
+## 验证和演示
+
+下载完整项目后，用浏览器打开 `demos/index.html` 即可离线浏览。切换案例可查看图稿、复制示例指令、打开原始资料和来源索引。页面本身不调用模型。
+
+[三种企业 SOP 图解](demos/企业SOP样例/README.md) · [三类首轮样例和测试报告](demos/首轮样例/README.md) · [三版画风 Demo](demos/画风对照/README.md)
+
+三个图解模式已完成首轮实际样例。另有同一自助还书步骤的三版画风对照。工程样例通过内部一致性检查，专业审签待完成。
+
+## 独立维护
+
+技能 ID 为 `jk-smart-diagram`。分发时保留入口、references、scripts 和两个 JSON 示例。维护记录、知识库、本地配置和客户作业仅留在本地。

@@ -1,0 +1,82 @@
+const find = selector => document.querySelector(selector);
+const preview = find(".preview");
+const picture = preview.querySelector("img");
+const request = find("#request");
+const buttons = document.querySelectorAll(".choices button");
+const sop = ["原始 SOP", "sop.md"];
+const cases = [
+  {
+    dir: "企业SOP样例/01-客服工单", input: sop,
+    kind: find("#kind").textContent, title: find("#title").textContent,
+    check: find("#check").textContent, prompt: request.textContent
+  },
+  {
+    dir: "企业SOP样例/02-入职准备", input: sop,
+    kind: "岗位操作卡", title: "新员工入职准备",
+    check: "缺少 IT 就绪确认时，准备单应保留「待就绪」。收到确认后，回到第 03 步复查。",
+    prompt: "用 $jk-smart-diagram 把入职准备手册整理成给行政专员看的竖版操作卡。每步列出动作、通过标准和未通过时的处理，写清何时可以回告 HR。交付 SVG、PNG 和来源索引。"
+  },
+  {
+    dir: "企业SOP样例/03-订单异常", input: sop,
+    kind: "异常判断图", title: "订单改址异常处理",
+    check: "试走「审批后订单已出库」这条路径。执行前要复查履约状态，发现已出库就转交客服处理。",
+    prompt: "用 $jk-smart-diagram 将订单改址 SOP 画成横版异常判断图。按原文顺序列出命中条件、动作和记录要求，标清补齐信息或审批后如何重新判断。交付 SVG、PNG 和来源索引。"
+  },
+  {
+    dir: "首轮样例/01-教程步骤图", input: ["页面快照", "页面快照/functions.html"],
+    kind: "教程步骤图", title: "筛出可并行的 Skill",
+    check: "对照留档页面核对筛选结果。三个条件同时勾选后剩下 150 项，搜索「采购三单匹配」后只剩 1 项。",
+    prompt: "用 $jk-smart-diagram 根据职能地图的页面快照，为新用户制作桌面操作教程。用实际截图标出三个筛选条件、搜索框和第 4 个汇合节点，补充没有结果时的恢复方法。交付 SVG、PNG 和来源索引。"
+  },
+  {
+    dir: "首轮样例/02-课程板书图", input: ["演示脚本", "etag-demo.py"],
+    kind: "课程板书图", title: "ETag 对得上，为什么返回 304？",
+    check: "让学员先判断第二次响应有没有正文。讲师可在 SVG 中隐藏 teacher-answer 图组，讨论后再公布答案。",
+    prompt: "用 $jk-smart-diagram 根据随附的 HTTP 演示和来源说明，给初学者画一张投影板书。依次展示首次获取、条件请求和缓存复用，把随堂题答案放在独立图层。交付 SVG、PNG 和来源索引。"
+  },
+  {
+    dir: "首轮样例/03-结构剖面与工作原理图", input: ["几何基准", "剖面基准.json"],
+    kind: "剖面与原理图", title: "桌面丝杆滑台怎样移动？",
+    check: "按教学模型的方向约定，正转两圈右移 8 mm。对照俯视图核实两根导向杆都在 A–A 切面外。",
+    prompt: "用 $jk-smart-diagram 依据随附的 TRAINING-R1 几何基准画教学用纵剖图。标出切面、部件编号和位移方向，保留独立标注层，注明工程审签待复核。交付 SVG、PNG 和来源索引。"
+  }
+];
+
+buttons.forEach((button, index) => {
+  button.addEventListener("click", () => {
+    const item = cases[index];
+    buttons.forEach(other => other.setAttribute("aria-pressed", String(other === button)));
+    preview.href = picture.src = item.dir + "/preview.png";
+    picture.alt = item.title + " · " + item.kind;
+    find("#kind").textContent = item.kind;
+    find("#title").textContent = item.title;
+    find("#check").textContent = item.check;
+    request.textContent = item.prompt;
+    find("#input").textContent = item.input[0];
+    find("#input").href = item.dir + "/" + item.input[1];
+    find("#svg").href = item.dir + "/figure.svg";
+    find("#evidence").href = item.dir + "/sources.md";
+    find("#copy-prompt span").textContent = "复制指令";
+  });
+});
+
+document.querySelectorAll(".prompt button").forEach(button => {
+  const label = button.querySelector("span");
+  const text = document.getElementById(button.getAttribute("aria-controls"));
+  let resetLabel;
+  button.addEventListener("click", async () => {
+    clearTimeout(resetLabel);
+    try {
+      await navigator.clipboard.writeText(text.textContent);
+      label.textContent = "已复制";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      label.textContent = "已选中，请手动复制";
+    }
+    resetLabel = setTimeout(() => { label.textContent = "复制指令"; }, 3000);
+  });
+});

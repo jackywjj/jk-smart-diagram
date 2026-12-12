@@ -1,0 +1,30 @@
+{
+  "model": "桌面丝杆滑台教学模型",
+  "version": "TRAINING-R1",
+  "unit": "mm",
+  "axes": {"x": "丝杆轴向，向右为正", "y": "横向", "z": "高度"},
+  "section": {"plane_y_mm": 0, "view_from": "y 正向", "screw_axis_z_mm": 0},
+  "base": {"x": [22, 247], "half_width": 33, "z": [-39, -32]},
+  "supports": [
+    {"id": "P02", "x": [31, 47], "half_width": 29, "z": [-32, 29], "bore_radius": 10},
+    {"id": "P02", "x": [215, 231], "half_width": 29, "z": [-32, 29], "bore_radius": 10}
+  ],
+  "screw": {
+    "id": "P01",
+    "x": [1, 232],
+    "radius": 5,
+    "working_thread_x": [50, 214],
+    "lead_mm_per_rev": 4,
+    "left_collars_x": [[25, 31], [47, 53]],
+    "collar_radius": 8
+  },
+  "nut": {"id": "P03", "x": [112, 142], "radius": 13, "bore_radius": 5},
+  "carriage": {"id": "P04", "x": [95, 159], "half_width": 31, "z": [13, 36], "center_travel_x": [83, 179]},
+  "guides": {"id": "P05", "x": [47, 215], "center_y": [-21, 21], "center_z": 23, "radius": 3},
+  "model_limits": [
+    "几何为本次原创教学样例，轴承与螺纹按图例简化",
+    "轴向定位以左端限位环和支座组合示意，导向副约束滑台转动",
+    "理想演示忽略间隙与变形，正转取使滑台向右的方向，尺寸仅作为教学设定",
+    "未进行工程审签与制造校核"
+  ]
+}

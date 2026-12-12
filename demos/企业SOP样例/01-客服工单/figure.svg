@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="842" viewBox="0 0 1440 842" role="img" aria-labelledby="figure-title figure-desc" xml:lang="zh-CN">
+  <title id="figure-title">客户问题升级与关闭</title>
+  <desc id="figure-desc">一线登记并提交，二线核查资料。资料缺失退回补齐，资料齐全由二线处理。一线向客户反馈并记录时间后关单。</desc>
+  <style>
+    text {
+      font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      font-synthesis: none;
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#076F62"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A421D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1440" height="842" rx="0" fill="#F7F9FC"/>
+  <rect x="72" y="52" width="34" height="5" rx="2" fill="#076F62"/>
+  <text x="120" y="62" font-size="22" fill="#076F62" font-weight="600" text-anchor="start">客服工单 · 跨岗位泳道图</text>
+  <text x="1368" y="62" font-size="21" fill="#3B5568" font-weight="500" text-anchor="end">CS-01 / v1.0</text>
+  <text x="72" y="135" font-size="56" fill="#132B3C" font-weight="650" text-anchor="start">客户问题升级与关闭</text>
+  <g id="trigger" aria-label="触发条件">
+  <text x="72" y="182" font-size="22" fill="#076F62" font-weight="650" text-anchor="start">触发条件</text>
+  <text x="184" y="182" font-size="24" fill="#3B5568" font-weight="400" text-anchor="start">一线无法按知识库解决客户问题</text>
+  </g>
+  <rect x="72" y="220" width="1296" height="461" rx="18" fill="#FFFFFF" stroke="#D8E1E7"/>
+  <rect x="73" y="221" width="158" height="459" rx="17" fill="#E6F2F0"/>
+  <rect x="214" y="221" width="17" height="459" rx="0" fill="#E6F2F0"/>
+  <path d="M73 442 H1367" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <path d="M232 221 V680" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <text x="151" y="322" font-size="26" fill="#132B3C" font-weight="650" text-anchor="middle">一线客服</text>
+  <text x="151" y="357" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">受理 / 反馈</text>
+  <text x="151" y="543" font-size="26" fill="#132B3C" font-weight="650" text-anchor="middle">二线支持</text>
+  <text x="151" y="578" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">核对 / 处理</text>
+  <g id="register" aria-label="登记与补齐" data-task="true">
+  <rect x="264" y="274" width="211" height="104" rx="13" fill="#FFFFFF" stroke="#AFC7C7"/>
+  <text x="369.5" y="317" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">登记与补齐</text>
+  <text x="369.5" y="350" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">补齐后再次提交</text>
+  </g>
+  <g id="submit" aria-label="提交二线" data-task="true">
+  <rect x="550" y="274" width="226" height="104" rx="13" fill="#FFFFFF" stroke="#AFC7C7"/>
+  <text x="663.0" y="317" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">提交二线</text>
+  <text x="663.0" y="350" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">原工单与问题资料</text>
+  </g>
+  <g id="close" aria-label="反馈客户并关闭" data-task="true">
+  <rect x="1040" y="274" width="281" height="104" rx="13" fill="#E6F5F0" stroke="#AFC7C7"/>
+  <text x="1180.5" y="317" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">反馈客户并关闭</text>
+  <text x="1180.5" y="350" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">记录向客户反馈的时间</text>
+  </g>
+  <g id="return" aria-label="退回补充" data-task="true">
+  <rect x="264" y="502" width="211" height="104" rx="13" fill="#FFF6EE" stroke="#DCB08F"/>
+  <text x="369.5" y="545" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">退回补充</text>
+  <text x="369.5" y="578" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">原工单写明缺项</text>
+  </g>
+  <g id="review" aria-label="资料齐全？" data-task="true">
+  <rect x="550" y="502" width="226" height="104" rx="13" fill="#E6F5F0" stroke="#AFC7C7"/>
+  <text x="663.0" y="545" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">资料齐全？</text>
+  <text x="663.0" y="578" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">核对工单内容</text>
+  </g>
+  <g id="resolve" aria-label="处理并交回一线" data-task="true">
+  <rect x="1040" y="502" width="281" height="104" rx="13" fill="#FFFFFF" stroke="#AFC7C7"/>
+  <text x="1180.5" y="545" font-size="25" fill="#132B3C" font-weight="650" text-anchor="middle">处理并交回一线</text>
+  <text x="1180.5" y="578" font-size="20" fill="#3B5568" font-weight="500" text-anchor="middle">原工单写回结论和建议</text>
+  </g>
+  <path id="edge-register-submit" data-from="register" data-to="submit" d="M475 326 H550" fill="none" stroke="#076F62" stroke-width="3" marker-end="url(#arrow)"/>
+  <path id="edge-submit-review" data-from="submit" data-to="review" d="M663 378 V502" fill="none" stroke="#076F62" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="680" y="427" font-size="21" fill="#076F62" font-weight="600" text-anchor="start">移交工单</text>
+  <path id="edge-review-return" data-from="review" data-to="return" d="M550 554 H475" fill="none" stroke="#8A421D" stroke-width="3" marker-end="url(#return-arrow)" stroke-dasharray="6 5"/>
+  <text x="513" y="536" font-size="19" fill="#8A421D" font-weight="650" text-anchor="middle">缺项</text>
+  <path id="edge-return-register" data-from="return" data-to="register" d="M369 502 V378" fill="none" stroke="#8A421D" stroke-width="3" marker-end="url(#return-arrow)" stroke-dasharray="6 5"/>
+  <text x="386" y="427" font-size="21" fill="#8A421D" font-weight="600" text-anchor="start">补齐缺项</text>
+  <path id="edge-review-resolve" data-from="review" data-to="resolve" d="M776 554 H1040" fill="none" stroke="#076F62" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="908" y="535" font-size="21" fill="#076F62" font-weight="650" text-anchor="middle">齐全</text>
+  <path id="edge-resolve-close" data-from="resolve" data-to="close" d="M1180 502 V378" fill="none" stroke="#076F62" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="1197" y="427" font-size="21" fill="#076F62" font-weight="600" text-anchor="start">回传结论</text>
+  <g id="handoff-checklist" aria-label="二线交接资料">
+  <rect x="72" y="712" width="1296" height="55" rx="10" fill="#EDF2F7"/>
+  <text x="92" y="748" font-size="21" fill="#132B3C" font-weight="650" text-anchor="start">交接资料</text>
+  <text x="210" y="748" font-size="23" fill="#3B5568" font-weight="400" text-anchor="start">工单号、问题描述、复现信息、已尝试的操作</text>
+  </g>
+  <text x="72" y="813" font-size="20" fill="#3B5568" font-weight="500" text-anchor="start">流程负责人  客服主管</text>
+  <text x="1368" y="813" font-size="20" fill="#3B5568" font-weight="500" text-anchor="end">合成样例 · 待业务复核</text>
+</svg>

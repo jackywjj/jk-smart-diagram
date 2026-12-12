@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智能流程图解 · 使用指南与案例</title>
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="guide.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="paper" viewBox="0 0 24 24"><path d="M4 4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM14 2v6h6M8 12h8m-8 4h5"/></symbol>
+    <symbol id="flow" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="6" rx="1.5"/><rect x="2" y="16" width="7" height="6" rx="1.5"/><rect x="15" y="16" width="7" height="6" rx="1.5"/><path d="M12 8v4m-6.5 4v-4h13v4"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="sketch" viewBox="0 0 50 25"><path d="M2 18Q20 4 46 13m-8-8 9 8-11 6" stroke-width="3"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="currentColor"/>
+          <path d="M9 10h11a4 4 0 0 1 0 8h-5a4 4 0 0 0 0 8h11m-4-4 4 4-4 4" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="10" r="3.3" fill="white"/>
+        </svg>智能流程图解
+      </a>
+      <nav aria-label="指南目录">
+        <a href="#start">快速上手</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
+      </nav>
+      <a class="source" href="../SKILL.md" target="_blank" rel="noopener">SKILL.md <svg class="icon"><use href="#open"/></svg></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="lead">
+          <div class="kicker">JK SMART DIAGRAM</div>
+          <h1>把复杂流程，<br>画成<span>一张图<svg viewBox="0 0 190 16" aria-hidden="true"><path d="M4 13Q83 -1 186 7Q108 4 27 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
+          <p>从企业 SOP、操作手册到课程讲义，用可编辑的图解讲清每一步、每次交接和每个判断。</p>
+          <div class="actions">
+            <a class="button primary" href="#start">快速上手 <svg class="icon"><use href="#arrow"/></svg></a>
+            <a class="button" href="#examples">浏览案例</a>
+          </div>
+        </div>
+        <figure class="sheet">
+          <figcaption>自助还书流程<svg viewBox="0 0 30 30" aria-hidden="true"><path d="m5 15 4-12m3 16L25 6m-9 18 11-2"/></svg></figcaption>
+          <ol>
+            <li><span class="scene"></span><b>1</b>扫书码<svg class="icon sketch"><use href="#sketch"/></svg></li>
+            <li><span class="scene"></span><b>2</b>核对结果<svg class="icon sketch"><use href="#sketch"/></svg></li>
+            <li><span class="scene"></span><b>3</b>放入还书口</li>
+          </ol>
+          <a href="#styles">PB-17 · 小豆人涂鸦信息图 <svg class="icon"><use href="#arrow"/></svg></a>
+        </figure>
+      </div>
+    </div>
+
+    <section id="start" class="wrap">
+      <h2>快速上手</h2>
+      <ol class="steps">
+        <li>
+          <svg class="icon"><use href="#paper"/></svg>
+          <h3>准备原始资料</h3>
+          <p>在支持 Skill 的助手中启用 <code>jk-smart-diagram</code>，附上有版次的文档、截图或教案。</p>
+        </li>
+        <li>
+          <svg class="icon"><use href="#flow"/></svg>
+          <h3>说清谁要用图</h3>
+          <p>说明读者、用途和尺寸。跨岗交接选泳道图，岗位培训选操作卡，处理例外选异常判断图。</p>
+        </li>
+        <li>
+          <svg class="icon"><use href="#layers"/></svg>
+          <h3>核对并交付</h3>
+          <p>沿箭头各走一遍正常和异常路径。对照来源核实数字，再检查 PNG 预览和可编辑 SVG。</p>
+        </li>
+      </ol>
+      <details>
+        <summary>普通教程、板书也可以只交付打印 PDF 吗？</summary>
+        <p>可以。在指令里说明纸型、方向和页序，例如「将这份教程做成 A4 横向可打印 PDF，按操作顺序合并，每张图一页，只交付 PDF」。未指定纸型时，讲义和手填单优先 A4，张贴看板优先 A3。</p>
+        <p>已有高清 PNG 或 JPEG 时，也可使用<a href="../references/print.md">本地打印脚本与验收说明</a>。印前检查每一页的中文、箭头和边距。</p>
+      </details>
+    </section>
+
+    <section id="posters" class="wrap">
+      <h2>现场海报 · 猪场出猪作业</h2>
+      <p class="sub">班前看顺序，装车看提醒，交接时逐项勾选。点击海报打开单页 A3 打印稿。</p>
+      <div class="posters">
+        <article>
+          <a href="出猪现场海报/01-出猪流程.pdf" target="_blank" rel="noopener">
+            <img loading="lazy" src="出猪现场海报/01-出猪流程.svg" alt="出猪作业流程，打开单页 A3 PDF">
+            <h3>班前看板 · 出猪作业流程</h3>
+          </a>
+          <p>PB-38 等距图解，四步串起核对、适运评估、装车和交接。</p>
+          <div class="links">
+            <a href="出猪现场海报/01-出猪流程.pdf" target="_blank" rel="noopener">打印 PDF</a>
+            <a href="出猪现场海报/01-出猪流程.svg" download>下载 SVG</a>
+            <a href="出猪现场海报/01-出猪流程.png" download>下载 PNG</a>
+          </div>
+        </article>
+        <article>
+          <a href="出猪现场海报/02-装车提醒.pdf" target="_blank" rel="noopener">
+            <img loading="lazy" src="出猪现场海报/02-装车提醒.svg" alt="猪停了，先别催，打开单页 A3 PDF">
+            <h3>装车口 · 猪停了，先别催</h3>
+          </a>
+          <p>PB-17 小豆人涂鸦，用动作解释如何排查干扰，何时暂停并联系兽医。</p>
+          <div class="links">
+            <a href="出猪现场海报/02-装车提醒.pdf" target="_blank" rel="noopener">打印 PDF</a>
+            <a href="出猪现场海报/02-装车提醒.svg" download>下载 SVG</a>
+            <a href="出猪现场海报/02-装车提醒.png" download>下载 PNG</a>
+          </div>
+        </article>
+        <article>
+          <a href="出猪现场海报/03-交接核对.pdf" target="_blank" rel="noopener">
+            <img loading="lazy" src="出猪现场海报/03-交接核对.svg" alt="出猪交接核对单，打开单页 A3 PDF">
+            <h3>交接台 · 出猪交接核对单</h3>
+          </a>
+          <p>PB-15 极简线稿，留出批次、实装头数、核对框和双方签名栏。</p>
+          <div class="links">
+            <a href="出猪现场海报/03-交接核对.pdf" target="_blank" rel="noopener">打印 PDF</a>
+            <a href="出猪现场海报/03-交接核对.svg" download>下载 SVG</a>
+            <a href="出猪现场海报/03-交接核对.png" download>下载 PNG</a>
+          </div>
+        </article>
+      </div>
+      <div class="actions print-links">
+        <a class="button primary" href="出猪现场海报/出猪现场海报-A3.pdf" target="_blank" rel="noopener">A3 整套打印</a>
+        <a class="button" href="出猪现场海报/出猪现场海报-A4.pdf" target="_blank" rel="noopener">A4 整套打印</a>
+        <a href="出猪现场海报/sources.md">来源与复核</a>
+      </div>
+      <p class="sub"><strong>试印提示</strong>　按 PDF 纸型纵向单面打印，选实际大小。只需手写核对单时，打印 A4 合集第 3 页。</p>
+      <p class="sub">这组宣传样稿待场方复核。正式张贴前，请核对本场 SOP、异常处理权限和联系人，按审批流程换版。</p>
+      <div class="prompt">
+        <div><strong>制作同类海报</strong><button aria-controls="poster-request"><svg class="icon"><use href="#copy"/></svg><span aria-live="polite">复制指令</span></button></div>
+        <p id="poster-request">用 $jk-smart-diagram 根据随附的出猪 SOP 和交接表制作现场宣传图。班前看板用 PB-38，装车提醒用 PB-17，手写交接单用 PB-15。写清暂停条件、上报岗位和恢复条件，资料缺失请列出待确认项。交付 A3、A4 打印 PDF、可编辑 SVG、300 dpi PNG 和来源索引。</p>
+      </div>
+    </section>
+
+    <section id="examples" class="wrap">
+      <h2>案例图册</h2>
+      <p class="sub">选择一个场景，复制指令，把示例资料换成自己的文件。</p>
+      <div class="choices" aria-label="选择案例" role="group">
+        <button aria-pressed="true">客服工单</button><button aria-pressed="false">入职准备</button><button aria-pressed="false">订单改址</button>
+        <button aria-pressed="false">软件教程</button><button aria-pressed="false">课程板书</button><button aria-pressed="false">工程原理</button>
+      </div>
+      <div class="example">
+        <a class="preview" href="企业SOP样例/01-客服工单/preview.png" target="_blank" rel="noopener">
+          <img alt="客户问题升级与关闭泳道图" src="企业SOP样例/01-客服工单/preview.png">
+          <span>查看原图 <svg class="icon"><use href="#open"/></svg></span>
+        </a>
+        <div class="detail" aria-live="polite">
+          <small id="kind">跨岗位泳道图</small>
+          <h3 id="title">客户问题升级与关闭</h3>
+          <p id="check">顺着虚线看退回路径。资料缺失时，二线要写明缺项，一线补齐后从原入口再次提交。</p>
+          <div class="prompt">
+            <div><strong>示例指令</strong><button id="copy-prompt" aria-controls="request"><svg class="icon"><use href="#copy"/></svg><span>复制指令</span></button></div>
+            <p id="request">用 $jk-smart-diagram 把随附的客服工单 SOP 画成横版泳道图。分一线客服和二线支持两条泳道，标出交接资料、退回补齐和关单条件。交付 SVG、PNG 和来源索引。</p>
+          </div>
+          <div class="links">
+            <a id="input" href="企业SOP样例/01-客服工单/sop.md" target="_blank" rel="noopener">原始 SOP</a>
+            <a id="svg" href="企业SOP样例/01-客服工单/figure.svg" target="_blank" rel="noopener">SVG 源稿</a>
+            <a id="evidence" href="企业SOP样例/01-客服工单/sources.md" target="_blank" rel="noopener">来源索引</a>
+          </div>
+        </div>
+      </div>
+      <p class="note">企业 SOP 为合成样例，实际使用前请岗位负责人复核。工程样例仅供教学，尚未经工程师审签。</p>
+      <noscript><a href="企业SOP样例/README.md">企业 SOP 样例目录</a> · <a href="首轮样例/README.md">教程、课程与工程样例目录</a></noscript>
+    </section>
+
+    <section id="styles" class="wrap">
+      <h2>同一个还书流程，三种画风</h2>
+      <p class="sub">在指令里加上画风编号，例如「用 PB-17 画自助还书三步图，保留橙色书本」。点击插画可看完整三步。</p>
+      <div class="styles">
+        <a href="画风对照/pb-15-art.png" target="_blank" rel="noopener">
+          <img loading="lazy" src="画风对照/pb-15-art.png" alt="黑线与暖米白纸上的还书动作">
+          <h3><small>PB-15</small> 极简线条讲解漫画</h3>
+          <p>用细线勾勒动作，适合步骤说明。</p>
+        </a>
+        <a href="画风对照/pb-17-art.png" target="_blank" rel="noopener">
+          <img loading="lazy" src="画风对照/pb-17-art.png" alt="小豆人拿着橙色图书扫码">
+          <h3><small>PB-17</small> 小豆人涂鸦信息图</h3>
+          <p>跟着橙色的书看，三步里始终是同一本。</p>
+        </a>
+        <a href="画风对照/pb-38-art.png" target="_blank" rel="noopener">
+          <img loading="lazy" src="画风对照/pb-38-art.png" alt="读者在立体还书机前扫码">
+          <h3><small>PB-38</small> 等距流程图解</h3>
+          <p>从斜上方看设备，更容易找到操作位置。</p>
+        </a>
+      </div>
+      <div class="links">
+        <a href="画风对照/comparison.png" target="_blank" rel="noopener">完整对照图</a>
+        <a href="画风对照/comparison.svg" target="_blank" rel="noopener">SVG 源稿</a>
+        <a href="../references/visual-styles.md" target="_blank" rel="noopener">画风与配色表</a>
+      </div>
+    </section>
+
+    <section id="assets" class="wrap">
+      <h2>模型与客户素材</h2>
+      <p class="sub">基础制图无需额外 Skill。插画模型只画无品牌底图，客户指定的 Logo、二维码和照片由 Python 在本地叠加。</p>
+      <details>
+        <summary>如何指定 Logo 和二维码？</summary>
+        <p>请客户逐项指定已授权文件。缺件或版本不明时先暂停。将<a href="../assets.example.json">素材清单示例</a>另存为 <code>assets.local.json</code>，按实际文件和预留位置填写。二维码使用自带完整留白的正方形 PNG，保持原尺寸。</p>
+        <p>以下命令在项目根目录执行，需要 Python 和 Pillow。先核验素材，再准备底稿，最后合成并按投放尺寸扫码确认。</p>
+        <pre><code>python3.11 scripts/compose.py --assets assets.local.json --check
+python3.11 scripts/compose.py --assets assets.local.json --base outputs/figure.svg --output outputs/final.svg</code></pre>
+      </details>
+      <details>
+        <summary>如何接入外部生图模型？</summary>
+        <p>需要插画时默认使用内置生图工具。外接时参考<a href="../config.example.json">配置示例</a>，在 <code>config.local.json</code> 中将 <code>image.provider</code> 设为 <code>external</code>，填写获准的 HTTPS 接口与模型名。密钥放在 <code>apiKeyEnv</code> 指定的环境变量中。</p>
+        <p>确认服务支持直接返回 Base64 图片，且允许发送提示词。将已脱敏的提示词保存为 <code>inputs/prompt.txt</code>。调用可能计费，请勿传入客户素材、链接或清单。</p>
+        <pre><code>python3.11 scripts/generate_base.py --prompt-file inputs/prompt.txt --output outputs/base.png</code></pre>
+      </details>
+      <div class="links"><a href="../references/image-workflow.md">生图与本地合成完整说明 <svg class="icon"><use href="#open"/></svg></a></div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="../references/author.md">智能流程图解 · Jacky Wu</a><a href="#top">回到顶部 ↑</a></div></footer>
+</body>
+</html>

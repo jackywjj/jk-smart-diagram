@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1288" viewBox="0 0 1080 1288" role="img" aria-labelledby="figure-title figure-desc" xml:lang="zh-CN">
+  <title id="figure-title">新员工入职准备</title>
+  <desc id="figure-desc">行政专员核对准备单，布置工位，确认设备就绪。缺字段退回 HR，设备未就绪联系 IT。</desc>
+  <style>
+    text {
+      font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      font-synthesis: none;
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#076F62"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A421D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1080" height="1288" rx="0" fill="#F7F9FC"/>
+  <rect x="64" y="52" width="34" height="5" rx="2" fill="#076F62"/>
+  <text x="112" y="62" font-size="22" fill="#076F62" font-weight="600" text-anchor="start">行政专员 · 岗位操作卡</text>
+  <text x="1016" y="62" font-size="21" fill="#3B5568" font-weight="500" text-anchor="end">ADM-02 / v1.0</text>
+  <text x="64" y="135" font-size="56" fill="#132B3C" font-weight="650" text-anchor="start">新员工入职准备</text>
+  <g id="input" aria-label="起点">
+  <rect x="64" y="179" width="952" height="73" rx="12" fill="#E6F2F0"/>
+  <text x="88" y="225" font-size="25" fill="#076F62" font-weight="650" text-anchor="start">开始前</text>
+  <text x="204" y="225" font-size="27" fill="#132B3C" font-weight="500" text-anchor="start">收到 HR 发来的入职准备单</text>
+  </g>
+  <path d="M99 320 V770" fill="none" stroke="#95B7B3" stroke-width="2"/>
+  <g id="verify-form" aria-label="核对入职准备单" data-task="true">
+  <rect x="110" y="292" width="906" height="173" rx="14" fill="#FFFFFF" stroke="#D8E1E7"/>
+  <rect x="64" y="309" width="78" height="55" rx="9" fill="#076F62"/>
+  <text x="103" y="346" font-size="26" fill="#FFFFFF" font-weight="650" text-anchor="middle">01</text>
+  <text x="170" y="343" font-size="34" fill="#132B3C" font-weight="650" text-anchor="start">核对入职准备单</text>
+  <text x="170" y="390" font-size="26" fill="#3B5568" font-weight="400" text-anchor="start">逐项核对到岗日期、归属团队和到岗地点。</text>
+  <text x="170" y="431" font-size="22" fill="#076F62" font-weight="650" text-anchor="start">完成标准</text>
+  <text x="278" y="431" font-size="25" fill="#132B3C" font-weight="500" text-anchor="start">三项齐全。</text>
+  </g>
+  <g id="prepare-desk" aria-label="布置工位" data-task="true">
+  <rect x="110" y="487" width="906" height="173" rx="14" fill="#FFFFFF" stroke="#D8E1E7"/>
+  <rect x="64" y="504" width="78" height="55" rx="9" fill="#076F62"/>
+  <text x="103" y="541" font-size="26" fill="#FFFFFF" font-weight="650" text-anchor="middle">02</text>
+  <text x="170" y="538" font-size="34" fill="#132B3C" font-weight="650" text-anchor="start">布置工位</text>
+  <text x="170" y="585" font-size="26" fill="#3B5568" font-weight="400" text-anchor="start">核对工位编号，把领用清单放到工位。</text>
+  <text x="170" y="626" font-size="22" fill="#076F62" font-weight="650" text-anchor="start">完成标准</text>
+  <text x="278" y="626" font-size="25" fill="#132B3C" font-weight="500" text-anchor="start">准备单已登记工位编号。</text>
+  </g>
+  <g id="confirm-device" aria-label="确认设备就绪" data-task="true">
+  <rect x="110" y="682" width="906" height="173" rx="14" fill="#FFFFFF" stroke="#D8E1E7"/>
+  <rect x="64" y="699" width="78" height="55" rx="9" fill="#076F62"/>
+  <text x="103" y="736" font-size="26" fill="#FFFFFF" font-weight="650" text-anchor="middle">03</text>
+  <text x="170" y="733" font-size="34" fill="#132B3C" font-weight="650" text-anchor="start">确认设备就绪</text>
+  <text x="170" y="780" font-size="26" fill="#3B5568" font-weight="400" text-anchor="start">核对 IT 提供的设备资产编号和就绪状态。</text>
+  <text x="170" y="821" font-size="22" fill="#076F62" font-weight="650" text-anchor="start">完成标准</text>
+  <text x="278" y="821" font-size="25" fill="#132B3C" font-weight="500" text-anchor="start">IT 已标记就绪，已登记设备编号和确认时间。</text>
+  </g>
+  <g id="exceptions" aria-label="遇到异常">
+  <rect x="64" y="888" width="952" height="163" rx="14" fill="#FFF5EA"/>
+  <text x="88" y="930" font-size="27" fill="#8A421D" font-weight="650" text-anchor="start">遇到异常</text>
+  <g id="missing-fields" aria-label="准备单缺项">
+  <text x="88" y="977" font-size="24" fill="#8A421D" font-weight="650" text-anchor="start">准备单缺项</text>
+  <text x="328" y="977" font-size="25" fill="#132B3C" font-weight="400" text-anchor="start">暂停，退回 HR 补齐，再从第 01 步核对。</text>
+  </g>
+  <g id="pending-device" aria-label="设备未就绪或 IT 未确认">
+  <text x="88" y="1020" font-size="24" fill="#8A421D" font-weight="650" text-anchor="start">设备未就绪或未确认</text>
+  <text x="328" y="1020" font-size="25" fill="#132B3C" font-weight="400" text-anchor="start">保留「待就绪」，联系 IT，确认后复查第 03 步。</text>
+  </g>
+  </g>
+  <g id="notify" aria-label="回告 HR">
+  <rect x="64" y="1080" width="952" height="101" rx="12" fill="#132B3C"/>
+  <text x="88" y="1120" font-size="26" fill="#D2EEE8" font-weight="650" text-anchor="start">准备完成</text>
+  <text x="88" y="1157" font-size="26" fill="#FFFFFF" font-weight="400" text-anchor="start">工位和设备均达标后，回告 HR 准备完成。</text>
+  </g>
+  <text x="64" y="1248" font-size="20" fill="#3B5568" font-weight="500" text-anchor="start">流程负责人  行政主管</text>
+  <text x="1016" y="1248" font-size="20" fill="#3B5568" font-weight="500" text-anchor="end">合成样例 · 待业务复核</text>
+</svg>

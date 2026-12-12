@@ -1,0 +1,5 @@
+[
+  {"id": "company-logo", "type": "logo", "file": "customer-assets/logo.png", "x": 32, "y": 24, "width": 160},
+  {"id": "contact-code", "type": "qr", "file": "customer-assets/qr.png", "x": 760, "y": 740},
+  {"id": "approved-badge", "type": "custom", "file": "customer-assets/badge.png", "x": 32, "y": 820, "width": 96}
+]

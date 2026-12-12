@@ -1,0 +1,8 @@
+{
+  "image": {
+    "provider": "builtin",
+    "endpoint": "https://example.invalid/v1/images/generations",
+    "model": "",
+    "apiKeyEnv": "DIAGRAM_IMAGE_API_KEY"
+  }
+}

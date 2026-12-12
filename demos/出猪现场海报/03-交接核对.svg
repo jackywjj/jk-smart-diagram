@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="420mm" viewBox="0 0 1188 1680" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round" xml:lang="zh-CN" role="img" aria-labelledby="title">
+<title id="title">出猪交接核对单 · 出猪现场宣传示例，待场方复核</title>
+<rect x="41" y="41" width="1106" height="1598" rx="24" fill="#fffaf0" stroke="none" stroke-width="3"/><g id="heading"><text x="79" y="110" font-size="30" font-weight="700" fill="#191916" text-anchor="start">猪场  /  交接台</text>
+<text x="75" y="228" font-size="85" font-weight="900" fill="#191916" text-anchor="start">出猪交接核对单</text>
+<text x="80" y="294" font-size="37" font-weight="500" fill="#191916" text-anchor="start">一车一张，核实一项，勾选一项。</text>
+<g transform="translate(795 66) scale(1.23)"><path d="M19 37C16-11 94-9 93 37C94 84 20 91 19 37Z" fill="#fffaf0" stroke="#191916" stroke-width="4"/><ellipse cx="69" cy="34" rx="3.5" ry="3.5" fill="#191916" stroke="none" stroke-width="4"/><ellipse cx="84" cy="34" rx="3.5" ry="3.5" fill="#191916" stroke="none" stroke-width="4"/><path d="M69 53q9 5 14-1M56 73l-3 70m0-49 45 23m-45 26-25 46H16m38-46 25 45h13" fill="none" stroke="#191916" stroke-width="4.5"/></g>
+<g transform="translate(1100 66) scale(1.23)"><g transform="scale(-1 1)"><path d="M19 37C16-11 94-9 93 37C94 84 20 91 19 37Z" fill="#fffaf0" stroke="#191916" stroke-width="4"/><ellipse cx="69" cy="34" rx="3.5" ry="3.5" fill="#191916" stroke="none" stroke-width="4"/><ellipse cx="84" cy="34" rx="3.5" ry="3.5" fill="#191916" stroke="none" stroke-width="4"/><path d="M69 53q9 5 14-1M56 73l-3 70m0-49 45 23m-45 26-25 46H16m38-46 25 45h13" fill="none" stroke="#191916" stroke-width="4.5"/></g>
+</g>
+<g transform="translate(899 128) scale(0.71)"><rect x="5" y="9" width="130" height="162" rx="14" fill="#fffaf0" stroke="#191916" stroke-width="5"/><rect x="17" y="22" width="106" height="134" rx="4" fill="#fffaf0" stroke="#191916" stroke-width="3"/><rect x="43" y="3" width="54" height="28" rx="7" fill="#fffaf0" stroke="#191916" stroke-width="4"/><path d="M31 59l7 7 13 -16" fill="none" stroke="#191916" stroke-width="5"/><path d="M65 59h40" fill="none" stroke="#191916" stroke-width="5"/><path d="M31 92l7 7 13 -16" fill="none" stroke="#191916" stroke-width="5"/><path d="M65 92h40" fill="none" stroke="#191916" stroke-width="5"/><path d="M31 125l7 7 13 -16" fill="none" stroke="#191916" stroke-width="5"/><path d="M65 125h40" fill="none" stroke="#191916" stroke-width="5"/></g>
+</g>
+<g id="fields"><path d="M76 339 Q520 335 1110 339" fill="none" stroke="#191916" stroke-width="4"/><text x="85" y="419" font-size="34" font-weight="700" fill="#191916" text-anchor="start">日期</text>
+<path d="M172 426H521" fill="none" stroke="#191916" stroke-width="4"/><text x="593" y="419" font-size="34" font-weight="700" fill="#191916" text-anchor="start">车牌</text>
+<path d="M685 426H1094" fill="none" stroke="#191916" stroke-width="4"/><text x="85" y="510" font-size="34" font-weight="700" fill="#191916" text-anchor="start">批次</text>
+<path d="M172 517H521" fill="none" stroke="#191916" stroke-width="4"/><text x="593" y="510" font-size="34" font-weight="700" fill="#191916" text-anchor="start">实装</text>
+<path d="M685 517H1031" fill="none" stroke="#191916" stroke-width="4"/><text x="1050" y="510" font-size="34" font-weight="700" fill="#191916" text-anchor="start">头</text>
+</g>
+<g id="check-1"><path d="M102 584q510 -4 976 0q41 -1 39 39l1 61q1 41 -42 41q-443 4 -972 0q-35 1 -35 -36l1 -67q-2 -37 32 -38Z" fill="none" stroke="#191916" stroke-width="3.5"/><path d="M111 627q23 -2 54 0l-2 54q-28 2 -52 0Z" fill="none" stroke="#191916" stroke-width="4.8"/><text x="217" y="642" font-size="44" font-weight="900" fill="#191916" text-anchor="start">核对检疫证明</text>
+<text x="217" y="697" font-size="35" font-weight="500" fill="#191916" text-anchor="start">本车与证明对应，证明编号已记录。</text>
+</g>
+<g id="check-2"><path d="M102 745q510 -4 976 0q41 -1 39 39l1 61q1 41 -42 41q-443 4 -972 0q-35 1 -35 -36l1 -67q-2 -37 32 -38Z" fill="none" stroke="#191916" stroke-width="3.5"/><path d="M111 788q23 -2 54 0l-2 54q-28 2 -52 0Z" fill="none" stroke="#191916" stroke-width="4.8"/><text x="217" y="803" font-size="44" font-weight="900" fill="#191916" text-anchor="start">复点实装头数</text>
+<text x="217" y="858" font-size="35" font-weight="500" fill="#191916" text-anchor="start">双方清点结果一致，并与单证核对。</text>
+</g>
+<g id="check-3"><path d="M102 906q510 -4 976 0q41 -1 39 39l1 61q1 41 -42 41q-443 4 -972 0q-35 1 -35 -36l1 -67q-2 -37 32 -38Z" fill="none" stroke="#191916" stroke-width="3.5"/><path d="M111 949q23 -2 54 0l-2 54q-28 2 -52 0Z" fill="none" stroke="#191916" stroke-width="4.8"/><text x="217" y="964" font-size="44" font-weight="900" fill="#191916" text-anchor="start">检查装载情况</text>
+<text x="217" y="1019" font-size="35" font-weight="500" fill="#191916" text-anchor="start">司机和装车员已共同复查猪只与车门。</text>
+</g>
+<g id="check-4"><path d="M102 1067q510 -4 976 0q41 -1 39 39l1 61q1 41 -42 41q-443 4 -972 0q-35 1 -35 -36l1 -67q-2 -37 32 -38Z" fill="none" stroke="#191916" stroke-width="3.5"/><path d="M111 1110q23 -2 54 0l-2 54q-28 2 -52 0Z" fill="none" stroke="#191916" stroke-width="4.8"/><text x="217" y="1125" font-size="44" font-weight="900" fill="#191916" text-anchor="start">登记交接信息</text>
+<text x="217" y="1180" font-size="35" font-weight="500" fill="#191916" text-anchor="start">核实起讫地点、运输时间，填入台账。</text>
+</g>
+<g id="sign"><text x="594" y="1295" font-size="43" font-weight="900" fill="#191916" text-anchor="middle">有差异先不签，报班长，核实后再勾选。</text>
+<text x="88" y="1400" font-size="34" font-weight="700" fill="#191916" text-anchor="start">装车员</text>
+<path d="M220 1406H545" fill="none" stroke="#191916" stroke-width="4"/><text x="590" y="1400" font-size="34" font-weight="700" fill="#191916" text-anchor="start">驾驶员</text>
+<path d="M721 1406H1093" fill="none" stroke="#191916" stroke-width="4"/><text x="88" y="1504" font-size="34" font-weight="700" fill="#191916" text-anchor="start">交接时间</text>
+<path d="M260 1510H1093" fill="none" stroke="#191916" stroke-width="4"/></g>
+<g id="status"><path d="M70 1556H1118" fill="none" stroke="#191916" stroke-width="2"/><text x="70" y="1610" font-size="28" font-weight="700" fill="#191916" text-anchor="start">示例 · 待场方复核</text>
+<text x="594" y="1610" font-size="27" font-weight="500" fill="#191916" text-anchor="middle">本单不替代运输台账</text>
+<text x="1118" y="1610" font-size="25" font-weight="500" fill="#191916" text-anchor="end">PIG-OUT / 03   v1.0</text>
+</g>
+</svg>

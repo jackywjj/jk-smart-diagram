@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1120" viewBox="0 0 1680 1120" role="img" aria-labelledby="art-title art-desc">
+<title id="art-title">丝杆滑台结构剖面与工作原理</title>
+<desc id="art-desc">基于自建TRAINING-R1教学模型的A-A纵剖和俯视切面位置。旋转丝杆经螺母和导向副转换为滑台直线移动。</desc>
+<defs>
+<marker id="arr-teal" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#176650"/></marker>
+<marker id="arr-aqua" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#86ecce"/></marker>
+<marker id="arr-amber" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#ffd186"/></marker>
+<marker id="arr-blue" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#275e81"/></marker>
+<marker id="arr-navy" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#243b52"/></marker>
+<pattern id="steel" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e4edf5"/><path d="M 0 0 V 12" stroke="#88a6bf" stroke-width="2"/></pattern>
+<pattern id="cut-base" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e8edf1"/><path d="M 0 0 V 12" stroke="#9babb8" stroke-width="2"/></pattern>
+<pattern id="nut" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#eff7ed"/><path d="M 0 0 V 12" stroke="#83aa8c" stroke-width="2"/></pattern>
+<pattern id="slider" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#e4f3f9"/><path d="M 0 0 V 12" stroke="#8bb9cb" stroke-width="2"/></pattern>
+</defs><g font-family="'PingFang SC','Noto Sans CJK SC','Microsoft YaHei',sans-serif">
+<rect x="0" y="0" width="1680" height="1120" rx="0" fill="#f3f7fa" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1680" height="173" rx="0" fill="#233b50" stroke="none" stroke-width="1" />
+<text x="68" y="51" fill="#b7d8ec" font-size="22" font-weight="700" text-anchor="start">工程图解  /  桌面丝杆滑台</text>
+<text x="67" y="120" fill="#f5fbff" font-size="58" font-weight="750" text-anchor="start">一圈旋转，变成一段直线位移</text>
+<rect x="1353" y="47" width="258" height="75" rx="9" fill="#304e63" stroke="#537287" stroke-width="1" />
+<text x="1375" y="79" fill="#d2eefc" font-size="20" font-weight="700" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">TRAINING-R1</text>
+<text x="1375" y="108" fill="#d2e2eb" font-size="17" font-weight="500" text-anchor="start">自建模型 · 工程审签待复核</text>
+<rect x="68" y="196" width="1544" height="492" rx="14" fill="#ffffff" stroke="#cbdae5" stroke-width="1" />
+<text x="96" y="241" fill="#22394d" font-size="28" font-weight="720" text-anchor="start">A–A  过丝杆轴线纵剖</text>
+<text x="96" y="270" fill="#49647a" font-size="17" font-weight="500" text-anchor="start">剖切面 y = 0 · 螺纹及轴承结构按教学图简化</text>
+<g id="geometry">
+<path d="M 68 280 L 68 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 112 280 L 112 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 156 280 L 156 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 200 280 L 200 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 244 280 L 244 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 288 280 L 288 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 332 280 L 332 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 376 280 L 376 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 420 280 L 420 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 464 280 L 464 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 508 280 L 508 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 552 280 L 552 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 596 280 L 596 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 640 280 L 640 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 684 280 L 684 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 728 280 L 728 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 772 280 L 772 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 816 280 L 816 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 860 280 L 860 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 904 280 L 904 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 948 280 L 948 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 992 280 L 992 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1036 280 L 1036 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1080 280 L 1080 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1124 280 L 1124 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1168 280 L 1168 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1212 280 L 1212 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1256 280 L 1256 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1300 280 L 1300 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1344 280 L 1344 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1388 280 L 1388 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1432 280 L 1432 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1476 280 L 1476 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1520 280 L 1520 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 1564 280 L 1564 660" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 291 L 1587 291" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 327 L 1587 327" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 363 L 1587 363" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 399 L 1587 399" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 435 L 1587 435" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 471 L 1587 471" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 507 L 1587 507" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 543 L 1587 543" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 579 L 1587 579" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 615 L 1587 615" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<path d="M 88 651 L 1587 651" fill="none" stroke="#ecf2f6" stroke-width="0.65" />
+<rect x="362.0" y="593.0" width="1012.5" height="31.5" rx="0" fill="url(#cut-base)" stroke="#365771" stroke-width="2" id="base-profile" data-x-mm="22,247" data-z-mm="-39,-32"/>
+<rect x="402.5" y="318.5" width="72.0" height="85.5" rx="0" fill="url(#steel)" stroke="#365771" stroke-width="2" id="support-1-top" data-x-mm="31,47" data-z-mm="10,29"/>
+<rect x="402.5" y="494.0" width="72.0" height="99.0" rx="0" fill="url(#steel)" stroke="#365771" stroke-width="2" id="support-1-bottom" data-x-mm="31,47" data-z-mm="-32,-10"/>
+<rect x="402.5" y="404.0" width="72.0" height="22.5" rx="0" fill="#8facc2" stroke="#365771" stroke-width="2" id="bearing-1-top" data-x-mm="31,47" data-z-mm="5,10"/>
+<rect x="402.5" y="471.5" width="72.0" height="22.5" rx="0" fill="#8facc2" stroke="#365771" stroke-width="2" id="bearing-1-bottom" data-x-mm="31,47" data-z-mm="-10,-5"/>
+<rect x="1230.5" y="318.5" width="72.0" height="85.5" rx="0" fill="url(#steel)" stroke="#365771" stroke-width="2" id="support-2-top" data-x-mm="215,231" data-z-mm="10,29"/>
+<rect x="1230.5" y="494.0" width="72.0" height="99.0" rx="0" fill="url(#steel)" stroke="#365771" stroke-width="2" id="support-2-bottom" data-x-mm="215,231" data-z-mm="-32,-10"/>
+<rect x="1230.5" y="404.0" width="72.0" height="22.5" rx="0" fill="#8facc2" stroke="#365771" stroke-width="2" id="bearing-2-top" data-x-mm="215,231" data-z-mm="5,10"/>
+<rect x="1230.5" y="471.5" width="72.0" height="22.5" rx="0" fill="#8facc2" stroke="#365771" stroke-width="2" id="bearing-2-bottom" data-x-mm="215,231" data-z-mm="-10,-5"/>
+<rect x="690.5" y="287.0" width="288.0" height="103.5" rx="0" fill="url(#slider)" stroke="#365771" stroke-width="2" id="carriage-profile" data-x-mm="95,159" data-z-mm="13,36"/>
+<rect x="767.0" y="390.5" width="135.0" height="36.0" rx="0" fill="url(#nut)" stroke="#365771" stroke-width="2" id="nut-top" data-x-mm="112,142" data-z-mm="5,13"/>
+<rect x="767.0" y="471.5" width="135.0" height="36.0" rx="0" fill="url(#nut)" stroke="#365771" stroke-width="2" id="nut-bottom" data-x-mm="112,142" data-z-mm="-13,-5"/>
+<rect x="267.5" y="426.5" width="1039.5" height="45.0" rx="0" fill="#87bdd5" stroke="#365771" stroke-width="2" id="screw-profile" data-x-mm="1,232" data-z-mm="-5,5"/>
+<rect x="375.5" y="413.0" width="27.0" height="72.0" rx="0" fill="#5185a4" stroke="#365771" stroke-width="2" id="collar-1" data-x-mm="25,31" data-z-mm="-8,8"/>
+<rect x="474.5" y="413.0" width="27.0" height="72.0" rx="0" fill="#5185a4" stroke="#365771" stroke-width="2" id="collar-2" data-x-mm="47,53" data-z-mm="-8,8"/>
+<rect x="233" y="389" width="32" height="120" rx="10" fill="#32566f" stroke="#365771" stroke-width="2" />
+<path d="M 488.0 464.75 L 497.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 506.0 464.75 L 515.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 524.0 464.75 L 533.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 542.0 464.75 L 551.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 560.0 464.75 L 569.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 578.0 464.75 L 587.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 596.0 464.75 L 605.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 614.0 464.75 L 623.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 632.0 464.75 L 641.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 650.0 464.75 L 659.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 668.0 464.75 L 677.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 686.0 464.75 L 695.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 704.0 464.75 L 713.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 722.0 464.75 L 731.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 740.0 464.75 L 749.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 758.0 464.75 L 767.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 776.0 464.75 L 785.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 794.0 464.75 L 803.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 812.0 464.75 L 821.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 830.0 464.75 L 839.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 848.0 464.75 L 857.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 866.0 464.75 L 875.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 884.0 464.75 L 893.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 902.0 464.75 L 911.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 920.0 464.75 L 929.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 938.0 464.75 L 947.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 956.0 464.75 L 965.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 974.0 464.75 L 983.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 992.0 464.75 L 1001.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1010.0 464.75 L 1019.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1028.0 464.75 L 1037.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1046.0 464.75 L 1055.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1064.0 464.75 L 1073.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1082.0 464.75 L 1091.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1100.0 464.75 L 1109.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1118.0 464.75 L 1127.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1136.0 464.75 L 1145.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1154.0 464.75 L 1163.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1172.0 464.75 L 1181.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1190.0 464.75 L 1199.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 1208.0 464.75 L 1217.0 433.25" fill="none" stroke="#477e9d" stroke-width="1.45" />
+<path d="M 206 449.0 L 1488 449.0" fill="none" stroke="#355d78" stroke-width="1.7" stroke-dasharray="14 8 3 8"/>
+</g>
+<g id="part-labels">
+<path d="M 551 273 H 463 V 330 H 444" fill="none" stroke="#275e81" stroke-width="2" />
+<circle cx="444" cy="330" r="4" fill="#275e81" stroke="none"/>
+<rect x="496" y="240" width="39" height="30" rx="5" fill="#e4f0f8" stroke="none" stroke-width="1" />
+<text x="515.5" y="263" fill="#275e81" font-size="16" font-weight="700" text-anchor="middle" font-family="'SFMono-Regular',Menlo,monospace">02</text>
+<text x="546" y="263" fill="#22394d" font-size="24" font-weight="650" text-anchor="start">固定支座</text>
+<path d="M 814 273 V 289" fill="none" stroke="#275e81" stroke-width="2" />
+<circle cx="814" cy="289" r="4" fill="#275e81" stroke="none"/>
+<rect x="759" y="241" width="39" height="30" rx="5" fill="#e4f0f8" stroke="none" stroke-width="1" />
+<text x="778.5" y="264" fill="#275e81" font-size="16" font-weight="700" text-anchor="middle" font-family="'SFMono-Regular',Menlo,monospace">04</text>
+<text x="809" y="264" fill="#22394d" font-size="24" font-weight="650" text-anchor="start">滑台</text>
+<path d="M 1076 368 V 423 L 1099 436" fill="none" stroke="#275e81" stroke-width="2" />
+<circle cx="1099" cy="436" r="4" fill="#275e81" stroke="none"/>
+<rect x="1024" y="334" width="39" height="30" rx="5" fill="#e4f0f8" stroke="none" stroke-width="1" />
+<text x="1043.5" y="357" fill="#275e81" font-size="16" font-weight="700" text-anchor="middle" font-family="'SFMono-Regular',Menlo,monospace">01</text>
+<text x="1074" y="357" fill="#22394d" font-size="24" font-weight="650" text-anchor="start">丝杆</text>
+<path d="M 942 559 H 873 V 504" fill="none" stroke="#275e81" stroke-width="2" />
+<circle cx="873" cy="504" r="4" fill="#275e81" stroke="none"/>
+<rect x="947" y="545" width="39" height="30" rx="5" fill="#e4f0f8" stroke="none" stroke-width="1" />
+<text x="966.5" y="568" fill="#275e81" font-size="16" font-weight="700" text-anchor="middle" font-family="'SFMono-Regular',Menlo,monospace">03</text>
+<text x="997" y="568" fill="#22394d" font-size="24" font-weight="650" text-anchor="start">螺母</text>
+<text x="102" y="394" fill="#49647a" font-size="22" font-weight="650" text-anchor="start">手轮</text>
+<path d="M 158 402 H 198 L 238 419" fill="none" stroke="#275e81" stroke-width="2" />
+<circle cx="238" cy="419" r="4" fill="#275e81" stroke="none"/>
+<text x="103" y="650" fill="#49647a" font-size="20" font-weight="500" text-anchor="start">导向杆位于剖面两侧，位置见下方俯视图。</text>
+</g>
+<rect x="68" y="711" width="648" height="326" rx="12" fill="#ffffff" stroke="#cbdae5" stroke-width="1" />
+<text x="95" y="759" fill="#22394d" font-size="25" font-weight="720" text-anchor="start">俯视图  ·  确认切面位置</text>
+<rect x="170.16" y="810.76" width="513.0" height="150.48" rx="4" fill="#f9fcff" stroke="#cbdae5" stroke-width="2" />
+<rect x="190.68" y="819.88" width="36.48" height="132.23999999999998" rx="3" fill="#d7e5ef" stroke="#88a8bf" stroke-width="1" />
+<rect x="610.1999999999999" y="819.88" width="36.48" height="132.23999999999998" rx="3" fill="#d7e5ef" stroke="#88a8bf" stroke-width="1" />
+<g id="off-plane-guides">
+<path d="M 227.16 933.88 L 610.1999999999999 933.88" fill="none" stroke="#69926c" stroke-width="12" id="guide-1"/>
+<path d="M 227.16 838.12 L 610.1999999999999 838.12" fill="none" stroke="#69926c" stroke-width="12" id="guide-2"/>
+</g>
+<rect x="336.6" y="815.32" width="145.92" height="141.35999999999999" rx="5" fill="#bddcef" stroke="#588aab" stroke-width="2" fill-opacity=".5"/>
+<path d="M 131.4 886.0 L 674.04 886.0" fill="none" stroke="#275e81" stroke-width="2" stroke-dasharray="12 8"/>
+<text x="131.4" y="875.0" fill="#275e81" font-size="19" font-weight="750" text-anchor="start" font-family="'SFMono-Regular',Menlo,monospace">A</text>
+<text x="674.04" y="875.0" fill="#275e81" font-size="19" font-weight="750" text-anchor="end" font-family="'SFMono-Regular',Menlo,monospace">A</text>
+<text x="101" y="1004" fill="#3b6850" font-size="20" font-weight="680" text-anchor="start">05  两根导向杆都偏离 A–A 切面</text>
+<g id="motion">
+<rect x="736" y="711" width="876" height="326" rx="12" fill="#ffffff" stroke="#cbdae5" stroke-width="1" />
+<text x="763" y="759" fill="#22394d" font-size="25" font-weight="720" text-anchor="start">运动原理  ·  转动 → 直线移动</text>
+<rect x="763" y="790" width="257" height="93" rx="8" fill="#edf5fb" stroke="#d6e5ef" stroke-width="1" />
+<text x="777" y="826" fill="#275e81" font-size="23" font-weight="700" text-anchor="start">转动手轮</text>
+<text x="777" y="858" fill="#49647a" font-size="17" font-weight="500" text-anchor="start">丝杆随手轮旋转</text>
+<rect x="1042" y="790" width="257" height="93" rx="8" fill="#edf5fb" stroke="#d6e5ef" stroke-width="1" />
+<text x="1056" y="826" fill="#275e81" font-size="23" font-weight="700" text-anchor="start">导向约束</text>
+<text x="1056" y="858" fill="#49647a" font-size="17" font-weight="500" text-anchor="start">滑台与螺母无法随转</text>
+<rect x="1321" y="790" width="257" height="93" rx="8" fill="#edf5fb" stroke="#d6e5ef" stroke-width="1" />
+<text x="1335" y="826" fill="#275e81" font-size="23" font-weight="700" text-anchor="start">轴向进给</text>
+<text x="1335" y="858" fill="#49647a" font-size="17" font-weight="500" text-anchor="start">螺母带滑台左右移动</text>
+<text x="766" y="930" fill="#22394d" font-size="26" font-weight="720" text-anchor="start">导程 4 mm/圈  ·  位移 = 导程 × 转数</text>
+<path d="M 768 953 L 1585 953" fill="none" stroke="#cbdae5" stroke-width="2" />
+<text x="766" y="999" fill="#275e81" font-size="22" font-weight="680" text-anchor="start">正转 2 圈 → 向右 8 mm</text>
+<text x="1192" y="999" fill="#275e81" font-size="22" font-weight="680" text-anchor="start">反转 1 圈 → 向左 4 mm</text>
+</g>
+<text x="69" y="1084" fill="#49647a" font-size="18" font-weight="500" text-anchor="start">原创教学基准  ·  忽略间隙与变形  ·  正转定义为滑台向右</text>
+<text x="1613" y="1084" fill="#49647a" font-size="18" font-weight="500" text-anchor="end">工程审签与制造校核尚未进行</text>
+</g></svg>

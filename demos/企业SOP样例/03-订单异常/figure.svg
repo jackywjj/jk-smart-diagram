@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="917" viewBox="0 0 1440 917" role="img" aria-labelledby="figure-title figure-desc" xml:lang="zh-CN">
+  <title id="figure-title">订单改址异常处理</title>
+  <desc id="figure-desc">订单运营按履约状态及地址完整性依次判断。已出库转客服，状态不明查仓库，地址信息缺失时补齐，未出库完整地址走主管审批，执行前复查。</desc>
+  <style>
+    text {
+      font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      font-synthesis: none;
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#076F62"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#8A421D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1440" height="917" rx="0" fill="#F7F9FC"/>
+  <rect x="72" y="52" width="34" height="5" rx="2" fill="#076F62"/>
+  <text x="120" y="62" font-size="22" fill="#076F62" font-weight="600" text-anchor="start">订单运营 · 异常判断图</text>
+  <text x="1368" y="62" font-size="21" fill="#3B5568" font-weight="500" text-anchor="end">OPS-03 / v1.0</text>
+  <text x="72" y="135" font-size="56" fill="#132B3C" font-weight="650" text-anchor="start">订单改址异常处理</text>
+  <g id="priority" aria-label="判断顺序">
+  <rect x="72" y="178" width="1296" height="78" rx="12" fill="#E6F2F0"/>
+  <text x="94" y="225" font-size="23" fill="#076F62" font-weight="650" text-anchor="start">判断顺序</text>
+  <text x="222" y="225" font-size="25" fill="#132B3C" font-weight="400" text-anchor="start">收到改址请求后，先查履约状态，从上往下匹配，命中一条即处理。</text>
+  </g>
+  <rect x="72" y="290" width="1296" height="528" rx="13" fill="#FFFFFF" stroke="#D8E1E7"/>
+  <rect x="73" y="291" width="1294" height="59" rx="11" fill="#132B3C"/>
+  <rect x="73" y="334" width="1294" height="16" rx="0" fill="#132B3C"/>
+  <text x="158" y="329" font-size="23" fill="#FFFFFF" font-weight="650" text-anchor="start">判断条件</text>
+  <text x="464" y="329" font-size="23" fill="#FFFFFF" font-weight="650" text-anchor="start">处理动作</text>
+  <text x="1022" y="329" font-size="23" fill="#FFFFFF" font-weight="650" text-anchor="start">原工单留痕</text>
+  <g id="dispatched" aria-label="已出库">
+  <path d="M73 350 H1367" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <rect x="92" y="369" width="49" height="34" rx="7" fill="#DDEDE9"/>
+  <text x="116.5" y="393" font-size="19" fill="#076F62" font-weight="650" text-anchor="middle">01</text>
+  <text x="158" y="395" font-size="25" fill="#132B3C" font-weight="650" text-anchor="start">已出库</text>
+  <text x="464" y="395" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">转客服发起承运商改址申请。</text>
+  <text x="1022" y="395" font-size="23" fill="#3B5568" font-weight="500" text-anchor="start">转交单号、承运商回执</text>
+  </g>
+  <g id="status-unknown" aria-label="履约状态不明">
+  <rect x="73" y="446" width="1294" height="106" rx="0" fill="#F0F5F7"/>
+  <path d="M73 446 H1367" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <rect x="92" y="465" width="49" height="34" rx="7" fill="#DDEDE9"/>
+  <text x="116.5" y="489" font-size="19" fill="#076F62" font-weight="650" text-anchor="middle">02</text>
+  <text x="158" y="491" font-size="25" fill="#132B3C" font-weight="650" text-anchor="start">履约状态不明</text>
+  <text x="464" y="491" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">暂停改址，请仓库确认。</text>
+  <text x="464" y="525" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">收到回执后重新查状态，再匹配。</text>
+  <text x="1022" y="491" font-size="23" fill="#3B5568" font-weight="500" text-anchor="start">仓库回执</text>
+  </g>
+  <g id="address-incomplete" aria-label="未出库">
+  <path d="M73 552 H1367" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <rect x="92" y="571" width="49" height="34" rx="7" fill="#DDEDE9"/>
+  <text x="116.5" y="595" font-size="19" fill="#076F62" font-weight="650" text-anchor="middle">03</text>
+  <text x="158" y="597" font-size="25" fill="#132B3C" font-weight="650" text-anchor="start">未出库</text>
+  <text x="158" y="631" font-size="22" fill="#3B5568" font-weight="500" text-anchor="start">地址不完整</text>
+  <text x="464" y="597" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">通过客服退回，要求补齐。</text>
+  <text x="464" y="631" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">补齐后重新查状态，再匹配。</text>
+  <text x="1022" y="597" font-size="23" fill="#3B5568" font-weight="500" text-anchor="start">缺失字段</text>
+  </g>
+  <g id="approval" aria-label="未出库">
+  <rect x="73" y="658" width="1294" height="151" rx="0" fill="#F0F5F7"/>
+  <path d="M73 658 H1367" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <rect x="92" y="677" width="49" height="34" rx="7" fill="#DDEDE9"/>
+  <text x="116.5" y="701" font-size="19" fill="#076F62" font-weight="650" text-anchor="middle">04</text>
+  <text x="158" y="703" font-size="25" fill="#132B3C" font-weight="650" text-anchor="start">未出库</text>
+  <text x="158" y="737" font-size="22" fill="#3B5568" font-weight="500" text-anchor="start">地址完整</text>
+  <text x="464" y="703" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">提交运营主管审批。通过且复查仍未出库才改址。</text>
+  <text x="464" y="737" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">复查发现状态变化，回到表首重新判断。</text>
+  <text x="464" y="771" font-size="23" fill="#132B3C" font-weight="500" text-anchor="start">审批驳回，记录原因并结束申请。</text>
+  <text x="1022" y="703" font-size="23" fill="#3B5568" font-weight="500" text-anchor="start">审批结论（驳回原因）</text>
+  <text x="1022" y="737" font-size="23" fill="#3B5568" font-weight="500" text-anchor="start">实际改址结果</text>
+  </g>
+  <path d="M436 350 V809 M990 350 V809" fill="none" stroke="#D8E1E7" stroke-width="1"/>
+  <g id="address-fields" aria-label="完整地址定义">
+  <text x="72" y="877" font-size="20" fill="#3B5568" font-weight="500" text-anchor="start">完整地址  收货人、联系方式、详细地址</text>
+  <text x="1368" y="877" font-size="20" fill="#3B5568" font-weight="500" text-anchor="end">合成样例 · 待业务复核</text>
+  </g>
+</svg>

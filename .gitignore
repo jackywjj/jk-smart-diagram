@@ -1,0 +1,34 @@
+# Local maintenance and agent state
+维护记录.md
+_knowledge_base/
+/AGENTS.md
+/.agents/
+/.codex/
+/.aws/
+
+# Private configuration, credentials and customer jobs
+.env
+.env.*
+!.env.example
+*.local.json
+*.key
+*.pem
+/inputs/
+/customer-assets/
+/output/
+/outputs/
+/tmp/
+
+# Python, editors and OS
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+*.swp
+*.tmp
+*~
+.DS_Store
+._*
+Thumbs.db

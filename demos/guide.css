@@ -1,0 +1,183 @@
+:root {
+  --ink: #10203b;
+  --blue: #2459e1;
+  --muted: #52617a;
+  --ice: #eff5ff;
+  --line: #dce5f2;
+  --orange: #ff9200;
+  font: 16px/1.75 "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--ink);
+  scroll-padding-top: 20px;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, ol, figure { margin: 0 }
+ol { list-style: none; padding: 0 }
+a { text-decoration: none; color: inherit }
+button { border: 0; padding: 0; color: inherit; background: none; font: inherit; cursor: pointer }
+a:hover, summary:hover { color: var(--blue) }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
+.wrap { width: min(1160px, 88%); margin-inline: auto }
+.symbols { position: absolute; width: 0; height: 0 }
+.icon, figcaption svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round }
+.bar, .brand, nav, .source, .actions, .button, .links, .links a, .prompt button, footer .wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bar { min-height: 76px; justify-content: space-between }
+.brand { font-size: 21px; font-weight: 750; letter-spacing: -.04em; gap: 11px }
+.brand svg { width: 35px; color: var(--blue) }
+nav { gap: clamp(24px, 3vw, 46px); font-weight: 550; font-size: 15px }
+.source { padding: 7px 13px; font: 600 14px/1.5 Menlo, monospace; border: 1px solid var(--line); border-radius: 9px }
+.source .icon { width: 14px }
+.hero {
+  background-color: var(--ice);
+  background-image: radial-gradient(#ccdaf4 1px, transparent 1px);
+  background-size: 20px 20px;
+  border-block: 1px solid var(--line);
+}
+.intro { display: grid; grid-template-columns: 39fr 56fr; gap: 5%; align-items: center; padding-block: 70px 75px }
+.kicker { color: var(--blue); display: flex; align-items: center; gap: 10px; font: 700 13px Arial, sans-serif; letter-spacing: .15em }
+.kicker::before { content: ""; width: 26px; height: 3px; background: currentColor }
+h1 { margin: 19px 0 27px; font-size: clamp(45px, 4.7vw, 66px); font-weight: 800; line-height: 1.19; letter-spacing: -.045em }
+h1 span { color: var(--blue); position: relative; white-space: nowrap }
+h1 svg { position: absolute; width: 100%; left: 0; bottom: -.11em }
+.lead p { font-size: 17px; max-width: 25em; color: var(--muted); font-weight: 500 }
+.actions { gap: 14px; margin-top: 30px }
+.button { justify-content: center; border-radius: 10px; font-weight: 600; padding: 10px 24px; background: white; border: 1px solid #cbd8ed; gap: 15px }
+.primary { background: var(--blue); color: white; border-color: var(--blue); box-shadow: 0 5px 14px #2459e127 }
+.primary:hover { background: #1745bf; color: white }
+.sheet {
+  background: white;
+  padding: 7.5% 5% 4%;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 15px 38px #28478516, 0 3px 7px #28478514;
+  transform: rotate(-2deg);
+  position: relative;
+  color: #141d30;
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  width: 24%; height: 11%; top: -5%; left: 38%;
+  background: #ffcc59c9;
+  transform: rotate(5deg);
+  clip-path: polygon(0 0,100% 0,99% 20%,100% 42%,99% 60%,100% 80%,99% 100%,0 100%,1% 80%,0 60%,1% 40%,0 20%);
+}
+figcaption { display: inline-block; font: bold clamp(21px, 2.15vw, 31px)/1.3 "Kaiti SC", KaiTi, STKaiti, serif; position: relative; letter-spacing: .06em }
+figcaption svg { position: absolute; width: .94em; right: -1.15em; top: -.4em; stroke: var(--orange); stroke-width: 3 }
+.sheet ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5%; margin: 7% 0 6% }
+.sheet li { position: relative; font-size: clamp(14px, 1.25vw, 18px); font-weight: 650 }
+.scene { display: block; aspect-ratio: 1.69; background: url("画风对照/pb-17-art.png") 50% 1% / 119% auto no-repeat; margin-bottom: 10% }
+/* Keep the original sheet's horizontal dividers outside the three scenes. */
+li:nth-child(2) .scene { background-position-y: 52%; clip-path: inset(4% 0 0) }
+li:nth-child(3) .scene { background-position-y: 100%; clip-path: inset(9% 0 0) }
+.sheet b { display: inline-block; width: 1.55em; margin-right: .4em; background: var(--blue); color: white; font: bold .87em/1.55 Arial, sans-serif; border-radius: 50% }
+.sketch { position: absolute; width: 22%; height: auto; top: 24%; right: -20%; color: var(--blue) }
+.sheet a { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 13px }
+.sheet a:hover { color: var(--blue) }
+section { padding-block: 62px }
+section + section { border-top: 1px solid var(--line) }
+h2 { font-size: clamp(26px, 2.6vw, 36px); letter-spacing: -.035em; line-height: 1.35 }
+h3 { font-size: 20px; line-height: 1.5 }
+p { color: var(--muted) }
+.sub { margin-top: 10px }
+.steps, .styles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5%; margin-top: 32px }
+.steps { counter-reset: order }
+.steps li { counter-increment: order; position: relative }
+.steps li:not(:last-child)::after { content: ""; position: absolute; top: 24px; left: 72px; width: calc(100% - 72px); border-top: 2px dashed var(--line) }
+.steps .icon { display: block; padding: 11px; width: 50px; height: 50px; color: var(--blue); background: var(--ice); border-radius: 13px; stroke-width: 1.7; margin-bottom: 18px }
+.steps h3::before { content: "0" counter(order); font: 700 17px Menlo, monospace; margin-right: 12px; color: var(--blue) }
+.steps p, .styles p, .detail p { margin-top: 8px; font-size: 15px }
+code { font: .94em/1.7 Menlo, Consolas, monospace; overflow-wrap: anywhere }
+.choices, .links { display: flex; flex-wrap: wrap; margin-block: 25px; gap: 10px }
+.choices button { font-size: 15px; font-weight: 550; padding: 7px 20px; border-radius: 22px; border: 1px solid var(--line) }
+.choices button:hover { border-color: var(--blue) }
+.choices [aria-pressed=true] { background: var(--blue); color: white; border-color: var(--blue) }
+.example { display: grid; grid-template-columns: 58fr 42fr; border: 1px solid var(--line); border-radius: 18px; overflow: hidden }
+.preview { background: var(--ice); padding: 5%; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 18px }
+.preview img { width: 100%; max-height: 420px; object-fit: contain; filter: drop-shadow(0 3px 10px #10203b1a) }
+.preview span { display: flex; align-items: center; gap: 4px; font-size: 14px }
+.detail { padding: clamp(22px, 3vw, 42px); align-self: center }
+small { color: var(--blue); font-size: 14px; font-weight: 650 }
+.detail h3 { font-size: 24px; margin-top: 5px }
+.prompt { background: #f5f7fc; padding: 18px; margin-top: 22px; border-radius: 10px; font-size: 14px }
+.prompt div { display: flex; gap: 10px; justify-content: space-between }
+.prompt p { color: var(--ink); font-size: 14px; user-select: all }
+.links, .prompt button, details a { color: var(--blue); font-size: 14px; font-weight: 600 }
+.links { margin-bottom: 0; gap: 12px 24px }
+.links a:hover, .prompt button:hover, details a:hover { text-decoration: underline }
+.note { font-size: 13px; margin-top: 16px }
+.styles { gap: 3% }
+.styles img { display: block; width: 100%; aspect-ratio: 1.96; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--line) }
+.styles a:first-child img { object-position: 50% 1.5% }
+.styles h3 { margin-top: 17px; font-size: 18px }
+.styles small { margin-right: 6px; font-family: Menlo, monospace }
+.posters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; margin-top: 28px }
+.posters article { display: flex; flex-direction: column }
+.posters img { display: block; width: 100%; aspect-ratio: 297 / 420; border: 1px solid var(--line); box-shadow: 0 5px 18px #10203b10 }
+.posters a:hover img { border-color: var(--blue) }
+.posters h3 { margin: 18px 0 6px; font-size: 18px }
+.posters p { font-size: 15px; margin-bottom: 10px }
+.posters .links { margin-top: auto; gap: 6px 16px }
+.print-links { flex-wrap: wrap; font-size: 15px; margin: 34px 0 20px }
+#posters .prompt { margin-top: 20px }
+.steps + details, .sub + details { margin-top: 28px }
+details { border-block: 1px solid var(--line) }
+details + details { border-top: 0 }
+summary { cursor: pointer; padding: 18px 0; font-weight: 600; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; float: right; font: 22px Arial; color: var(--blue) }
+details[open] summary::after { content: "−" }
+details p { margin-bottom: 14px }
+pre { padding: 18px; overflow-x: auto; background: var(--ice); font-size: 14px; border-radius: 10px; margin: 0 0 24px }
+footer { background: var(--ice); color: var(--muted); font-size: 14px }
+footer .wrap { padding-block: 23px; justify-content: space-between }
+@media (max-width: 960px) {
+  .wrap { width: 92% }
+  .intro { grid-template-columns: 42fr 55fr; gap: 3%; padding-block: 50px }
+  .lead p { font-size: 15px }
+  .sheet li { font-size: 13px }
+  .sheet a { font-size: 12px }
+  .example { grid-template-columns: 1fr }
+  .preview { padding: 24px }
+  .styles h3 { font-size: 16px }
+  .styles small { display: block }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(89%, 540px) }
+  .bar { flex-wrap: wrap; padding-top: 13px }
+  .brand { font-size: 18px }
+  .brand svg { width: 29px }
+  .source { font-size: 12px; padding: 4px 8px }
+  nav { order: 1; width: 100%; justify-content: space-between; gap: 2px; font-size: clamp(12px, 3.45vw, 14px); padding-block: 7px 13px }
+  .intro, .steps, .styles, .posters { grid-template-columns: 1fr; gap: 30px }
+  .intro { padding-block: 42px; gap: 50px }
+  h1 { font-size: clamp(41px, 11vw, 53px); margin: 15px 0 22px }
+  .actions { margin-top: 22px }
+  .button { padding: 9px 19px; font-size: 15px }
+  .sheet { padding: 9% 4% 4% }
+  .sheet li { font-size: clamp(11px, 3.25vw, 15px) }
+  .sheet b { margin-right: .22em }
+  section { padding-block: 38px }
+  .steps li { padding-left: 58px }
+  .steps .icon { width: 42px; height: 42px; padding: 9px; position: absolute; left: 0; top: 1px }
+  .steps li:not(:last-child)::after { left: 20px; top: 54px; height: calc(100% - 32px); width: 0; border-top: 0; border-left: 2px dashed var(--line) }
+  h3, .styles h3 { font-size: 18px }
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); margin-block: 18px }
+  .choices button { padding-inline: 0; font-size: 14px }
+  .preview, .detail { padding: 17px }
+  .detail h3 { font-size: 21px }
+  .styles small { display: inline }
+  .links { gap: 12px 17px }
+  footer { font-size: 12px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root { scroll-behavior: smooth }
+  .button, .sheet, .styles img { transition: transform .22s }
+  @media (hover:hover) {
+    .button:hover, .styles a:hover img { transform: translateY(-3px) }
+    .sheet:hover { transform: rotate(0) }
+  }
+}
