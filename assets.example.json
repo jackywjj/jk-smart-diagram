@@ -1,5 +1,5 @@
 [
-  {"id": "company-logo", "type": "logo", "file": "customer-assets/logo.png", "x": 32, "y": 24, "width": 160},
-  {"id": "contact-code", "type": "qr", "file": "customer-assets/qr.png", "x": 760, "y": 740},
-  {"id": "approved-badge", "type": "custom", "file": "customer-assets/badge.png", "x": 32, "y": 820, "width": 96}
+  {"id": "company-logo", "type": "logo", "file": "customer-assets/logo.png", "position": "top-right", "marginX": "3%", "marginY": "3%", "width": "15%", "fit": "contain"},
+  {"id": "contact-code", "type": "qr", "file": "customer-assets/qr.png", "position": "bottom-right", "marginX": 32, "marginY": 32},
+  {"id": "site-photo", "type": "custom", "file": "customer-assets/photo.jpg", "position": "bottom-left", "marginX": 24, "marginY": 24, "width": 480, "height": 320, "fit": "cover", "focus": "left"}
 ]

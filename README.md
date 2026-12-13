@@ -38,6 +38,12 @@ python3 scripts/print_pdf.py --paper A4 --output outputs/checklist.pdf demos/出
 
 三张样稿分别采用 PB-38 等距流程图解、PB-17 小豆人涂鸦和 PB-15 极简线稿。可直接试印，实际张贴前请用本场有效制度核对内容，补齐联系人并完成审批。
 
+## 给已有图稿加 Logo 或照片
+
+指定底图和已授权素材，直接描述放在哪里、放多大、是否允许裁切。Skill 会检查文件、计算位置并在本地合成。可在[静态指南](demos/index.html#assets)中试选方位和尺寸，复制指令后与实际文件一起发给 Skill。
+
+> 用 $jk-smart-diagram 给附件海报加上 logo.png，放右上角，宽占画布 15%，距右边和上边各 3%。把现场照 photo.jpg 放在左下角，铺满 480 × 320 像素，裁切时保留左侧主体。不要挡住步骤，交付 PNG。
+
 ## 模型、素材和依赖
 
 基础制图可以独立运行，**没有必装的其他 Skill**。需要插画时默认使用宿主内置工具，也可以按[模型配置示例](config.example.json)接入外部服务。公司 Logo、二维码及其他定制内容必须由客户指定文件，使用 Python 在本地合成。详见[素材清单示例](assets.example.json)和[配置、命令与验收](references/image-workflow.md)。

@@ -123,6 +123,22 @@ small { color: var(--blue); font-size: 14px; font-weight: 650 }
 .posters .links { margin-top: auto; gap: 6px 16px }
 .print-links { flex-wrap: wrap; font-size: 15px; margin: 34px 0 20px }
 #posters .prompt { margin-top: 20px }
+.asset-demo { display: grid; grid-template-columns: 2fr 3fr; gap: 5%; margin-block: 28px; align-items: center }
+.asset-board {
+  position: relative; aspect-ratio: 1.6; border: 1px solid var(--line); border-radius: 12px;
+  background: linear-gradient(90deg, var(--line) 1px, transparent 1px), linear-gradient(var(--line) 1px, transparent 1px), var(--ice);
+  background-size: calc(100% / 3) calc(100% / 3); color: var(--blue)
+}
+.asset-board > [hidden] { display: none }
+.asset-board > * { position: absolute; width: 15%; right: 3%; top: 3% }
+#sample-photo { object-fit: cover; border-radius: 4px }
+#sample-qr { width: 22%; aspect-ratio: 1; background: white; border: 1px dashed; font-size: 12px }
+#sample-qr:not([hidden]) { display: grid; place-content: center }
+.asset-caption { margin-top: 8px; font-size: 13px; text-align: center; color: var(--muted) }
+.asset-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 18px; font-size: 14px }
+.asset-controls select, .asset-controls input { display: block; margin: 4px 0 0; accent-color: var(--blue) }
+.asset-controls select { padding: 6px; color: inherit; background: white; font: inherit; border: 1px solid var(--line); border-radius: 6px }
+.asset-controls output { color: var(--blue); font-weight: 700 }
 .steps + details, .sub + details { margin-top: 28px }
 details { border-block: 1px solid var(--line) }
 details + details { border-top: 0 }
@@ -141,6 +157,8 @@ footer .wrap { padding-block: 23px; justify-content: space-between }
   .sheet li { font-size: 13px }
   .sheet a { font-size: 12px }
   .example { grid-template-columns: 1fr }
+  .asset-demo { grid-template-columns: 1fr; gap: 18px }
+  .asset-board { max-width: 480px; margin-inline: auto }
   .preview { padding: 24px }
   .styles h3 { font-size: 16px }
   .styles small { display: block }

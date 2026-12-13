@@ -89,3 +89,42 @@ document.querySelectorAll(".prompt button").forEach(button => {
     resetLabel = setTimeout(() => { label.textContent = "复制指令"; }, 3000);
   });
 });
+
+const assetKind = find("#asset-kind");
+const position = find("#asset-position");
+const assetWidth = find("#asset-width");
+const assetFit = find("#asset-fit");
+
+function updateAsset() {
+  const kind = assetKind.value;
+  const qr = kind === "qr";
+  const cover = kind === "photo" && assetFit.selectedIndex === 1;
+  const width = assetWidth.value + "%";
+  const col = position.selectedIndex % 3;
+  const row = Math.floor(position.selectedIndex / 3);
+  const edges = [["左边", "", "右边"][col], ["上边", "", "下边"][row]].filter(Boolean);
+  const margin = edges.length ? "，距" + edges.join("和") + (edges.length === 2 ? "各" : "") + " 3%" : "";
+
+  find("#asset-size").hidden = qr;
+  find("#asset-fit-label").hidden = kind !== "photo";
+  find("#asset-size output").textContent = width;
+  document.querySelectorAll(".asset-board > *").forEach(el => {
+    el.toggleAttribute("hidden", el.id !== "sample-" + kind);
+  });
+  const sample = find("#sample-" + kind);
+  sample.style.width = qr ? "" : width;
+  sample.style.aspectRatio = cover ? "4 / 3" : "";
+  sample.style.inset = ["3%", "50%", "97%"][row] + " auto auto " + ["3%", "50%", "97%"][col];
+  sample.style.transform = 'translate(' + (-50 * col) + '%, ' + (-50 * row) + '%)';
+
+  const file = {logo: "logo.png", photo: "photo.jpg", qr: "qr.png"}[kind];
+  const fit = qr ? "保留原尺寸和完整白边，单独留位，交付前提示我扫码核对"
+    : cover ? "允许等比裁切铺满 4∶3 的区域，保留中心主体"
+    : kind === "logo" ? "保留透明背景，等比完整显示" : "等比完整显示，不裁切";
+  const size = qr ? "" : "，宽占画布 " + width;
+  find("#asset-request").textContent = "用 $jk-smart-diagram 把我指定的 " + file + " 放在附件底图的" +
+    position.value + size + margin + "。" + fit + "。请在本地合成，检查遮挡，交付 PNG 预览。";
+  find("#copy-asset span").textContent = "复制指令";
+}
+[assetKind, position, assetWidth, assetFit].forEach(control => control.addEventListener("input", updateAsset));
+updateAsset();

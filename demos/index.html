@@ -198,12 +198,40 @@
 
     <section id="assets" class="wrap">
       <h2>模型与客户素材</h2>
-      <p class="sub">基础制图无需额外 Skill。插画模型只画无品牌底图，客户指定的 Logo、二维码和照片由 Python 在本地叠加。</p>
+      <p class="sub">试选素材、位置和大小，复制指令后，与底图和指定文件一起发给 Skill。这里仅用示例图预演布局，不读取或上传客户文件。</p>
+      <div class="asset-demo">
+        <div>
+          <div class="asset-board" aria-hidden="true">
+            <svg id="sample-logo" viewBox="0 0 96 34">
+              <rect width="96" height="34" rx="6" fill="currentColor"/>
+              <path d="m10 23 8-14 8 14Z" fill="white"/>
+              <text x="32" y="23" fill="white" font-family="sans-serif" font-size="18" font-weight="700">LOGO</text>
+            </svg>
+            <img hidden id="sample-photo" loading="lazy" src="画风对照/pb-38-art.webp" alt="">
+            <span hidden id="sample-qr">原尺寸</span>
+          </div>
+          <p class="asset-caption">位置示意 · 实际尺寸按底图与素材计算</p>
+        </div>
+        <div>
+          <div class="asset-controls">
+            <label>素材<select id="asset-kind"><option value="logo">公司 Logo</option><option value="photo">外部图片</option><option value="qr">二维码</option></select></label>
+            <label>方位<select id="asset-position"><option>左上角</option><option>顶部居中</option><option selected>右上角</option><option>左侧居中</option><option>正中间</option><option>右侧居中</option><option>左下角</option><option>底部居中</option><option>右下角</option></select></label>
+            <label id="asset-size">宽度占比 <output for="asset-width">15%</output><input id="asset-width" type="range" min="10" max="35" value="15"></label>
+            <label hidden id="asset-fit-label">图片适配<select id="asset-fit"><option>完整显示</option><option>裁切铺满 4∶3</option></select></label>
+          </div>
+          <div class="prompt">
+            <div><strong>素材合成指令</strong><button id="copy-asset" aria-controls="asset-request"><svg class="icon"><use href="#copy"/></svg><span aria-live="polite">复制指令</span></button></div>
+            <p id="asset-request">用 $jk-smart-diagram 把我指定的 logo.png 放在附件底图的右上角，宽占画布 15%，距右边和上边各 3%。保留透明背景，等比完整显示。在本地合成并交付 PNG 预览。</p>
+          </div>
+        </div>
+      </div>
       <details>
-        <summary>如何指定 Logo 和二维码？</summary>
-        <p>请客户逐项指定已授权文件。缺件或版本不明时先暂停。将<a href="../assets.example.json">素材清单示例</a>另存为 <code>assets.local.json</code>，按实际文件和预留位置填写。二维码使用自带完整留白的正方形 PNG，保持原尺寸。</p>
-        <p>以下命令在项目根目录执行，需要 Python 和 Pillow。先核验素材，再准备底稿，最后合成并按投放尺寸扫码确认。</p>
+        <summary>素材怎么交给 Skill 处理？</summary>
+        <p>请把指令里的示例文件名换成已授权的附件名。可把多条指令合并发送，也可直接说「左下角，宽 240 像素」或「在 480 × 320 的框里裁切铺满，优先保留右侧」。Logo 始终完整显示，二维码请提供带完整留白的正方形 PNG，按原尺寸放置。</p>
+        <p>Skill 会代填<a href="../assets.example.json">素材清单</a>，在本地检查、适配和合成。缺件或版本不明时先暂停。模型只画无品牌底图。交付前检查遮挡和裁切，二维码按投放尺寸扫码复核。</p>
+        <p>需要手动复核时，在项目根目录用 Python 和 Pillow 运行以下命令。</p>
         <pre><code>python3.11 scripts/compose.py --assets assets.local.json --check
+python3.11 scripts/compose.py --assets assets.local.json --base outputs/figure.svg --check
 python3.11 scripts/compose.py --assets assets.local.json --base outputs/figure.svg --output outputs/final.svg</code></pre>
       </details>
       <details>
