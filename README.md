@@ -8,6 +8,8 @@
 
 **可视化使用指南** [快速上手、现场海报、六个图解案例与画风对照](demos/index.html)
 
+直接打开 `demos/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
+
 **作者** [Jacky Wu](references/author.md)
 
 ## 使用与交付

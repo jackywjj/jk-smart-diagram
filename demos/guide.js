@@ -54,7 +54,8 @@ buttons.forEach((button, index) => {
   button.addEventListener("click", () => {
     const item = cases[index];
     buttons.forEach(other => other.setAttribute("aria-pressed", String(other === button)));
-    preview.href = picture.src = item.dir + "/preview.png";
+    preview.href = item.dir + "/preview.png";
+    picture.src = item.dir + "/preview.webp";
     picture.alt = item.title + " · " + item.kind;
     find("#kind").textContent = item.kind;
     find("#title").textContent = item.title;
