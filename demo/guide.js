@@ -1,4 +1,4 @@
-// The hosted site contains demos/ only. Keep the original relative links offline.
+// The hosted site contains demo/ only. Keep the original relative links offline.
 if (location.protocol === "https:" || location.protocol === "http:") {
   const repository = "https://github.com/jackywjj/jk-smart-diagram/blob/main/";
   document.querySelectorAll('a[href^="../"]').forEach(link => {

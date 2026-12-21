@@ -6,9 +6,9 @@
 
 **运行入口** [SKILL.md](SKILL.md)
 
-**可视化使用指南** [在线浏览快速上手、现场海报、六个图解案例与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demos/index.html)
+**可视化使用指南** [在线浏览快速上手、现场海报、六个图解案例与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
 
-直接打开 `demos/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
+直接打开 `demo/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
 
 **作者** [Jacky Wu](references/author.md)
 
@@ -27,20 +27,20 @@
 已有最终 PNG 或 JPEG 时，可在项目根目录运行下列命令。生成的 PDF 每图一页，输出目录已由 Git 忽略。
 
 ```sh
-python3 scripts/print_pdf.py --paper A4 --output outputs/checklist.pdf demos/出猪现场海报/03-交接核对.png
+python3 scripts/print_pdf.py --paper A4 --output outputs/checklist.pdf demo/出猪现场海报/03-交接核对.png
 ```
 
 ## 现场 SOP 宣传与打印
 
 将同一份作业文件按张贴位置拆开。班前看板讲作业顺序，操作点提醒何时暂停和上报，交接台提供可手写的勾选单。支持 A3/A4 打印 PDF、可编辑 SVG、高清 PNG 和逐项来源。详见[现场打印规则](references/enterprise-sop.md#现场宣传与打印)。
 
-**猪场出猪 Demo**　[图文使用指南](demos/index.html#posters) · [A3 三页打印稿](demos/出猪现场海报/出猪现场海报-A3.pdf) · [A4 三页打印稿](demos/出猪现场海报/出猪现场海报-A4.pdf) · [单页文件、源稿与复用指令](demos/出猪现场海报/README.md)
+**猪场出猪 Demo**　[图文使用指南](demo/index.html#posters) · [A3 三页打印稿](demo/出猪现场海报/出猪现场海报-A3.pdf) · [A4 三页打印稿](demo/出猪现场海报/出猪现场海报-A4.pdf) · [单页文件、源稿与复用指令](demo/出猪现场海报/README.md)
 
 三张样稿分别采用 PB-38 等距流程图解、PB-17 小豆人涂鸦和 PB-15 极简线稿。可直接试印，实际张贴前请用本场有效制度核对内容，补齐联系人并完成审批。
 
 ## 给已有图稿加 Logo 或照片
 
-指定底图和已授权素材，直接描述放在哪里、放多大、是否允许裁切。Skill 会检查文件、计算位置并在本地合成。可在[静态指南](demos/index.html#assets)中试选方位和尺寸，复制指令后与实际文件一起发给 Skill。
+指定底图和已授权素材，直接描述放在哪里、放多大、是否允许裁切。Skill 会检查文件、计算位置并在本地合成。可在[静态指南](demo/index.html#assets)中试选方位和尺寸，复制指令后与实际文件一起发给 Skill。
 
 > 用 $jk-smart-diagram 给附件海报加上 logo.png，放右上角，宽占画布 15%，距右边和上边各 3%。把现场照 photo.jpg 放在左下角，铺满 480 × 320 像素，裁切时保留左侧主体。不要挡住步骤，交付 PNG。
 
@@ -58,9 +58,9 @@ python3 scripts/print_pdf.py --paper A4 --output outputs/checklist.pdf demos/出
 
 ## 验证和演示
 
-下载完整项目后，用浏览器打开 `demos/index.html` 即可离线浏览。切换案例可查看图稿、复制示例指令、打开原始资料和来源索引。页面本身不调用模型。
+下载完整项目后，用浏览器打开 `demo/index.html` 即可离线浏览。切换案例可查看图稿、复制示例指令、打开原始资料和来源索引。页面本身不调用模型。
 
-[三种企业 SOP 图解](demos/企业SOP样例/README.md) · [三类首轮样例和测试报告](demos/首轮样例/README.md) · [三版画风 Demo](demos/画风对照/README.md)
+[三种企业 SOP 图解](demo/企业SOP样例/README.md) · [三类首轮样例和测试报告](demo/首轮样例/README.md) · [三版画风 Demo](demo/画风对照/README.md)
 
 三个图解模式已完成首轮实际样例。另有同一自助还书步骤的三版画风对照。工程样例通过内部一致性检查，专业审签待完成。
 
