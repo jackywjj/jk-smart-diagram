@@ -3,6 +3,8 @@
 _knowledge_base/
 /AGENTS.md
 /sbin/
+/tools/
+/demo/
 /.agents/
 /.codex/
 /.aws/
