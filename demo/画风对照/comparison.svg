@@ -4,7 +4,7 @@
 <g font-family="PingFang SC, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
 <rect x="0" y="0" width="1780" height="1000" fill="#f4f1e8" stroke="none" rx="0"/>
 <rect x="0" y="0" width="1780" height="9" fill="#292821" stroke="none" rx="0"/>
-<text x="44" y="59" fill="#645f54" font-size="21" font-weight="650">智能流程图解  /  画风对照</text>
+<text x="44" y="59" fill="#645f54" font-size="21" font-weight="650">Jacky的图解工坊  /  画风对照</text>
 <text x="44" y="125" fill="#292821" font-size="57" font-weight="730">同一个还书流程，三种画法</text>
 <text x="48" y="170" fill="#645f54" font-size="25" font-weight="500">扫码识别 → 核对归还结果 → 放入还书口</text>
 <path d="M 44 197 H 1736" fill="none" stroke="#c9c2b3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>

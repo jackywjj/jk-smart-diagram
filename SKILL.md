@@ -5,7 +5,7 @@ metadata:
   author: Jacky Wu
 ---
 
-# 智能流程图解
+# Jacky的图解工坊
 
 作者 [Jacky Wu](references/author.md) · [ecstorm@gmail.com](mailto:ecstorm@gmail.com) · [个人网站](https://jackywjj.github.io/)
 
