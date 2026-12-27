@@ -216,3 +216,37 @@ function showTopic() {
 topicTabs.forEach(el => el.addEventListener("click", () => { activeTopic = el; showTopic(); }));
 screenTabs.forEach(el => el.addEventListener("click", () => { activeSize = el; showTopic(); }));
 showTopic();
+
+const kitSheet = find("#kit-sheet");
+const kitButtons = document.querySelectorAll("[data-kit]");
+const kitNotes = {
+  old: "旧版要求在原单记录反馈时间。对照新版，核对新增的留痕字段。",
+  academy: "换用云舟学院的主色、署名和页脚。动作、交接条件和版号保持不变。",
+  "role-1-1": "第 04 步新增反馈渠道。检查单、培训下篇和手机卡也要同步修改。",
+  "role-2-1": "二线核对资料与回传结论的操作没有变化，正文和布局沿用。",
+  overview: "第 04 步仍由一线客服负责。标题未变，引用的第 4 条需要复核。",
+  lanes: "顺着编号看两次跨岗交接。新版没有改变关单岗位。",
+  "branch-1": "资料不全时在原工单写明缺项，退回一线补齐。该分支未变。",
+  matrix: "一线执行第 04 步，接收岗按跨岗出口推导。审批人须另查制度。",
+  "training-1": "先让学员回答谁核对资料、缺项退到哪里。登记与退回规则沿用。",
+  "training-2": "问学员关单前要在原单留下哪两项记录，再核对第 04 步答案。",
+  checklist: "抽查关单记录时，同时确认反馈时间和反馈渠道。",
+  "mobile-1": "现场查阅第 04 步的两项记录要求。点击预览打开竖版原图。"
+};
+function showKit(key) {
+  const variant = key === "old" || key === "academy";
+  kitSheet.value = variant ? "role-1-1" : key;
+  kitButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.kit === key)));
+  const title = kitSheet.selectedOptions[0].textContent;
+  const version = (key === "academy" ? "云舟学院" : "云舟服务中心") + (key === "old" ? " · V1.0" : " · V1.1");
+  const path = "企业套图/" + key;
+  find("#kit-version").textContent = version;
+  find("#kit-title").textContent = title;
+  find("#kit-note").textContent = kitNotes[key];
+  find("#kit-full img").alt = title + " · " + version;
+  find("#kit-full img").src = path + ".webp";
+  find("#kit-full").href = find("#kit-png").href = path + ".png";
+  find("#kit-svg").href = path + ".svg";
+}
+kitSheet.addEventListener("change", () => showKit(kitSheet.value));
+kitButtons.forEach(button => button.addEventListener("click", () => showKit(button.dataset.kit)));

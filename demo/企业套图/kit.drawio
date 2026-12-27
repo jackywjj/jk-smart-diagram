@@ -1,0 +1,514 @@
+<mxfile compressed="false">
+  <diagram id="overview" name="overview · 流程总览   /   客户工单如何升级与关闭">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="流程总览   /   客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="role-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="一线客服">
+          <mxGeometry as="geometry" x="44" y="192" width="263" height="64" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="01   登记并提交">
+          <mxGeometry as="geometry" x="44" y="256" width="263" height="132" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="when-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="提交二线">
+          <mxGeometry as="geometry" x="44" y="388" width="263" height="100" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="role-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="二线支持">
+          <mxGeometry as="geometry" x="353" y="192" width="263" height="64" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料">
+          <mxGeometry as="geometry" x="353" y="256" width="263" height="132" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="when-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="资料齐全">
+          <mxGeometry as="geometry" x="353" y="388" width="263" height="100" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="role-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="二线支持">
+          <mxGeometry as="geometry" x="662" y="192" width="263" height="64" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="03   处理并回传">
+          <mxGeometry as="geometry" x="662" y="256" width="263" height="132" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="when-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="交回一线">
+          <mxGeometry as="geometry" x="662" y="388" width="263" height="100" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="role-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="一线客服">
+          <mxGeometry as="geometry" x="971" y="192" width="263" height="64" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="04   反馈并关单">
+          <mxGeometry as="geometry" x="971" y="256" width="263" height="132" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="exceptions" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="另有 1 条分支，处理前请核对异常判断页。">
+          <mxGeometry as="geometry" x="44" y="532" width="1192" height="80" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-submit-step-review" source="step-submit" target="step-review" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-review-step-resolve" source="step-review" target="step-resolve" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-resolve-step-close" source="step-resolve" target="step-close" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="lanes" name="lanes · 跨岗泳道   /   按编号读主线，分支见异常判断页">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="跨岗泳道   /   按编号读主线，分支见异常判断页">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="lane-0" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="一线客服">
+          <mxGeometry as="geometry" x="44" y="174" width="152" height="218" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="track-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="196" y="174" width="1040" height="218" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="lane-1" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="二线支持">
+          <mxGeometry as="geometry" x="44" y="398" width="152" height="218" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="track-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="196" y="398" width="1040" height="218" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="01   登记并提交">
+          <mxGeometry as="geometry" x="210" y="240" width="228" height="86" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料">
+          <mxGeometry as="geometry" x="470" y="464" width="228" height="86" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="03   处理并回传">
+          <mxGeometry as="geometry" x="730" y="464" width="228" height="86" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="04   反馈并关单">
+          <mxGeometry as="geometry" x="990" y="240" width="228" height="86" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-submit-step-review" source="step-submit" target="step-review" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-review-step-resolve" source="step-review" target="step-resolve" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-step-resolve-step-close" source="step-resolve" target="step-close" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="role-1-1" name="role-1-1 · 岗位操作卡   /   一线客服">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="岗位操作卡   /   一线客服">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="01   登记并提交">
+          <mxGeometry as="geometry" x="44" y="176" width="264" height="208" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="知识库无法解决时，登记并提交工单号、问题描述、复现信息及已尝试操作。">
+          <mxGeometry as="geometry" x="308" y="176" width="928" height="94" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="out-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="提交二线 → 02   核对资料（二线支持）">
+          <mxGeometry as="geometry" x="308" y="270" width="928" height="114" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="04   反馈并关单">
+          <mxGeometry as="geometry" x="44" y="412" width="264" height="208" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="按结论反馈客户，在原工单记录反馈时间和反馈渠道，再标记为已关闭。">
+          <mxGeometry as="geometry" x="308" y="412" width="928" height="208" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="role-2-1" name="role-2-1 · 岗位操作卡   /   二线支持">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="岗位操作卡   /   二线支持">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料">
+          <mxGeometry as="geometry" x="44" y="176" width="264" height="208" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="核对问题描述、复现信息及已尝试的操作。">
+          <mxGeometry as="geometry" x="308" y="176" width="928" height="94" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="out-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="资料齐全 → 03   处理并回传（二线支持）&#10;资料不全，在原单写明缺项，退一线补齐后重提 → 01   登记并提交（一线客服）">
+          <mxGeometry as="geometry" x="308" y="270" width="928" height="114" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="03   处理并回传">
+          <mxGeometry as="geometry" x="44" y="412" width="264" height="208" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="处理后，在原工单写回结论和建议动作。">
+          <mxGeometry as="geometry" x="308" y="412" width="928" height="94" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="out-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="交回一线 → 04   反馈并关单（一线客服）">
+          <mxGeometry as="geometry" x="308" y="506" width="928" height="114" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="branch-1" name="branch-1 · 异常判断   /   二线支持 · 核对资料">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="异常判断   /   二线支持 · 核对资料">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="origin" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料&#10;核对问题描述、&#10;复现信息及已尝试的操作。">
+          <mxGeometry as="geometry" x="44" y="284" width="310" height="200" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="condition-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="资料齐全">
+          <mxGeometry as="geometry" x="478" y="176" width="454" height="182" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-0" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="二线支持&#10;03   处理并回传">
+          <mxGeometry as="geometry" x="986" y="176" width="250" height="182" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="condition-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="资料不全，在原单写明缺&#10;项，退一线补齐后重提">
+          <mxGeometry as="geometry" x="478" y="408" width="454" height="182" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-1" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="一线客服&#10;01   登记并提交">
+          <mxGeometry as="geometry" x="986" y="408" width="250" height="182" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-origin-condition-0" source="origin" target="condition-0" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-condition-0-step-0" source="condition-0" target="step-0" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-origin-condition-1" source="origin" target="condition-1" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell parent="1" edge="1" id="link-condition-1-step-1" source="condition-1" target="step-1" style="exitX=1;exitY=0.5;entryX=0;entryY=0.5;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#075E64;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="matrix" name="matrix · 责任矩阵   /   执行与接收">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="责任矩阵   /   执行与接收">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="column-0" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="步骤">
+          <mxGeometry as="geometry" x="44" y="176" width="284" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="column-1" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="一线客服">
+          <mxGeometry as="geometry" x="332" y="176" width="448" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="column-2" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="二线支持">
+          <mxGeometry as="geometry" x="784" y="176" width="448" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="01   登记并提交">
+          <mxGeometry as="geometry" x="44" y="240" width="284" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-submit-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="执行">
+          <mxGeometry as="geometry" x="332" y="240" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-submit-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="主线接收">
+          <mxGeometry as="geometry" x="784" y="240" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料">
+          <mxGeometry as="geometry" x="44" y="334" width="284" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-review-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="分支接收">
+          <mxGeometry as="geometry" x="332" y="334" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-review-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="执行">
+          <mxGeometry as="geometry" x="784" y="334" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="03   处理并回传">
+          <mxGeometry as="geometry" x="44" y="428" width="284" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-resolve-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="主线接收">
+          <mxGeometry as="geometry" x="332" y="428" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-resolve-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="执行">
+          <mxGeometry as="geometry" x="784" y="428" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="04   反馈并关单">
+          <mxGeometry as="geometry" x="44" y="522" width="284" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-close-0" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="执行">
+          <mxGeometry as="geometry" x="332" y="522" width="448" height="90" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="cell-close-1" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#075E64;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="—">
+          <mxGeometry as="geometry" x="784" y="522" width="448" height="90" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="training-1" name="training-1 · 岗前培训   /   谁来做，做完交给谁？">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="岗前培训   /   谁来做，做完交给谁？">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="01   登记并提交">
+          <mxGeometry as="geometry" x="44" y="168" width="340" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="answer-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="一线客服&#10;提交二线 → 02   核对资料（二线支持）">
+          <mxGeometry as="geometry" x="384" y="168" width="852" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="02   核对资料">
+          <mxGeometry as="geometry" x="44" y="402" width="340" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="answer-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="二线支持&#10;资料齐全 → 03   处理并回传（二线支持）&#10;资料不全，在原单写明缺项，退一线补齐后重提 → 01   登记并提交（一线客服）">
+          <mxGeometry as="geometry" x="384" y="402" width="852" height="216" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="training-2" name="training-2 · 岗前培训   /   谁来做，做完交给谁？">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="岗前培训   /   谁来做，做完交给谁？">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="03   处理并回传">
+          <mxGeometry as="geometry" x="44" y="168" width="340" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="answer-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="二线支持&#10;交回一线 → 04   反馈并关单（一线客服）">
+          <mxGeometry as="geometry" x="384" y="168" width="852" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=23;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="04   反馈并关单">
+          <mxGeometry as="geometry" x="44" y="402" width="340" height="216" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="answer-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=20;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="一线客服&#10;按结论反馈客户，在原工单记录反馈时间和反馈渠道，再标记为已关闭。">
+          <mxGeometry as="geometry" x="384" y="402" width="852" height="216" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="checklist" name="checklist · 执行检查单   /   按步骤核对">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="1280" pageHeight="720">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="1280" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="916" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="执行检查单   /   按步骤核对">
+          <mxGeometry as="geometry" x="32" y="80" width="1216" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="policy" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="652" width="570" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=18;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="602" y="652" width="646" height="48" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="□   01&#10;一线客服">
+          <mxGeometry as="geometry" x="44" y="166" width="236" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="知识库无法解决时，登记并提交工单号、问题描述、复现信息及已尝试操作。">
+          <mxGeometry as="geometry" x="280" y="166" width="956" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="□   02&#10;二线支持">
+          <mxGeometry as="geometry" x="44" y="281" width="236" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="核对问题描述、复现信息及已尝试的操作。">
+          <mxGeometry as="geometry" x="280" y="281" width="956" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="□   03&#10;二线支持">
+          <mxGeometry as="geometry" x="44" y="396" width="236" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="处理后，在原工单写回结论和建议动作。">
+          <mxGeometry as="geometry" x="280" y="396" width="956" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=21;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="□   04&#10;一线客服">
+          <mxGeometry as="geometry" x="44" y="511" width="236" height="107" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=19;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="按结论反馈客户，在原工单记录反馈时间和反馈渠道，再标记为已关闭。">
+          <mxGeometry as="geometry" x="280" y="511" width="956" height="107" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="mobile-1" name="mobile-1 · 客户工单如何升级与关闭">
+    <mxGraphModel page="1" pageScale="1" grid="0" pageWidth="720" pageHeight="1280">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell parent="1" vertex="1" id="band" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#162E40;fontSize=22;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="">
+          <mxGeometry as="geometry" x="0" y="0" width="720" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="brand" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="云舟服务中心">
+          <mxGeometry as="geometry" x="82" y="0" width="270" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="document" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=1;align=center;" value="CS-01 / V1.1">
+          <mxGeometry as="geometry" x="356" y="0" width="340" height="68" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="heading" style="rounded=0;html=0;strokeColor=none;fillColor=#FFFFFF;fontColor=#162E40;fontSize=34;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="客户工单如何升级与关闭">
+          <mxGeometry as="geometry" x="32" y="80" width="656" height="72" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=0;align=center;" value="合成示例 · 待业务复核 · 客服培训用稿">
+          <mxGeometry as="geometry" x="32" y="1208" width="656" height="56" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=26;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="01   登记并提交   /   一线客服">
+          <mxGeometry as="geometry" x="32" y="164" width="656" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-submit" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="知识库无法解决时，登记并提交工单号、&#10;问题描述、复现信息及已尝试操作。&#10;提交二线 → 02   核对资料（二线支持）">
+          <mxGeometry as="geometry" x="32" y="224" width="656" height="184" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-review" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=26;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="02   核对资料   /   二线支持">
+          <mxGeometry as="geometry" x="32" y="422" width="656" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-review" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="核对问题描述、复现信息及已尝试的操作。&#10;资料齐全 → 03   处理并回传（二线支持）&#10;资料不全，在原单写明缺项，退一线补齐后重提&#10;→ 01   登记并提交（一线客服）">
+          <mxGeometry as="geometry" x="32" y="482" width="656" height="184" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=26;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="03   处理并回传   /   二线支持">
+          <mxGeometry as="geometry" x="32" y="680" width="656" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-resolve" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="处理后，在原工单写回结论和建议动作。&#10;交回一线 → 04   反馈并关单（一线客服）">
+          <mxGeometry as="geometry" x="32" y="740" width="656" height="184" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="step-close" style="rounded=0;html=0;strokeColor=none;fillColor=#075E64;fontColor=#FFFFFF;fontSize=26;fontFamily=Noto Sans CJK SC;fontStyle=1;align=left;spacingLeft=10;" value="04   反馈并关单   /   一线客服">
+          <mxGeometry as="geometry" x="32" y="938" width="656" height="60" />
+        </mxCell>
+        <mxCell parent="1" vertex="1" id="action-close" style="rounded=0;html=0;strokeColor=none;fillColor=#EEF3F6;fontColor=#162E40;fontSize=24;fontFamily=Noto Sans CJK SC;fontStyle=0;align=left;spacingLeft=10;" value="按结论反馈客户，在原工单记录反馈&#10;时间和反馈渠道，再标记为已关闭。">
+          <mxGeometry as="geometry" x="32" y="998" width="656" height="184" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

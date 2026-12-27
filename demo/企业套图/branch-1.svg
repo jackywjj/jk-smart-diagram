@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>异常判断   /   二线支持 · 核对资料</title>
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" orient="auto" refX="11" refY="6" markerWidth="12" markerHeight="12">
+      <path d="M0 0L12 6L0 12Z" fill="#075E64" />
+    </marker>
+  </defs>
+  <g data-source="" id="band">
+    <rect x="0" y="0" width="1280" height="68" fill="#075E64" />
+  </g>
+  <g data-source="" id="brand">
+    <rect x="82" y="0" width="270" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="start" x="94" y="42.40" fill="#FFFFFF">云舟服务中心</text>
+  </g>
+  <g data-source="" id="document">
+    <rect x="916" y="0" width="340" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1086.0" y="42.40" fill="#FFFFFF">CS-01 / V1.1</text>
+  </g>
+  <g data-source="" id="heading">
+    <rect x="32" y="80" width="1216" height="72" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" data-bg="#FFFFFF" text-anchor="start" x="44" y="127.90" fill="#162E40">异常判断   /   二线支持 · 核对资料</text>
+  </g>
+  <g data-source="" id="policy">
+    <rect x="32" y="652" width="570" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="682.30" fill="#162E40">客户工单如何升级与关闭</text>
+  </g>
+  <g data-source="" id="review">
+    <rect x="602" y="652" width="646" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="925.0" y="682.30" fill="#162E40">合成示例 · 待业务复核 · 客服培训用稿</text>
+  </g>
+  <g data-source="S3" id="origin">
+    <rect x="44" y="284" width="310" height="200" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#075E64" text-anchor="middle" x="199.0" y="361.00" fill="#FFFFFF">02   核对资料</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#075E64" text-anchor="middle" x="199.0" y="391.00" fill="#FFFFFF">核对问题描述、</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#075E64" text-anchor="middle" x="199.0" y="421.00" fill="#FFFFFF">复现信息及已尝试的操作。</text>
+  </g>
+  <g data-source="S3" id="condition-0">
+    <rect x="478" y="176" width="454" height="182" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="705.0" y="275.05" fill="#162E40">资料齐全</text>
+  </g>
+  <g data-source="S3" id="step-0">
+    <rect x="986" y="176" width="250" height="182" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1111.0" y="258.60" fill="#FFFFFF">二线支持</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1111.0" y="290.10" fill="#FFFFFF">03   处理并回传</text>
+  </g>
+  <g data-source="S1 S2 S3" id="condition-1">
+    <rect x="478" y="408" width="454" height="182" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="705.0" y="489.80" fill="#162E40">资料不全，在原单写明缺</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="705.0" y="524.30" fill="#162E40">项，退一线补齐后重提</text>
+  </g>
+  <g data-source="S1 S2" id="step-1">
+    <rect x="986" y="408" width="250" height="182" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1111.0" y="490.60" fill="#FFFFFF">一线客服</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1111.0" y="522.10" fill="#FFFFFF">01   登记并提交</text>
+  </g>
+  <g data-to="condition-0" data-source="S3" id="link-origin-condition-0">
+    <title>资料齐全</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M354 384L478 267" stroke="#075E64" />
+  </g>
+  <g data-to="step-0" data-source="S3" id="link-condition-0-step-0">
+    <title>资料齐全</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M932 267L986 267" stroke="#075E64" />
+  </g>
+  <g data-to="condition-1" data-source="S1 S2 S3" id="link-origin-condition-1">
+    <title>资料不全，在原单写明缺项，退一线补齐后重提</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M354 384L478 499" stroke="#075E64" />
+  </g>
+  <g data-to="step-1" data-source="S1 S2 S3" id="link-condition-1-step-1">
+    <title>资料不全，在原单写明缺项，退一线补齐后重提</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M932 499L986 499" stroke="#075E64" />
+  </g>
+</svg>

@@ -6,11 +6,24 @@
 
 **运行入口** [SKILL.md](SKILL.md)
 
-**可视化使用指南** [在线浏览八种专题图解、多端案例、现场海报与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
+**可视化使用指南** [在线浏览企业套图、八种专题图解、多端案例、现场海报与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
 
 直接打开 `demo/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
 
 **作者** [Jacky Wu](references/author.md)
+
+## 企业套图、制度换版与原生编辑
+
+[在线对照一线岗位卡](https://aifarmnote.com/jk-smart-diagram/#enterprise) · [演示资料](demo/企业套图/README.md) · [使用说明](references/enterprise.md) · [PPTX](demo/企业套图/kit.pptx) · [Draw.io](demo/企业套图/kit.drawio)
+
+> 用 $jk-smart-diagram 对照两版 SOP，按品牌模板生成总览、泳道、岗位卡、异常判断、责任矩阵、培训问答、检查单和手机卡。列出变更条款和影响到的图，交付可编辑源稿。
+
+CS-01 新版增加了关单时记录反馈渠道的要求。查看[换版清单](demo/企业套图/changes.md)，核对哪 4 张图需要改字。用 Python 3.10+ 在项目根目录试跑。默认输出 SVG、Draw.io 和核对清单，安装 python-pptx 1.0.2 后加 `--pptx` 可导出横版演示稿。
+
+```sh
+D=demo/企业套图
+python3 scripts/enterprise.py "$D/current.json" --previous "$D/previous.json" --brand "$D/brand.json" --output outputs/cs11
+```
 
 ## 从资料到专题图解
 

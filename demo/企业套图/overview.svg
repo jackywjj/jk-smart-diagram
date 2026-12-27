@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>流程总览   /   客户工单如何升级与关闭</title>
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" orient="auto" refX="11" refY="6" markerWidth="12" markerHeight="12">
+      <path d="M0 0L12 6L0 12Z" fill="#075E64" />
+    </marker>
+  </defs>
+  <g data-source="" id="band">
+    <rect x="0" y="0" width="1280" height="68" fill="#075E64" />
+  </g>
+  <g data-source="" id="brand">
+    <rect x="82" y="0" width="270" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="start" x="94" y="42.40" fill="#FFFFFF">云舟服务中心</text>
+  </g>
+  <g data-source="" id="document">
+    <rect x="916" y="0" width="340" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1086.0" y="42.40" fill="#FFFFFF">CS-01 / V1.1</text>
+  </g>
+  <g data-source="" id="heading">
+    <rect x="32" y="80" width="1216" height="72" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" data-bg="#FFFFFF" text-anchor="start" x="44" y="127.90" fill="#162E40">流程总览   /   客户工单如何升级与关闭</text>
+  </g>
+  <g data-source="" id="policy">
+    <rect x="32" y="652" width="570" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="682.30" fill="#162E40">客户工单如何升级与关闭</text>
+  </g>
+  <g data-source="" id="review">
+    <rect x="602" y="652" width="646" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="925.0" y="682.30" fill="#162E40">合成示例 · 待业务复核 · 客服培训用稿</text>
+  </g>
+  <g data-source="S1 S2" id="role-submit">
+    <rect x="44" y="192" width="263" height="64" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="175.5" y="231.00" fill="#075E64">一线客服</text>
+  </g>
+  <g data-source="S1 S2" id="step-submit">
+    <rect x="44" y="256" width="263" height="132" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#075E64" text-anchor="middle" x="175.5" y="330.05" fill="#FFFFFF">01   登记并提交</text>
+  </g>
+  <g data-source="S2" id="when-submit">
+    <rect x="44" y="388" width="263" height="100" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="175.5" y="444.65" fill="#162E40">提交二线</text>
+  </g>
+  <g data-source="S3" id="role-review">
+    <rect x="353" y="192" width="263" height="64" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="484.5" y="231.00" fill="#075E64">二线支持</text>
+  </g>
+  <g data-source="S3" id="step-review">
+    <rect x="353" y="256" width="263" height="132" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#075E64" text-anchor="middle" x="484.5" y="330.05" fill="#FFFFFF">02   核对资料</text>
+  </g>
+  <g data-source="S3" id="when-review">
+    <rect x="353" y="388" width="263" height="100" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="484.5" y="444.65" fill="#162E40">资料齐全</text>
+  </g>
+  <g data-source="S3" id="role-resolve">
+    <rect x="662" y="192" width="263" height="64" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="793.5" y="231.00" fill="#075E64">二线支持</text>
+  </g>
+  <g data-source="S3" id="step-resolve">
+    <rect x="662" y="256" width="263" height="132" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#075E64" text-anchor="middle" x="793.5" y="330.05" fill="#FFFFFF">03   处理并回传</text>
+  </g>
+  <g data-source="S3" id="when-resolve">
+    <rect x="662" y="388" width="263" height="100" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="793.5" y="444.65" fill="#162E40">交回一线</text>
+  </g>
+  <g data-source="S4" id="role-close">
+    <rect x="971" y="192" width="263" height="64" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#EEF3F6" text-anchor="middle" x="1102.5" y="231.00" fill="#075E64">一线客服</text>
+  </g>
+  <g data-source="S4" id="step-close">
+    <rect x="971" y="256" width="263" height="132" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1102.5" y="330.05" fill="#FFFFFF">04   反馈并关单</text>
+  </g>
+  <g data-source="S1 S2 S3" id="exceptions">
+    <rect x="44" y="532" width="1192" height="80" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" data-bg="#EEF3F6" text-anchor="start" x="56" y="579.70" fill="#075E64">另有 1 条分支，处理前请核对异常判断页。</text>
+  </g>
+  <g data-to="step-review" data-source="S2" id="link-step-submit-step-review">
+    <title>提交二线</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M307 322L353 322" stroke="#075E64" />
+  </g>
+  <g data-to="step-resolve" data-source="S3" id="link-step-review-step-resolve">
+    <title>资料齐全</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M616 322L662 322" stroke="#075E64" />
+  </g>
+  <g data-to="step-close" data-source="S3" id="link-step-resolve-step-close">
+    <title>交回一线</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M925 322L971 322" stroke="#075E64" />
+  </g>
+</svg>

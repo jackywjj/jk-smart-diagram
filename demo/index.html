@@ -27,7 +27,7 @@
         </svg>Jacky的图解工坊
       </a>
       <nav aria-label="指南目录">
-        <a href="#start">快速上手</a><a href="#topics">专题图解</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
+        <a href="#start">快速上手</a><a href="#enterprise">企业套图</a><a href="#topics">专题图解</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
       </nav>
       <a class="source" href="../SKILL.md" target="_blank" rel="noopener">SKILL.md <svg class="icon"><use href="#open"/></svg></a>
     </div>
@@ -80,6 +80,62 @@
         <summary>普通教程、板书也可以只交付打印 PDF 吗？</summary>
         <p>可以。在指令里说明纸型、方向和页序，例如「将这份教程做成 A4 横向可打印 PDF，按操作顺序合并，每张图一页，只交付 PDF」。未指定纸型时，讲义和手填单优先 A4，张贴看板优先 A3。</p>
         <p>已有高清 PNG 或 JPEG 时，也可使用<a href="../references/print.md">本地打印脚本与验收说明</a>。印前检查每一页的中文、箭头和边距。</p>
+      </details>
+    </section>
+
+    <section id="enterprise" class="wrap">
+      <h2>一条关单规定，哪些图要改？</h2>
+      <p class="sub">合成案例 CS-01 · 对照一线岗位卡的第 04 步。V1.1 要求在原单同时记录反馈时间和渠道。再切换到二线岗位卡，看看交接规则是否变化。</p>
+      <div class="switches">
+        <label>查看套图
+          <select id="kit-sheet">
+            <option value="role-1-1">岗位卡 · 一线客服</option>
+            <option value="role-2-1">岗位卡 · 二线支持</option>
+            <option value="overview">流程总览</option>
+            <option value="lanes">跨岗泳道</option>
+            <option value="branch-1">异常判断</option>
+            <option value="matrix">责任矩阵</option>
+            <option value="training-1">岗前培训 · 上篇</option>
+            <option value="training-2">岗前培训 · 下篇</option>
+            <option value="checklist">执行检查单</option>
+            <option value="mobile-1">手机速查</option>
+          </select>
+        </label>
+        <div class="kit-compare" role="group" aria-label="对照一线岗位卡">
+          <button data-kit="old" aria-pressed="false">一线旧版</button>
+          <button data-kit="role-1-1" aria-pressed="true">一线新版</button>
+          <button data-kit="academy" aria-pressed="false">换培训模板</button>
+        </div>
+      </div>
+      <div class="example">
+        <a id="kit-full" href="企业套图/role-1-1.png" target="_blank" rel="noopener">
+          <img src="企业套图/role-1-1.webp" alt="一线客服岗位卡 V1.1" loading="lazy" decoding="async">
+        </a>
+        <div class="detail" aria-live="polite">
+          <small id="kit-version">云舟服务中心 · V1.1</small>
+          <h3 id="kit-title">岗位卡 · 一线客服</h3>
+          <p id="kit-note">第 04 步新增反馈渠道。检查单、培训下篇和手机卡也要同步修改。</p>
+          <div class="links">
+            <a id="kit-svg" href="企业套图/role-1-1.svg" download>当前 SVG ↓</a>
+            <a id="kit-png" href="企业套图/role-1-1.png" download>当前 PNG ↓</a>
+          </div>
+          <p>下载 V1.1 服务中心版，直接编辑文字、节点和连接线。Draw.io 另含竖版手机卡。</p>
+          <div class="links">
+            <a href="企业套图/kit.pptx" download>PPTX · 9 页 ↓</a>
+            <a href="企业套图/kit.drawio" download>Draw.io · 10 页 ↓</a>
+            <a href="企业套图/changes.md">换版清单</a><a href="企业套图/sources.md">条款索引</a>
+          </div>
+          <div class="prompt">
+            <div><strong>用自己的制度试做</strong><button aria-controls="kit-request"><svg class="icon"><use href="#copy"/></svg><span>复制指令</span></button></div>
+            <p id="kit-request">用 $jk-smart-diagram 对照附件两版制度，沿用步骤编号，按品牌模板生成企业套图。标出修改条款、受影响的图和待复核项，交付可编辑的 PPTX、Draw.io 和手机卡。</p>
+          </div>
+        </div>
+      </div>
+      <details>
+        <summary>如何复现换版和换模板？</summary>
+        <p>先核对两份规格中的原文和步骤，再下载品牌配置。网页只展示预生成的样张，实际资料留在本地处理。</p>
+        <p><a href="企业套图/previous.json" download>V1.0 规格</a> · <a href="企业套图/current.json" download>V1.1 规格</a> · <a href="企业套图/brand.json" download>服务中心模板</a> · <a href="企业套图/academy.json" download>培训模板</a></p>
+        <p><a href="企业套图/README.md">案例与验收</a> · <a href="../references/enterprise.md">使用说明与命令</a></p>
       </details>
     </section>
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+  <title>客户工单如何升级与关闭</title>
+  <rect width="720" height="1280" fill="#FFFFFF" />
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" orient="auto" refX="11" refY="6" markerWidth="12" markerHeight="12">
+      <path d="M0 0L12 6L0 12Z" fill="#075E64" />
+    </marker>
+  </defs>
+  <g data-source="" id="band">
+    <rect x="0" y="0" width="720" height="68" fill="#075E64" />
+  </g>
+  <g data-source="" id="brand">
+    <rect x="82" y="0" width="270" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="start" x="94" y="42.40" fill="#FFFFFF">云舟服务中心</text>
+  </g>
+  <g data-source="" id="document">
+    <rect x="356" y="0" width="340" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="middle" x="526.0" y="42.40" fill="#FFFFFF">CS-01 / V1.1</text>
+  </g>
+  <g data-source="" id="heading">
+    <rect x="32" y="80" width="656" height="72" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" data-bg="#FFFFFF" text-anchor="start" x="44" y="127.90" fill="#162E40">客户工单如何升级与关闭</text>
+  </g>
+  <g data-source="" id="review">
+    <rect x="32" y="1208" width="656" height="56" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="360.0" y="1244.40" fill="#162E40">合成示例 · 待业务复核 · 客服培训用稿</text>
+  </g>
+  <g data-source="S1 S2" id="step-submit">
+    <rect x="32" y="164" width="656" height="60" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" data-bg="#075E64" text-anchor="start" x="44" y="203.10" fill="#FFFFFF">01   登记并提交   /   一线客服</text>
+  </g>
+  <g data-source="S1 S2" id="action-submit">
+    <rect x="32" y="224" width="656" height="184" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="288.40" fill="#162E40">知识库无法解决时，登记并提交工单号、</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="324.40" fill="#162E40">问题描述、复现信息及已尝试操作。</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="360.40" fill="#162E40">提交二线 → 02   核对资料（二线支持）</text>
+  </g>
+  <g data-source="S3" id="step-review">
+    <rect x="32" y="422" width="656" height="60" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" data-bg="#075E64" text-anchor="start" x="44" y="461.10" fill="#FFFFFF">02   核对资料   /   二线支持</text>
+  </g>
+  <g data-source="S1 S2 S3" id="action-review">
+    <rect x="32" y="482" width="656" height="184" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="528.40" fill="#162E40">核对问题描述、复现信息及已尝试的操作。</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="564.40" fill="#162E40">资料齐全 → 03   处理并回传（二线支持）</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="600.40" fill="#162E40">资料不全，在原单写明缺项，退一线补齐后重提</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="636.40" fill="#162E40">→ 01   登记并提交（一线客服）</text>
+  </g>
+  <g data-source="S3" id="step-resolve">
+    <rect x="32" y="680" width="656" height="60" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" data-bg="#075E64" text-anchor="start" x="44" y="719.10" fill="#FFFFFF">03   处理并回传   /   二线支持</text>
+  </g>
+  <g data-source="S3" id="action-resolve">
+    <rect x="32" y="740" width="656" height="184" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="822.40" fill="#162E40">处理后，在原工单写回结论和建议动作。</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="858.40" fill="#162E40">交回一线 → 04   反馈并关单（一线客服）</text>
+  </g>
+  <g data-source="S4" id="step-close">
+    <rect x="32" y="938" width="656" height="60" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" data-bg="#075E64" text-anchor="start" x="44" y="977.10" fill="#FFFFFF">04   反馈并关单   /   一线客服</text>
+  </g>
+  <g data-source="S4" id="action-close">
+    <rect x="32" y="998" width="656" height="184" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="1080.40" fill="#162E40">按结论反馈客户，在原工单记录反馈</text>
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="1116.40" fill="#162E40">时间和反馈渠道，再标记为已关闭。</text>
+  </g>
+</svg>

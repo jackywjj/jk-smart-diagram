@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>跨岗泳道   /   按编号读主线，分支见异常判断页</title>
+  <rect width="1280" height="720" fill="#FFFFFF" />
+  <defs>
+    <marker id="tip" markerUnits="userSpaceOnUse" orient="auto" refX="11" refY="6" markerWidth="12" markerHeight="12">
+      <path d="M0 0L12 6L0 12Z" fill="#075E64" />
+    </marker>
+  </defs>
+  <g data-source="" id="band">
+    <rect x="0" y="0" width="1280" height="68" fill="#075E64" />
+  </g>
+  <g data-source="" id="brand">
+    <rect x="82" y="0" width="270" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="start" x="94" y="42.40" fill="#FFFFFF">云舟服务中心</text>
+  </g>
+  <g data-source="" id="document">
+    <rect x="916" y="0" width="340" height="68" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" data-bg="#075E64" text-anchor="middle" x="1086.0" y="42.40" fill="#FFFFFF">CS-01 / V1.1</text>
+  </g>
+  <g data-source="" id="heading">
+    <rect x="32" y="80" width="1216" height="72" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="34" font-weight="700" data-bg="#FFFFFF" text-anchor="start" x="44" y="127.90" fill="#162E40">跨岗泳道   /   按编号读主线，分支见异常判断页</text>
+  </g>
+  <g data-source="" id="policy">
+    <rect x="32" y="652" width="570" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="start" x="44" y="682.30" fill="#162E40">客户工单如何升级与关闭</text>
+  </g>
+  <g data-source="" id="review">
+    <rect x="602" y="652" width="646" height="48" fill="#EEF3F6" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" data-bg="#EEF3F6" text-anchor="middle" x="925.0" y="682.30" fill="#162E40">合成示例 · 待业务复核 · 客服培训用稿</text>
+  </g>
+  <g data-source="S1 S2 S4" id="lane-0">
+    <rect x="44" y="174" width="152" height="218" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#075E64" text-anchor="middle" x="120.0" y="290.00" fill="#FFFFFF">一线客服</text>
+  </g>
+  <g data-source="" id="track-0">
+    <rect x="196" y="174" width="1040" height="218" fill="#EEF3F6" />
+  </g>
+  <g data-source="S3" id="lane-1">
+    <rect x="44" y="398" width="152" height="218" fill="#075E64" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" data-bg="#075E64" text-anchor="middle" x="120.0" y="514.00" fill="#FFFFFF">二线支持</text>
+  </g>
+  <g data-source="" id="track-1">
+    <rect x="196" y="398" width="1040" height="218" fill="#EEF3F6" />
+  </g>
+  <g data-source="S1 S2" id="step-submit">
+    <rect x="210" y="240" width="228" height="86" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" data-bg="#FFFFFF" text-anchor="middle" x="324.0" y="289.65" fill="#162E40">01   登记并提交</text>
+  </g>
+  <g data-source="S3" id="step-review">
+    <rect x="470" y="464" width="228" height="86" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" data-bg="#FFFFFF" text-anchor="middle" x="584.0" y="513.65" fill="#162E40">02   核对资料</text>
+  </g>
+  <g data-source="S3" id="step-resolve">
+    <rect x="730" y="464" width="228" height="86" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" data-bg="#FFFFFF" text-anchor="middle" x="844.0" y="513.65" fill="#162E40">03   处理并回传</text>
+  </g>
+  <g data-source="S4" id="step-close">
+    <rect x="990" y="240" width="228" height="86" fill="#FFFFFF" />
+    <text font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" data-bg="#FFFFFF" text-anchor="middle" x="1104.0" y="289.65" fill="#162E40">04   反馈并关单</text>
+  </g>
+  <g data-to="step-review" data-source="S2" id="link-step-submit-step-review">
+    <title>提交二线</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M438 283L470 507" stroke="#075E64" />
+  </g>
+  <g data-to="step-resolve" data-source="S3" id="link-step-review-step-resolve">
+    <title>资料齐全</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M698 507L730 507" stroke="#075E64" />
+  </g>
+  <g data-to="step-close" data-source="S3" id="link-step-resolve-step-close">
+    <title>交回一线</title>
+    <path stroke-width="3" marker-end="url(#tip)" d="M958 507L990 283" stroke="#075E64" />
+  </g>
+</svg>
