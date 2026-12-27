@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1440" height="902" viewBox="0 0 1440 902">
+  <title>借阅指南的迭代记录</title>
+  <desc>内容编辑 · 按事件先后排列，间距不代表时长。</desc>
+  <rect x="0" y="0" width="1440" height="902" rx="0" fill="#F2EEFF" />
+  <rect x="68" y="41" width="12" height="31" rx="2" fill="#5334AF" />
+  <text x="98" y="68" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">时间轴</text>
+  <text x="1372" y="68" text-anchor="end" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#F2EEFF">EDU-05 / v1.0</text>
+  <text x="68" y="154" text-anchor="start" font-size="58" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#F2EEFF">借阅指南的迭代记录</text>
+  <text x="68" y="214" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">按事件先后排列，间距不代表时长。</text>
+  <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M302 314v402" fill="none" stroke="#5334AF" />
+  <g data-source="S1" id="event-1">
+    <circle cx="302" cy="314" r="16" fill="#5334AF" />
+    <rect x="338" y="266" width="1034" height="114" rx="18" fill="#FFFFFF" />
+    <text x="68" y="324" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">2026-09-01</text>
+    <text x="358" y="324" text-anchor="start" font-size="36" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">提出问题</text>
+    <text x="680" y="324" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">记录读者第一次借书时的疑问</text>
+  </g>
+  <g data-source="S2" id="event-2">
+    <circle cx="302" cy="448" r="16" fill="#5334AF" />
+    <rect x="338" y="400" width="1034" height="114" rx="18" fill="#FFFFFF" />
+    <text x="68" y="458" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">2026-09-08</text>
+    <text x="358" y="458" text-anchor="start" font-size="36" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">整理证据</text>
+    <text x="680" y="458" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">把访谈原句归入三个主题</text>
+  </g>
+  <g data-source="S3" id="event-3">
+    <circle cx="302" cy="582" r="16" fill="#5334AF" />
+    <rect x="338" y="534" width="1034" height="114" rx="18" fill="#FFFFFF" />
+    <text x="68" y="592" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">2026-09-15</text>
+    <text x="358" y="592" text-anchor="start" font-size="36" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">试读初稿</text>
+    <text x="680" y="592" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">请新读者独立完成一次借阅</text>
+  </g>
+  <g data-source="S4" id="event-4">
+    <circle cx="302" cy="716" r="16" fill="#5334AF" />
+    <rect x="338" y="668" width="1034" height="114" rx="18" fill="#FFFFFF" />
+    <text x="68" y="726" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">2026-09-29</text>
+    <text x="358" y="726" text-anchor="start" font-size="36" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">改写指南</text>
+    <text x="680" y="726" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#FFFFFF">补充容易遗漏的归还日期说明</text>
+  </g>
+  <path stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" d="M68 819H1372" fill="none" stroke="#5334AF" />
+  <text x="68" y="871" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#25254E" data-bg="#F2EEFF">合成示例 · 待复核</text>
+  <text x="1372" y="871" text-anchor="end" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#5334AF" data-bg="#F2EEFF">DG-06</text>
+</svg>

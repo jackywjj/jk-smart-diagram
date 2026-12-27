@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="840" height="1084" viewBox="0 0 840 1084">
+  <title>从报名到结课</title>
+  <desc>课程运营团队 · 秋季写作课 · 同一批学员逐步去重</desc>
+  <rect x="0" y="0" width="840" height="1084" rx="0" fill="#EDF4F3" />
+  <rect x="44" y="41" width="12" height="31" rx="2" fill="#00675C" />
+  <text x="74" y="68" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">转化漏斗</text>
+  <text x="796" y="68" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">BIZ-06 / v1.0</text>
+  <text x="44" y="154" text-anchor="start" font-size="48" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">从报名到结课</text>
+  <text x="44" y="214" text-anchor="start" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">秋季写作课 · 同一批学员逐步去重</text>
+  <g data-source="S1" id="metric">
+    <rect x="44" y="266" width="752" height="150" rx="18" fill="#00675C" />
+    <text x="72" y="325" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">全程转化率</text>
+    <text x="72" y="381" text-anchor="start" font-size="42" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">42.0%</text>
+    <text x="768" y="325" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">单位 · 人</text>
+    <text x="768" y="380" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">各阶段按上一阶段计算</text>
+  </g>
+  <g data-source="S1" id="row-1">
+    <text x="44" y="476" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">报名</text>
+    <text x="796" y="476" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">1,200</text>
+    <text x="420" y="476" text-anchor="middle" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#993F1A" data-bg="#EDF4F3">起点</text>
+    <rect x="44" y="500" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="44.0" y="500" width="752.0" height="44" rx="4" fill="#00675C" data-value="1200" />
+  </g>
+  <g data-source="S1" id="row-2">
+    <text x="44" y="612" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">到课</text>
+    <text x="796" y="612" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">900</text>
+    <text x="420" y="612" text-anchor="middle" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#993F1A" data-bg="#EDF4F3">75.0%</text>
+    <rect x="44" y="636" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="138.0" y="636" width="564.0" height="44" rx="4" fill="#00675C" data-value="900" />
+  </g>
+  <g data-source="S1" id="row-3">
+    <text x="44" y="748" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">提交练习</text>
+    <text x="796" y="748" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">630</text>
+    <text x="420" y="748" text-anchor="middle" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#993F1A" data-bg="#EDF4F3">70.0%</text>
+    <rect x="44" y="772" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="222.6" y="772" width="394.8" height="44" rx="4" fill="#00675C" data-value="630" />
+  </g>
+  <g data-source="S1" id="row-4">
+    <text x="44" y="884" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">结课</text>
+    <text x="796" y="884" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">504</text>
+    <text x="420" y="884" text-anchor="middle" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#993F1A" data-bg="#EDF4F3">80.0%</text>
+    <rect x="44" y="908" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="262.08000000000004" y="908" width="315.84" height="44" rx="4" fill="#00675C" data-value="504" />
+  </g>
+  <path stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" d="M44 1001H796" fill="none" stroke="#00675C" />
+  <text x="44" y="1053" text-anchor="start" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">合成示例 · 待复核</text>
+  <text x="796" y="1053" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">DG-01</text>
+</svg>

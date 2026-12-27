@@ -164,3 +164,55 @@ function showSheet() {
 format.addEventListener("change", () => { dg.value = ""; showSheet(); });
 dg.addEventListener("change", () => { format.value = "web-01"; showSheet(); });
 showSheet();
+
+// Static paths also work when the guide is opened directly from disk.
+const topics = {
+  agent: ["客服助手如何准备答复", "知识库和工单同时检索。订单查询需要授权，答复须由客服复核后发送。",
+    "依据附件说明画 AI 工作流。标清并行分支、可选工具的触发条件、结果汇总和人工复核。"],
+  architecture: ["预约服务依赖哪些系统", "沿箭头找出两个内部依赖。只有订阅提醒后，服务才会调用外部通知接口。",
+    "从附件提取一个核心服务的直接依赖。画出调用方向，区分内部、外部和可选调用。"],
+  sequence: ["借书成功前发生了什么", "请求发出后，馆藏服务先返回到期日，借阅台才向读者展示回执。",
+    "按附件的成功路径画调用时序图，保留参与方、消息顺序和返回方向。"],
+  tree: ["读懂一篇文章的三个问题", "主张、证据、边界是并列的三个阅读角度。试从文章里为每一项找一句原文。",
+    "把附件文章整理为一棵知识树，提炼中心概念和并列分支，为各分支标出原文位置。"],
+  timeline: ["借阅指南的迭代记录", "日期按时间递增。最后两次事件相隔两周，图上的间距只表示顺序。",
+    "用附件中的真实日期画时间轴。每项写清事件和成果，缺少日期时标出待确认项。"],
+  funnel: ["从报名到结课", "1,200 人报名，504 人结课，全程转化率为 42%。每一行的比例以上一阶段人数为分母。",
+    "按原表顺序绘制同批学员的转化漏斗，核对去重口径，列出各步和全程转化率。"],
+  bar: ["哪个渠道带来更多报名", "按首次报名渠道归属。公众号有 460 人，条形从零起算，长度与人数成正比。",
+    "把报名汇总表画成分类对比图，保留原顺序、统计窗口和单位，从零起算并标明最高值。"],
+  trend: ["每月有多少人完成课程", "五月 480 人，六月 540 人，增加 60 人。以上月为分母，六月环比增长 12.5%。",
+    "根据连续自然月汇总表画趋势图。标出原值和末月环比，缺月时先提示我，不要插值。"]
+};
+const topicTabs = document.querySelectorAll("[data-topic]");
+const screenTabs = document.querySelectorAll("[data-screen]");
+let activeTopic = topicTabs[0];
+let activeSize = screenTabs[matchMedia("(max-width: 650px)").matches ? 1 : 0];
+function showTopic() {
+  const id = activeTopic.dataset.topic;
+  const size = activeSize.dataset.screen;
+  const [title, note, prompt] = topics[id];
+  const dir = "专题图解/" + id + "/";
+  const stem = dir + size + "-01";
+  [...topicTabs, ...screenTabs].forEach(el =>
+    el.setAttribute("aria-pressed", String(el === activeTopic || el === activeSize)));
+  find("#topic-type").textContent = activeTopic.textContent + " · " + activeSize.textContent;
+  find("#topic-title").textContent = title;
+  find("#topic-key").textContent = note;
+  find("#topic-full img").alt = title + " · " + activeSize.textContent;
+  find("#topic-full img").src = stem + ".webp";
+  find("#topic-full").href = find("#topic-png").href = stem + ".png";
+  find("#topic-svg").href = stem + ".svg";
+  find("#topic-input").href = dir + "input.md";
+  find("#topic-spec").href = dir + "spec.json";
+  find("#topic-source").href = dir + "sources.md";
+  const data = find("#topic-data");
+  data.hidden = !["bar", "trend", "funnel"].includes(id);
+  if (!data.hidden) data.href = dir + "data.csv";
+  find("#topic-request").textContent = "用 $jk-smart-diagram " + prompt +
+    "交付" + activeSize.textContent + " SVG、PNG 和逐项来源索引。";
+  find('[aria-controls="topic-request"] span').textContent = "复制指令";
+}
+topicTabs.forEach(el => el.addEventListener("click", () => { activeTopic = el; showTopic(); }));
+screenTabs.forEach(el => el.addEventListener("click", () => { activeSize = el; showTopic(); }));
+showTopic();

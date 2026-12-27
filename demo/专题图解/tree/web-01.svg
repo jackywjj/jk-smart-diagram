@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1440" height="852" viewBox="0 0 1440 852">
+  <title>读懂一篇文章的三个问题</title>
+  <desc>阅读课学员 · 按概念归类，三个分支没有先后顺序。</desc>
+  <rect x="0" y="0" width="1440" height="852" rx="0" fill="#FBEDE4" />
+  <rect x="68" y="41" width="12" height="31" rx="2" fill="#9E2918" />
+  <text x="98" y="68" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FBEDE4">知识树</text>
+  <text x="1372" y="68" text-anchor="end" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FBEDE4">EDU-04 / v1.0</text>
+  <text x="68" y="154" text-anchor="start" font-size="58" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FBEDE4">读懂一篇文章的三个问题</text>
+  <text x="68" y="214" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FBEDE4">按概念归类，三个分支没有先后顺序。</text>
+  <g data-source="S1" id="root">
+    <rect x="400" y="266" width="640" height="110" rx="55" fill="#9E2918" />
+    <text x="720" y="334" text-anchor="middle" font-size="38" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFBF6" data-bg="#9E2918">论证阅读</text>
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M720 376v34 M277 410H1161" fill="none" stroke="#9E2918" />
+  </g>
+  <g data-source="S2" id="branch-1">
+    <rect x="68" y="454" width="418" height="232" rx="18" fill="#FFFBF6" stroke="#9E2918" />
+    <text x="277" y="497" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FFFBF6">说了什么</text>
+    <text x="277" y="553" text-anchor="middle" font-size="38" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">主张</text>
+    <text x="277" y="606" text-anchor="middle" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">用一句话概括观点</text>
+  </g>
+  <g data-source="S2" id="edge-branch-1" data-to="branch-1">
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M277 410V454" fill="none" stroke="#9E2918" />
+  </g>
+  <g data-source="S3" id="branch-2">
+    <rect x="510" y="454" width="418" height="232" rx="18" fill="#FFFBF6" stroke="#9E2918" />
+    <text x="719" y="497" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FFFBF6">依据是什么</text>
+    <text x="719" y="553" text-anchor="middle" font-size="38" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">证据</text>
+    <text x="719" y="606" text-anchor="middle" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">找到支撑观点的原句</text>
+  </g>
+  <g data-source="S3" id="edge-branch-2" data-to="branch-2">
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M719 410V454" fill="none" stroke="#9E2918" />
+  </g>
+  <g data-source="S4" id="branch-3">
+    <rect x="952" y="454" width="418" height="232" rx="18" fill="#FFFBF6" stroke="#9E2918" />
+    <text x="1161" y="497" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FFFBF6">何时成立</text>
+    <text x="1161" y="553" text-anchor="middle" font-size="38" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">边界</text>
+    <text x="1161" y="606" text-anchor="middle" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FFFBF6">标出适用条件和例外</text>
+  </g>
+  <g data-source="S4" id="edge-branch-3" data-to="branch-3">
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M1161 410V454" fill="none" stroke="#9E2918" />
+  </g>
+  <path stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" d="M68 769H1372" fill="none" stroke="#9E2918" />
+  <text x="68" y="821" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#34201C" data-bg="#FBEDE4">合成示例 · 待复核</text>
+  <text x="1372" y="821" text-anchor="end" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#9E2918" data-bg="#FBEDE4">DG-09</text>
+</svg>

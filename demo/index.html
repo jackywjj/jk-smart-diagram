@@ -27,7 +27,7 @@
         </svg>Jacky的图解工坊
       </a>
       <nav aria-label="指南目录">
-        <a href="#start">快速上手</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
+        <a href="#start">快速上手</a><a href="#topics">专题图解</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
       </nav>
       <a class="source" href="../SKILL.md" target="_blank" rel="noopener">SKILL.md <svg class="icon"><use href="#open"/></svg></a>
     </div>
@@ -39,10 +39,10 @@
         <div class="lead">
           <div class="kicker">JK SMART DIAGRAM</div>
           <h1>把复杂流程，<br>画成<span>一张图<svg viewBox="0 0 190 16" aria-hidden="true"><path d="M4 13Q83 -1 186 7Q108 4 27 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
-          <p>从企业 SOP、操作手册到课程讲义，用可编辑的图解讲清每一步、每次交接和每个判断。</p>
+          <p>用可编辑的图解讲清 AI 工作流、系统调用、课程知识与经营数据，按步骤回查原始资料。</p>
           <div class="actions">
             <a class="button primary" href="#start">快速上手 <svg class="icon"><use href="#arrow"/></svg></a>
-            <a class="button" href="#multi">试选版式</a>
+            <a class="button" href="#topics">看专题图解</a>
           </div>
         </div>
         <figure class="sheet">
@@ -80,6 +80,56 @@
         <summary>普通教程、板书也可以只交付打印 PDF 吗？</summary>
         <p>可以。在指令里说明纸型、方向和页序，例如「将这份教程做成 A4 横向可打印 PDF，按操作顺序合并，每张图一页，只交付 PDF」。未指定纸型时，讲义和手填单优先 A4，张贴看板优先 A3。</p>
         <p>已有高清 PNG 或 JPEG 时，也可使用<a href="../references/print.md">本地打印脚本与验收说明</a>。印前检查每一页的中文、箭头和边距。</p>
+      </details>
+    </section>
+
+    <section id="topics" class="wrap">
+      <h2>从原始资料到专题图解</h2>
+      <p class="sub">选一个场景，再切换桌面和手机。点击图稿看原图，下载原始资料和规格可以复现样例。</p>
+      <div class="topic-tabs" role="group" aria-label="选择专题">
+        <button data-topic="agent" aria-pressed="true">AI 工作流</button>
+        <button data-topic="architecture" aria-pressed="false">系统架构</button>
+        <button data-topic="sequence" aria-pressed="false">调用时序</button>
+        <button data-topic="tree" aria-pressed="false">知识树</button>
+        <button data-topic="timeline" aria-pressed="false">时间轴</button>
+        <button data-topic="funnel" aria-pressed="false">转化漏斗</button>
+        <button data-topic="bar" aria-pressed="false">分类对比</button>
+        <button data-topic="trend" aria-pressed="false">月度趋势</button>
+      </div>
+      <div class="example">
+        <div class="topic-board">
+          <div role="group" aria-label="专题图尺寸">
+            <button data-screen="web" aria-pressed="true">桌面版</button>
+            <button data-screen="mobile" aria-pressed="false">手机版</button>
+          </div>
+          <a href="专题图解/agent/web-01.png" id="topic-full" target="_blank" rel="noopener">
+            <img src="专题图解/agent/web-01.webp" loading="lazy" decoding="async" alt="客服助手如何准备答复">
+          </a>
+        </div>
+        <div class="detail" aria-live="polite">
+          <small id="topic-type">AI 工作流 · 桌面版</small>
+          <h3 id="topic-title">客服助手如何准备答复</h3>
+          <p id="topic-key">知识库和工单并行检索。订单查询需要授权，答复须由客服复核后发送。</p>
+          <div class="links">
+            <a id="topic-svg" href="专题图解/agent/web-01.svg" target="_blank" rel="noopener" download>可编辑 SVG ↓</a>
+            <a id="topic-png" href="专题图解/agent/web-01.png" target="_blank" rel="noopener" download>高清 PNG ↓</a>
+          </div>
+          <div class="prompt">
+            <div><strong>复用此图</strong><button aria-controls="topic-request"><svg class="icon"><use href="#copy"/></svg><span>复制指令</span></button></div>
+            <p id="topic-request">用 $jk-smart-diagram 依据附件说明，画出 AI 助手的并行检索、可选工具与人工复核。</p>
+          </div>
+          <div class="links">
+            <a id="topic-input" href="专题图解/agent/input.md" target="_blank" rel="noopener">原始资料</a>
+            <a id="topic-data" href="专题图解/funnel/data.csv" hidden download>原表 CSV</a>
+            <a id="topic-spec" href="专题图解/agent/spec.json" target="_blank" rel="noopener" download>制图规格</a>
+            <a id="topic-source" href="专题图解/agent/sources.md" target="_blank" rel="noopener">来源索引</a>
+          </div>
+        </div>
+      </div>
+      <details>
+        <summary>给自己的资料制图，要准备什么？</summary>
+        <p>技术图提供获准的流程说明或调用记录。知识图提供有章节的原文。商业图提供两列汇总数据、单位、统计范围与去重规则。案例为合成资料，页面只切换预生成图稿，不上传文件。</p>
+        <p><a href="专题图解/README.md">浏览全部案例和验算方法</a> · <a href="../references/topics.md">查阅使用说明与输入格式</a></p>
       </details>
     </section>
 

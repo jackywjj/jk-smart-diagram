@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "kind": "trend",
+  "title": "每月有多少人完成课程",
+  "subtitle": "一至六月 · 按月内首次完成去重",
+  "document": "BIZ-08",
+  "version": "1.0",
+  "audience": "课程运营团队",
+  "review": "合成示例 · 待复核",
+  "styleId": "DG-10",
+  "targets": [
+    "web",
+    "mobile"
+  ],
+  "sources": {
+    "S1": "data.csv · 一至六月 · 按月内首次完成去重。按自然月分别统计完课学员，跨月可重复。环比为末月减上月后除以上月人数。"
+  },
+  "unit": "人",
+  "columns": [
+    "月份",
+    "人数"
+  ],
+  "source": "S1"
+}

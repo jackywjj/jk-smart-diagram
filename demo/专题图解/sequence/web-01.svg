@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1440" height="987" viewBox="0 0 1440 987">
+  <title>借书成功前发生了什么</title>
+  <desc>开发与测试人员 · 从上到下读，实线调用，虚线返回。</desc>
+  <rect x="0" y="0" width="1440" height="987" rx="0" fill="#EDF4F3" />
+  <rect x="68" y="41" width="12" height="31" rx="2" fill="#00675C" />
+  <text x="98" y="68" text-anchor="start" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">调用时序</text>
+  <text x="1372" y="68" text-anchor="end" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">API-03 / v1.0</text>
+  <text x="68" y="154" text-anchor="start" font-size="58" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">借书成功前发生了什么</text>
+  <text x="68" y="214" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">从上到下读，实线调用，虚线返回。</text>
+  <g data-source="S1" id="actor-1">
+    <rect x="74" y="266" width="422" height="90" rx="18" fill="#00675C" />
+    <text x="285" y="323" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">读者</text>
+    <path stroke-width="2" stroke-dasharray="11 10" stroke-linejoin="round" d="M285 356V869" fill="none" stroke="#00675C" />
+  </g>
+  <g data-source="S1" id="actor-2">
+    <rect x="509" y="266" width="422" height="90" rx="18" fill="#00675C" />
+    <text x="720" y="323" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">借阅台</text>
+    <path stroke-width="2" stroke-dasharray="11 10" stroke-linejoin="round" d="M720 356V869" fill="none" stroke="#00675C" />
+  </g>
+  <g data-source="S2" id="actor-3">
+    <rect x="944" y="266" width="422" height="90" rx="18" fill="#00675C" />
+    <text x="1155" y="323" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#00675C">馆藏服务</text>
+    <path stroke-width="2" stroke-dasharray="11 10" stroke-linejoin="round" d="M1155 356V869" fill="none" stroke="#00675C" />
+  </g>
+  <g data-source="S1" id="message-1" data-to="actor-2">
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M285 454H720" fill="none" stroke="#00675C" />
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M704 443L720 454l-16 11" fill="none" stroke="#00675C" />
+    <rect x="437" y="388" width="130" height="52" rx="0" fill="#EDF4F3" />
+    <text x="502" y="425" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">提交书码</text>
+  </g>
+  <g data-source="S2" id="message-2" data-to="actor-3">
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M720 576H1155" fill="none" stroke="#00675C" />
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M1139 565L1155 576l-16 11" fill="none" stroke="#00675C" />
+    <rect x="872" y="510" width="130" height="52" rx="0" fill="#EDF4F3" />
+    <text x="937" y="547" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">锁定馆藏</text>
+  </g>
+  <g data-source="S3" id="message-3" data-to="actor-2">
+    <path stroke-width="4" stroke-dasharray="11 10" stroke-linejoin="round" d="M1155 698H720" fill="none" stroke="#00675C" />
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M736 687L720 698l16 11" fill="none" stroke="#00675C" />
+    <rect x="820" y="632" width="234" height="52" rx="0" fill="#EDF4F3" />
+    <text x="937" y="669" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">返回 · 到期日</text>
+  </g>
+  <g data-source="S4" id="message-4" data-to="actor-1">
+    <path stroke-width="4" stroke-dasharray="11 10" stroke-linejoin="round" d="M720 820H285" fill="none" stroke="#00675C" />
+    <path stroke-width="4" stroke-dasharray="none" stroke-linejoin="round" d="M301 809L285 820l16 11" fill="none" stroke="#00675C" />
+    <rect x="372" y="754" width="260" height="52" rx="0" fill="#EDF4F3" />
+    <text x="502" y="791" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">返回 · 借阅回执</text>
+  </g>
+  <path stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" d="M68 904H1372" fill="none" stroke="#00675C" />
+  <text x="68" y="956" text-anchor="start" font-size="26" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#132F39" data-bg="#EDF4F3">合成示例 · 待复核</text>
+  <text x="1372" y="956" text-anchor="end" font-size="26" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#00675C" data-bg="#EDF4F3">DG-01</text>
+</svg>

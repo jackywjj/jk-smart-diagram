@@ -42,7 +42,7 @@ def fields(obj, names):
         require(isinstance(val, str) and val.strip() and val.isprintable(), f"缺失或非法字段 {key}")
 
 
-def validate(spec):
+def validate_header(spec):
     fields(spec, "title audience document version review styleId")
     require(type(spec.get("schema")) is int and spec["schema"] == 1, "需要 schema 1")
     if "paletteId" in spec:
@@ -56,6 +56,11 @@ def validate(spec):
     for name, loc in sources.items():
         require(re.fullmatch(r"[A-Za-z][\w.-]*", name) and isinstance(loc, str)
                 and loc.strip() and loc.isprintable(), "无效的来源 ID 或位置")
+
+
+def validate(spec):
+    validate_header(spec)
+    sources = spec["sources"]
     steps = spec.get("steps")
     require(isinstance(steps, list) and 1 <= len(steps) <= 99, "请提供 1–99 个步骤")
     ids = []
@@ -262,7 +267,18 @@ def sheet(spec, target, page, dims, number, total):
     return ET.tostring(root, encoding="unicode")+"\n"
 
 
-def build(spec):
+def build(spec, data=None):
+    if isinstance(spec, dict) and "kind" in spec:
+        from topics import render
+        validate_header(spec)
+        fields(spec, "kind subtitle")
+        palette = spec.get("paletteId", spec["styleId"])
+        files = render(spec, STYLES[palette][1:], data)
+        for name, svg in files.items():
+            if name.endswith(".svg"):
+                check_svg(svg)
+        return files
+    require(data is None, "只有商业数据图接受 --data")
     ids = validate(spec)
     files = {}
     palette = spec.get("paletteId", spec["styleId"])
@@ -309,12 +325,20 @@ def main():
     dest = parser.add_mutually_exclusive_group(required=True)
     dest.add_argument("--output", type=Path)
     dest.add_argument("--check", type=Path, help="对照规格检查已生成目录中的 SVG 和来源索引")
+    parser.add_argument("--data", type=Path, help="商业数据图使用的本地 CSV、Markdown 表格或 XLSX")
     parser.add_argument("--proof", action="store_true", help="用本机 Chrome 检查并导出 PNG 与纸张 PDF")
     args = parser.parse_args()
     try:
-        files = build(json.loads(args.spec.read_text(encoding="utf-8")))
+        spec = json.loads(args.spec.read_text(encoding="utf-8"))
+        files = build(spec, args.data)
         if args.check:
-            verify(files, args.check)
+            if "kind" in spec:
+                # Bar lengths, line positions and arrow directions encode facts too.
+                for name, expected in files.items():
+                    require((args.check/name).read_text(encoding="utf-8") == expected,
+                            f"{name} 与专题规格或数据不一致，请复核")
+            else:
+                verify(files, args.check)
             if args.proof:
                 proof({k:(args.check/k).read_text(encoding="utf-8") for k in files}, export=False)
             print("已核对规格、文字、节点、分支和来源索引。")

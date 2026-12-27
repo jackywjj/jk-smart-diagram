@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "kind": "sequence",
+  "title": "借书成功前发生了什么",
+  "subtitle": "从上到下读，实线调用，虚线返回。",
+  "document": "API-03",
+  "version": "1.0",
+  "audience": "开发与测试人员",
+  "review": "合成示例 · 待复核",
+  "styleId": "DG-01",
+  "targets": [
+    "web",
+    "mobile"
+  ],
+  "sources": {
+    "S1": "读者在借阅台提交书码。",
+    "S2": "借阅台请求馆藏服务锁定该书。",
+    "S3": "馆藏服务锁定成功后，返回到期日。",
+    "S4": "借阅台向读者展示借阅回执。"
+  },
+  "actors": [
+    {
+      "name": "读者",
+      "source": "S1"
+    },
+    {
+      "name": "借阅台",
+      "source": "S1"
+    },
+    {
+      "name": "馆藏服务",
+      "source": "S2"
+    }
+  ],
+  "messages": [
+    {
+      "from": "读者",
+      "to": "借阅台",
+      "label": "提交书码",
+      "type": "call",
+      "source": "S1"
+    },
+    {
+      "from": "借阅台",
+      "to": "馆藏服务",
+      "label": "锁定馆藏",
+      "type": "call",
+      "source": "S2"
+    },
+    {
+      "from": "馆藏服务",
+      "to": "借阅台",
+      "label": "到期日",
+      "type": "reply",
+      "source": "S3"
+    },
+    {
+      "from": "借阅台",
+      "to": "读者",
+      "label": "借阅回执",
+      "type": "reply",
+      "source": "S4"
+    }
+  ]
+}

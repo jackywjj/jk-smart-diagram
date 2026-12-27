@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "kind": "bar",
+  "title": "哪个渠道带来更多报名",
+  "subtitle": "九月公开课 · 每人只计首次报名渠道",
+  "document": "BIZ-07",
+  "version": "1.0",
+  "audience": "课程运营团队",
+  "review": "合成示例 · 待复核",
+  "styleId": "DG-02",
+  "targets": [
+    "web",
+    "mobile"
+  ],
+  "sources": {
+    "S1": "data.csv · 九月公开课 · 每人只计首次报名渠道。按首次报名渠道归属，不重复计人。取最大人数并按原表次序展示各渠道。"
+  },
+  "unit": "人",
+  "columns": [
+    "渠道",
+    "人数"
+  ],
+  "source": "S1"
+}

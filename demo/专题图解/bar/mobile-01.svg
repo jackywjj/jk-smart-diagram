@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="840" height="1084" viewBox="0 0 840 1084">
+  <title>哪个渠道带来更多报名</title>
+  <desc>课程运营团队 · 九月公开课 · 每人只计首次报名渠道</desc>
+  <rect x="0" y="0" width="840" height="1084" rx="0" fill="#F8F6F0" />
+  <rect x="44" y="41" width="12" height="31" rx="2" fill="#234D84" />
+  <text x="74" y="68" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">分类对比</text>
+  <text x="796" y="68" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">BIZ-07 / v1.0</text>
+  <text x="44" y="154" text-anchor="start" font-size="48" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">哪个渠道带来更多报名</text>
+  <text x="44" y="214" text-anchor="start" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">九月公开课 · 每人只计首次报名渠道</text>
+  <g data-source="S1" id="metric">
+    <rect x="44" y="266" width="752" height="150" rx="18" fill="#234D84" />
+    <text x="72" y="325" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#234D84">最高值</text>
+    <text x="72" y="381" text-anchor="start" font-size="42" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#234D84">460</text>
+    <text x="768" y="325" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#234D84">单位 · 人</text>
+    <text x="768" y="380" text-anchor="end" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#FFFFFF" data-bg="#234D84">条形从零起算</text>
+  </g>
+  <g data-source="S1" id="row-1">
+    <text x="44" y="476" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">公众号</text>
+    <text x="796" y="476" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">460</text>
+    <rect x="44" y="500" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="44" y="500" width="752.0" height="44" rx="4" fill="#234D84" data-value="460" />
+  </g>
+  <g data-source="S1" id="row-2">
+    <text x="44" y="612" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">社群</text>
+    <text x="796" y="612" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">320</text>
+    <rect x="44" y="636" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="44" y="636" width="523.1304347826087" height="44" rx="4" fill="#234D84" data-value="320" />
+  </g>
+  <g data-source="S1" id="row-3">
+    <text x="44" y="748" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">老学员推荐</text>
+    <text x="796" y="748" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">210</text>
+    <rect x="44" y="772" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="44" y="772" width="343.30434782608694" height="44" rx="4" fill="#234D84" data-value="210" />
+  </g>
+  <g data-source="S1" id="row-4">
+    <text x="44" y="884" text-anchor="start" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">网站</text>
+    <text x="796" y="884" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">150</text>
+    <rect x="44" y="908" width="752" height="44" rx="4" fill="#FFFFFF" />
+    <rect x="44" y="908" width="245.2173913043478" height="44" rx="4" fill="#234D84" data-value="150" />
+  </g>
+  <path stroke-width="2" stroke-dasharray="none" stroke-linejoin="round" d="M44 1001H796" fill="none" stroke="#234D84" />
+  <text x="44" y="1053" text-anchor="start" font-size="32" font-weight="500" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#182D47" data-bg="#F8F6F0">合成示例 · 待复核</text>
+  <text x="796" y="1053" text-anchor="end" font-size="32" font-weight="700" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#234D84" data-bg="#F8F6F0">DG-02</text>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "architecture",
+  "title": "预约服务依赖哪些系统",
+  "subtitle": "箭头从调用方指向依赖，虚线表示可选。",
+  "document": "SYS-02",
+  "version": "1.0",
+  "audience": "系统维护人员",
+  "review": "合成示例 · 待复核",
+  "styleId": "DG-03",
+  "targets": [
+    "web",
+    "mobile"
+  ],
+  "sources": {
+    "S1": "预约 API 是请求入口。以下是逻辑依赖，未描述物理部署。",
+    "S2": "预约 API 向日历服务查询可用时段。",
+    "S3": "预约 API 将预约编号和时段写入预约库。",
+    "S4": "用户订阅提醒后，预约 API 才调用外部通知服务，传入提醒任务。"
+  },
+  "root": {
+    "name": "预约 API",
+    "source": "S1"
+  },
+  "branches": [
+    {
+      "name": "日历服务",
+      "role": "内部查询",
+      "detail": "读取可用时段",
+      "source": "S2",
+      "optional": false
+    },
+    {
+      "name": "预约库",
+      "role": "持久化",
+      "detail": "写入编号与时段",
+      "source": "S3",
+      "optional": false
+    },
+    {
+      "name": "通知服务",
+      "role": "外部",
+      "detail": "已订阅时传递提醒任务",
+      "source": "S4",
+      "optional": true
+    }
+  ]
+}

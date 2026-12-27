@@ -1,16 +1,38 @@
 # Jacky的图解工坊
 
-把集团的跨部门工作流程、工厂的作业指导书和岗位 SOP 做成可编辑的图解。用泳道图看谁负责、交给谁，用岗位操作卡看每步怎么做、做到什么标准，用异常判断图查退回和升级路径。
+将 AI 工作流、技术架构、文章知识和商业数据做成可追溯的 SVG 图解。把集团的跨部门工作流程、工厂的作业指导书和岗位 SOP 做成可编辑的图解。用泳道图看谁负责、交给谁，用岗位操作卡看每步怎么做、做到什么标准，用异常判断图查退回和升级路径。
 
 也支持教程步骤图与信息图、课程配图与板书、结构剖面与工作原理图。图上的关键步骤、数字和箭头可回查到原始资料。
 
 **运行入口** [SKILL.md](SKILL.md)
 
-**可视化使用指南** [在线浏览快速上手、现场海报、六个图解案例与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
+**可视化使用指南** [在线浏览八种专题图解、多端案例、现场海报与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
 
 直接打开 `demo/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
 
 **作者** [Jacky Wu](references/author.md)
+
+## 从资料到专题图解
+
+[在线切换桌面与手机样张](https://aifarmnote.com/jk-smart-diagram/#topics) · [本地案例与原表](demo/专题图解/README.md) · [输入格式与验收方法](references/topics.md)
+
+| 资料 | 可以生成的图 |
+| --- | --- |
+| AI 助手工作说明、工具调用条件 | 并行分派、可选工具、汇合与人工审核的工作流 |
+| 系统说明、请求记录 | 核心服务直接依赖图、参与方调用时序图 |
+| 文章、教案、修订记录 | 知识树、时间轴 |
+| 两列 CSV、Excel 或 Markdown 汇总表 | 转化漏斗、分类条形图、月度趋势图 |
+
+> 用 $jk-smart-diagram 将这份 AI 助手设计文档画成工作流，区分必要和可选调用，标出谁复核答复。给我桌面版、手机版和逐项出处。
+
+> 用 $jk-smart-diagram 把同批报名学员的阶段汇总表画成漏斗。分别计算每步和全程转化率，用原表检查数字和条宽。
+
+使用 Python 3.10+ 可直接运行以下示例。Excel 另需 openpyxl。加 `--proof` 使用本机 Chrome 和 Playwright 检查并生成 PNG。
+
+```sh
+python3 scripts/diagram.py demo/专题图解/agent/spec.json --output outputs/agent
+python3 scripts/diagram.py demo/专题图解/trend/spec.json --data demo/专题图解/trend/data.csv --output outputs/trend
+```
 
 ## 同一份流程，手机、投影和打印分别排版
 
@@ -31,7 +53,7 @@ python3 scripts/check_diagram.py outputs/cs01/mobile-01.svg --width 390
 ## 使用与交付
 
 - **使用方式** 提供企业 SOP、作业指导书、岗位操作手册、教程、教案或技术材料，并说明受众、图的用途及目标尺寸。可指定 PB 画风、独立配色或其原始变体。工程剖面需已确认、可获准使用的几何基准。
-- **交付物** 图像预览、可编辑源稿、逐元素来源和复核状态。三类图解分别按各自的步骤、术语或几何核对。
+- **交付物** 图像预览、可编辑源稿、逐元素来源和复核状态。按图种核对步骤、关系、数值、术语或几何。
 - **资料** [教程](references/tutorial.md) · [企业 SOP](references/enterprise-sop.md) · [课程](references/lesson.md) · [工程](references/engineering.md) · [配色与画风](references/visual-styles.md)
 
 ## 可打印 PDF
