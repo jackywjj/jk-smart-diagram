@@ -27,7 +27,7 @@
         </svg>Jacky的图解工坊
       </a>
       <nav aria-label="指南目录">
-        <a href="#start">快速上手</a><a href="#enterprise">企业套图</a><a href="#topics">专题图解</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
+        <a href="#start">快速上手</a><a href="#walkthrough">动态演示</a><a href="#enterprise">企业套图</a><a href="#topics">专题图解</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
       </nav>
       <a class="source" href="../SKILL.md" target="_blank" rel="noopener">SKILL.md <svg class="icon"><use href="#open"/></svg></a>
     </div>
@@ -80,6 +80,46 @@
         <summary>普通教程、板书也可以只交付打印 PDF 吗？</summary>
         <p>可以。在指令里说明纸型、方向和页序，例如「将这份教程做成 A4 横向可打印 PDF，按操作顺序合并，每张图一页，只交付 PDF」。未指定纸型时，讲义和手填单优先 A4，张贴看板优先 A3。</p>
         <p>已有高清 PNG 或 JPEG 时，也可使用<a href="../references/print.md">本地打印脚本与验收说明</a>。印前检查每一页的中文、箭头和边距。</p>
+      </details>
+    </section>
+
+    <section id="walkthrough" class="wrap">
+      <h2>按步骤演练，遇到分支自己选</h2>
+      <p class="sub">先看主线短片，或打开交互版。交互版支持暂停、调速、跳步和回退，遇到多个出口时会等你选择。</p>
+      <div class="walk-tabs" role="group" aria-label="选择分步演示">
+        <button data-walk="flow" aria-pressed="true">流程推演</button>
+        <button data-walk="software" aria-pressed="false">软件操作</button>
+        <button data-walk="assembly" aria-pressed="false">分层装配</button>
+      </div>
+      <div class="example">
+        <div class="walk-screen">
+          <video id="walk-video" controls muted playsinline preload="none" aria-label="工单主线短片" poster="动态演示/flow/step-02.webp" src="动态演示/flow/demo.mp4"></video>
+          <a class="button primary" id="walk-open" target="_blank" rel="noopener" href="动态演示/flow/play.html">打开交互版 ↗</a>
+        </div>
+        <div class="detail" aria-live="polite">
+          <small id="walk-type">流程推演 · 4 步</small>
+          <h3 id="walk-title">客户工单如何升级与关闭</h3>
+          <p id="walk-note">第 2 步选择资料不全，退回一线补齐后重提。再选资料齐全，核对关单前的两项记录。</p>
+          <div class="links">
+            <a id="walk-html" href="动态演示/flow/play.html" download>离线 HTML ↓</a>
+            <a id="walk-mp4" href="动态演示/flow/demo.mp4" download>MP4 ↓</a>
+            <a id="walk-gif" href="动态演示/flow/preview.gif" download>GIF ↓</a>
+          </div>
+          <div class="prompt">
+            <div><strong>复用此演示</strong><button aria-controls="walk-request"><svg class="icon"><use href="#copy"/></svg><span>复制指令</span></button></div>
+            <p id="walk-request">用 $jk-smart-diagram 把工单制度做成离线交互演示，资料不全时允许退回补齐，另交付主线 MP4、GIF、逐步 SVG 和来源索引。</p>
+          </div>
+          <div class="links">
+            <a id="walk-spec" href="企业套图/current.json" download>输入规格</a>
+            <a id="walk-svg" href="动态演示/flow/step-02.svg" download>第 2 步 SVG</a>
+            <a id="walk-source" href="动态演示/flow/sources.md">来源索引</a>
+          </div>
+        </div>
+      </div>
+      <details>
+        <summary>怎样换成我的软件界面或装配资料？</summary>
+        <p>软件教程请准备同一版本的脱敏截图和操作结果。分层装配请提供板件编号、长宽厚、单位和批准的叠放顺序。示例为教学用途。页面不上传资料，也不操控真实软件。</p>
+        <p><a href="动态演示/README.md">逐步图稿与案例输入</a> · <a href="../references/walkthrough.md">使用说明</a> · <a href="#multi">跟着软件演示下载讲义</a></p>
       </details>
     </section>
 

@@ -250,3 +250,35 @@ function showKit(key) {
 }
 kitSheet.addEventListener("change", () => showKit(kitSheet.value));
 kitButtons.forEach(button => button.addEventListener("click", () => showKit(button.dataset.kit)));
+
+const walks = {
+  flow: ["客户工单如何升级与关闭", 4, "第 2 步选择资料不全，退回一线补齐后重提。再选资料齐全，核对关单前的两项记录。",
+    "把工单制度做成离线交互演示，资料不全时允许退回补齐"],
+  software: ["怎样下载 A4 工单讲义", 3, "试试放大红框中的控件。若看不到打印 PDF，回到第 1 步重选纸型。截图只供演练，实际下载请到多端图解区。",
+    "把附件中的同版截图做成软件操作演示，逐步标注控件位置、预期结果和失败时的返回路径"],
+  assembly: ["三层色块怎样叠合", 3, "对照每层的长宽厚，逐步放下中板、顶板。用上一步查看分离位置。教学示意未经工程审签，间距不代表尺寸。",
+    "按附件给出的板件长宽厚和叠放顺序做离线装配演示，保留编号、尺寸和待复核标记"]
+};
+const walkTabs = document.querySelectorAll("[data-walk]");
+walkTabs.forEach(button => button.addEventListener("click", () => {
+  const kind = button.dataset.walk;
+  const [title, count, note, prompt] = walks[kind];
+  const dir = "动态演示/" + kind + "/";
+  walkTabs.forEach(tab => tab.setAttribute("aria-pressed", String(tab === button)));
+  const video = find("#walk-video");
+  video.pause();
+  video.poster = dir + "step-02.webp";
+  video.src = dir + "demo.mp4";
+  video.setAttribute("aria-label", title + " · 主线短片");
+  find("#walk-type").textContent = button.textContent + " · " + count + " 步";
+  find("#walk-title").textContent = title;
+  find("#walk-note").textContent = note;
+  find("#walk-open").href = find("#walk-html").href = dir + "play.html";
+  find("#walk-gif").href = dir + "preview.gif";
+  find("#walk-mp4").href = dir + "demo.mp4";
+  find("#walk-spec").href = kind === "flow" ? "企业套图/current.json" : dir + "spec.json";
+  find("#walk-source").href = dir + "sources.md";
+  find("#walk-svg").href = dir + "step-02.svg";
+  find("#walk-request").textContent = "用 $jk-smart-diagram " + prompt + "，另交付主线 MP4、GIF、逐步 SVG 和来源索引。";
+  find('[aria-controls="walk-request"] span').textContent = "复制指令";
+}));

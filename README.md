@@ -6,11 +6,23 @@
 
 **运行入口** [SKILL.md](SKILL.md)
 
-**可视化使用指南** [在线浏览企业套图、八种专题图解、多端案例、现场海报与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
+**可视化使用指南** [在线浏览动态演示、企业套图、八种专题图解、多端案例、现场海报与画风对照](https://aifarmnote.com/jk-smart-diagram/) · [离线打开](demo/index.html)
 
 直接打开 `demo/index.html` 即可浏览，无需启动服务。页面按需加载 WebP 预览和矢量海报，点击预览可查看原图或打开打印 PDF。
 
 **作者** [Jacky Wu](references/author.md)
+
+## 动态演示、软件操作与装配图
+
+[在线体验三个案例](https://aifarmnote.com/jk-smart-diagram/#walkthrough) · [样张与输入](demo/动态演示/README.md) · [操作说明](references/walkthrough.md)
+
+> 用 $jk-smart-diagram 把客服工单做成可以自己选择退回路径的演示，另交付一段给新人看的主线视频。保留每一步的条款依据。
+
+在项目根目录用 Python 3.10+ 运行，打开生成的 play.html 即可离线演练。只导出交互流程和 SVG 时使用标准库。装好浏览器与视频依赖后加 `--media` 输出逐步 PNG、GIF 和无声 MP4。
+
+```sh
+python3 scripts/walkthrough.py demo/企业套图/current.json --output outputs/ticket-demo
+```
 
 ## 企业套图、制度换版与原生编辑
 

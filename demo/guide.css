@@ -248,12 +248,23 @@ footer .wrap { padding-block: 23px; justify-content: space-between }
 .kit-compare button { padding: 8px 13px; font-size: 14px; border: 1px solid var(--line); border-radius: 9px }
 .kit-compare button[aria-pressed=true] { color: white; border-color: var(--blue); background: var(--blue) }
 @media (min-width: 961px) {
-  nav { gap: clamp(8px, calc(6vw - 50px), 30px); white-space: nowrap }
+  nav { gap: clamp(8px, calc(6vw - 55px), 22px); white-space: nowrap }
 }
-@media (min-width: 961px) and (max-width: 1100px) {
+@media (min-width: 961px) and (max-width: 1190px) {
   .bar { flex-wrap: wrap; padding-top: 13px }
   nav { order: 1; width: 100%; justify-content: space-between; padding-block: 7px 13px }
 }
 @media (max-width: 650px) {
   .kit-compare button { flex: auto; padding-inline: 4px; font-size: 13px }
+}
+
+.walk-tabs { display: flex; align-items: center; gap: 8px; margin: 22px 0 }
+.walk-tabs button { font-size: 15px; padding: 7px 16px; font-weight: 550; border: 1px solid var(--line); border-radius: 22px }
+.walk-tabs button:hover { border-color: var(--blue) }
+.walk-tabs button[aria-pressed=true] { color: white; background: var(--blue); border-color: var(--blue) }
+.walk-screen { min-width: 0; display: grid; align-content: center; justify-items: center; gap: 22px; padding: 22px; background: var(--ice) }
+.walk-screen video { display: block; width: 100%; aspect-ratio: 16/9; border-radius: 10px; box-shadow: 0 4px 14px #10203b1a }
+@media (max-width: 650px) {
+  .walk-tabs button { flex: 1; padding-inline: 0; font-size: 14px }
+  .walk-screen { padding: 0 0 15px; gap: 15px }
 }

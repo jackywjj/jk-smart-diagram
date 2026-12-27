@@ -1,0 +1,56 @@
+<svg font-family="Noto Sans CJK SC, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>客户工单如何升级与关闭 · 登记并提交</title>
+  <rect x="0" y="0" width="1280" height="720" rx="0" fill="#F1F5F7" />
+  <text x="44" y="78" font-size="36" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">客户工单如何升级与关闭</text>
+  <text x="1236" y="73" font-size="21" font-weight="700" fill="#00675C" data-bg="#FFFFFF" text-anchor="end">流程推演    /    CS-01   1.1</text>
+  <rect x="38" y="118" width="728" height="550" rx="24" fill="#FFFFFF" />
+  <g id="scene">
+    <g id="node-submit" data-source="S1 S2">
+      <rect x="68" y="154" width="666" height="86" rx="14" fill="#00675C" />
+      <text x="94" y="205.0" font-size="24" font-weight="700" fill="#FFFFFF" data-bg="#00675C" text-anchor="start">01</text>
+      <text x="164" y="205.0" font-size="24" font-weight="700" fill="#FFFFFF" data-bg="#00675C" text-anchor="start">登记并提交</text>
+      <text x="510" y="205.0" font-size="24" font-weight="700" fill="#FFFFFF" data-bg="#00675C" text-anchor="start">一线客服</text>
+    </g>
+    <g id="edge-submit" data-to="review" data-source="S2">
+      <path d="M124 242v22" stroke="#00675C" stroke-width="3" />
+      <path d="M116 260h16l-8 10Z" fill="#00675C" />
+    </g>
+    <g id="node-review" data-source="S3">
+      <rect x="68" y="274" width="666" height="86" rx="14" fill="#E6F4F0" />
+      <text x="94" y="325.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">02</text>
+      <text x="164" y="325.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">核对资料</text>
+      <text x="510" y="325.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">二线支持</text>
+    </g>
+    <g id="edge-review" data-to="resolve" data-source="S3">
+      <path d="M124 362v22" stroke="#00675C" stroke-width="3" />
+      <path d="M116 380h16l-8 10Z" fill="#00675C" />
+    </g>
+    <g id="node-resolve" data-source="S3">
+      <rect x="68" y="394" width="666" height="86" rx="14" fill="#E6F4F0" />
+      <text x="94" y="445.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">03</text>
+      <text x="164" y="445.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">处理并回传</text>
+      <text x="510" y="445.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">二线支持</text>
+    </g>
+    <g id="edge-resolve" data-to="close" data-source="S3">
+      <path d="M124 482v22" stroke="#00675C" stroke-width="3" />
+      <path d="M116 500h16l-8 10Z" fill="#00675C" />
+    </g>
+    <g id="node-close" data-source="S4">
+      <rect x="68" y="514" width="666" height="86" rx="14" fill="#E6F4F0" />
+      <text x="94" y="565.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">04</text>
+      <text x="164" y="565.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">反馈并关单</text>
+      <text x="510" y="565.0" font-size="24" font-weight="700" fill="#102C38" data-bg="#E6F4F0" text-anchor="start">一线客服</text>
+    </g>
+  </g>
+  <g id="detail-submit" data-source="S1 S2">
+    <text x="810" y="184" font-size="23" font-weight="700" fill="#00675C" data-bg="#FFFFFF" text-anchor="start">01   /   04      一线客服</text>
+    <text x="810" y="249" font-size="32" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">登记并提交</text>
+    <text x="810" y="312.0" font-size="23" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">知识库无法解决时，登记并提交工单号、</text>
+    <text x="810" y="347.65" font-size="23" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">问题描述、复现信息及已尝试操作。</text>
+    <g id="route-0" data-to="review" data-source="S2">
+      <text x="810" y="478.0" font-size="20" font-weight="400" fill="#00675C" data-bg="#FFFFFF" text-anchor="start">提交二线 → 02</text>
+    </g>
+    <text x="810" y="651" font-size="18" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">合成示例 · 待业务复核</text>
+  </g>
+  <rect x="0" y="708" width="320.0" height="12" rx="0" fill="#00675C" />
+</svg>

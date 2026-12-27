@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>离线分步演示</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f7;color:#102c38;font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(100%,1080px);margin:auto;padding:0 16px 24px}
+button,select{font:inherit;cursor:pointer;border:1px solid #a9c6c8;color:#104d4a;background:white;padding:8px 14px;border-radius:9px}
+button:hover:not(:disabled){border-color:#00675c;background:#e6f4f0;color:#104d4a}
+button:disabled{opacity:.52;cursor:default}
+:focus-visible{outline:3px solid #db681f;outline-offset:2px}
+#stage svg{display:block;width:100%;height:auto}
+#stage{overflow:hidden}
+#focus{cursor:zoom-in;pointer-events:all}
+[data-layer]{transform-box:view-box}
+.controls,#routes,#steps{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:15px 0}
+#steps button{padding:6px 10px;font-size:14px}
+[aria-current=step],#play,#routes button:first-child{background:#00675c;color:white;border-color:#00675c}
+#routes button{text-align:left}
+#routes:empty{display:none}
+details{margin-top:20px;border-top:1px solid #c3d8dc;padding-top:12px}
+summary{cursor:pointer;font-weight:bold}
+h1,h2,p{margin:0}
+#transcript{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#status{color:#285657;font-size:14px}
+#steps{margin-top:0;padding-top:16px}
+#evidence{white-space:pre-line;overflow-wrap:anywhere;margin-top:10px}
+@media(max-width:760px){
+ main{padding:0 12px 20px}
+ #stage svg{margin:8px auto}
+ #transcript{position:static;width:auto;height:auto;clip-path:none}
+ h1{font-size:18px}h2{font-size:20px;color:#00675c;margin-top:8px}
+ .controls,#routes,#steps{gap:6px;margin:10px 0}
+ button,select{padding:8px 10px;font-size:15px}
+ #steps button{font-size:13px}
+ #status{width:100%}
+ #transcript p{font-size:16px}
+ #transcript small{color:#345455}
+}
+</style>
+<main>
+<div id="steps" role="group" aria-label="跳到指定步骤"></div>
+<div id="stage"></div>
+<div id="transcript" aria-live="polite"><h1></h1><small></small><h2></h2><strong id="dimensions"></strong><p></p></div>
+<div id="routes" role="group" aria-label="选择操作结果"></div>
+<div class="controls">
+<button id="zoom" hidden>放大控件</button><button id="back">上一步</button><button id="play">播放</button><button id="reset">重来</button>
+<select id="speed" aria-label="播放速度"><option value="0.5">0.5 倍</option><option value="1" selected>1 倍</option><option value="2">2 倍</option></select>
+<span id="status" role="status"></span>
+</div>
+<details><summary>本步依据与复核状态</summary><div id="evidence"></div></details>
+<noscript>分步播放需要 JavaScript，也可直接查看逐步 SVG。</noscript>
+</main>
+<script>
+"use strict";
+const data = {"title":"客户工单如何升级与关闭","document":"CS-01","version":"1.1","review":"合成示例 · 待业务复核","steps":[{"id":"submit","owner":"一线客服","title":"登记并提交","body":"知识库无法解决时，登记并提交工单号、问题描述、复现信息及已尝试操作。","source":["S1","S2"],"routes":[{"to":"review","label":"提交二线","source":["S2"]}]},{"id":"review","owner":"二线支持","title":"核对资料","body":"核对问题描述、复现信息及已尝试的操作。","source":["S3"],"routes":[{"to":"resolve","label":"资料齐全","source":["S3"]},{"to":"submit","label":"资料不全，在原单写明缺项，退一线补齐后重提","source":["S1","S2","S3"]}]},{"id":"resolve","owner":"二线支持","title":"处理并回传","body":"处理后，在原工单写回结论和建议动作。","source":["S3"],"routes":[{"to":"close","label":"交回一线","source":["S3"]}]},{"id":"close","owner":"一线客服","title":"反馈并关单","body":"按结论反馈客户，在原工单记录反馈时间和反馈渠道，再标记为已关闭。","source":["S4"],"routes":[]}],"sources":{"S1":"§1 触发与登记 · 一线客服无法按知识库解决客户问题时，登记问题描述、复现信息和已尝试的操作。工单被退回时，一线根据退回说明补齐缺项。","S2":"§2 提交二线 · 一线提交工单号、问题描述、复现信息和已尝试的操作给二线支持。补齐后的工单沿同一入口再次提交。","S3":"§3 核对与回传 · 二线核对问题描述、复现信息、已尝试操作。资料缺失时，二线在原工单写明缺项并退回一线补齐。资料齐全时，二线处理问题，将处理结论和建议动作写回原工单，再交回一线。","S4":"§4 关闭 · 一线按二线结论反馈客户，在原工单记录反馈时间和反馈渠道，再将工单标记为已关闭。"},"kind":"flow","frames":["\u003csvg font-family=\"Noto Sans CJK SC, sans-serif\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n  \u003ctitle>客户工单如何升级与关闭 · 登记并提交\u003c/title>\n  \u003crect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" rx=\"0\" fill=\"#F1F5F7\" />\n  \u003ctext x=\"44\" y=\"78\" font-size=\"36\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">客户工单如何升级与关闭\u003c/text>\n  \u003ctext x=\"1236\" y=\"73\" font-size=\"21\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"end\">流程推演    /    CS-01   1.1\u003c/text>\n  \u003crect x=\"38\" y=\"118\" width=\"728\" height=\"550\" rx=\"24\" fill=\"#FFFFFF\" />\n  \u003cg id=\"scene\">\n    \u003cg id=\"node-submit\" data-source=\"S1 S2\">\n      \u003crect x=\"68\" y=\"154\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#00675C\" />\n      \u003ctext x=\"94\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">01\u003c/text>\n      \u003ctext x=\"164\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">登记并提交\u003c/text>\n      \u003ctext x=\"510\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-submit\" data-to=\"review\" data-source=\"S2\">\n      \u003cpath d=\"M124 242v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 260h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-review\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"274\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">02\u003c/text>\n      \u003ctext x=\"164\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">核对资料\u003c/text>\n      \u003ctext x=\"510\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-review\" data-to=\"resolve\" data-source=\"S3\">\n      \u003cpath d=\"M124 362v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 380h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-resolve\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"394\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">03\u003c/text>\n      \u003ctext x=\"164\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">处理并回传\u003c/text>\n      \u003ctext x=\"510\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-resolve\" data-to=\"close\" data-source=\"S3\">\n      \u003cpath d=\"M124 482v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 500h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-close\" data-source=\"S4\">\n      \u003crect x=\"68\" y=\"514\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">04\u003c/text>\n      \u003ctext x=\"164\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">反馈并关单\u003c/text>\n      \u003ctext x=\"510\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n  \u003c/g>\n  \u003cg id=\"detail-submit\" data-source=\"S1 S2\">\n    \u003ctext x=\"810\" y=\"184\" font-size=\"23\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">01   /   04      一线客服\u003c/text>\n    \u003ctext x=\"810\" y=\"249\" font-size=\"32\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">登记并提交\u003c/text>\n    \u003ctext x=\"810\" y=\"312.0\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">知识库无法解决时，登记并提交工单号、\u003c/text>\n    \u003ctext x=\"810\" y=\"347.65\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">问题描述、复现信息及已尝试操作。\u003c/text>\n    \u003cg id=\"route-0\" data-to=\"review\" data-source=\"S2\">\n      \u003ctext x=\"810\" y=\"478.0\" font-size=\"20\" font-weight=\"400\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">提交二线 → 02\u003c/text>\n    \u003c/g>\n    \u003ctext x=\"810\" y=\"651\" font-size=\"18\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">合成示例 · 待业务复核\u003c/text>\n  \u003c/g>\n  \u003crect x=\"0\" y=\"708\" width=\"320.0\" height=\"12\" rx=\"0\" fill=\"#00675C\" />\n\u003c/svg>\n","\u003csvg font-family=\"Noto Sans CJK SC, sans-serif\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n  \u003ctitle>客户工单如何升级与关闭 · 核对资料\u003c/title>\n  \u003crect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" rx=\"0\" fill=\"#F1F5F7\" />\n  \u003ctext x=\"44\" y=\"78\" font-size=\"36\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">客户工单如何升级与关闭\u003c/text>\n  \u003ctext x=\"1236\" y=\"73\" font-size=\"21\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"end\">流程推演    /    CS-01   1.1\u003c/text>\n  \u003crect x=\"38\" y=\"118\" width=\"728\" height=\"550\" rx=\"24\" fill=\"#FFFFFF\" />\n  \u003cg id=\"scene\">\n    \u003cg id=\"node-submit\" data-source=\"S1 S2\">\n      \u003crect x=\"68\" y=\"154\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">01\u003c/text>\n      \u003ctext x=\"164\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">登记并提交\u003c/text>\n      \u003ctext x=\"510\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-submit\" data-to=\"review\" data-source=\"S2\">\n      \u003cpath d=\"M124 242v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 260h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-review\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"274\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#00675C\" />\n      \u003ctext x=\"94\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">02\u003c/text>\n      \u003ctext x=\"164\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">核对资料\u003c/text>\n      \u003ctext x=\"510\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-review\" data-to=\"resolve\" data-source=\"S3\">\n      \u003cpath d=\"M124 362v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 380h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-resolve\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"394\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">03\u003c/text>\n      \u003ctext x=\"164\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">处理并回传\u003c/text>\n      \u003ctext x=\"510\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-resolve\" data-to=\"close\" data-source=\"S3\">\n      \u003cpath d=\"M124 482v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 500h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-close\" data-source=\"S4\">\n      \u003crect x=\"68\" y=\"514\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">04\u003c/text>\n      \u003ctext x=\"164\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">反馈并关单\u003c/text>\n      \u003ctext x=\"510\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n  \u003c/g>\n  \u003cg id=\"detail-review\" data-source=\"S3\">\n    \u003ctext x=\"810\" y=\"184\" font-size=\"23\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">02   /   04      二线支持\u003c/text>\n    \u003ctext x=\"810\" y=\"249\" font-size=\"32\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">核对资料\u003c/text>\n    \u003ctext x=\"810\" y=\"312.0\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">核对问题描述、\u003c/text>\n    \u003ctext x=\"810\" y=\"347.65\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">复现信息及已尝试的操作。\u003c/text>\n    \u003cg id=\"route-0\" data-to=\"resolve\" data-source=\"S3\">\n      \u003ctext x=\"810\" y=\"478.0\" font-size=\"20\" font-weight=\"400\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">资料齐全 → 03\u003c/text>\n    \u003c/g>\n    \u003cg id=\"route-1\" data-to=\"submit\" data-source=\"S1 S2 S3\">\n      \u003ctext x=\"810\" y=\"518.0\" font-size=\"20\" font-weight=\"400\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">资料不全，在原单写明缺项，\u003c/text>\n      \u003ctext x=\"810\" y=\"549.0\" font-size=\"20\" font-weight=\"400\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">退一线补齐后重提 → 01\u003c/text>\n    \u003c/g>\n    \u003ctext x=\"810\" y=\"651\" font-size=\"18\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">合成示例 · 待业务复核\u003c/text>\n  \u003c/g>\n  \u003crect x=\"0\" y=\"708\" width=\"640.0\" height=\"12\" rx=\"0\" fill=\"#00675C\" />\n\u003c/svg>\n","\u003csvg font-family=\"Noto Sans CJK SC, sans-serif\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n  \u003ctitle>客户工单如何升级与关闭 · 处理并回传\u003c/title>\n  \u003crect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" rx=\"0\" fill=\"#F1F5F7\" />\n  \u003ctext x=\"44\" y=\"78\" font-size=\"36\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">客户工单如何升级与关闭\u003c/text>\n  \u003ctext x=\"1236\" y=\"73\" font-size=\"21\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"end\">流程推演    /    CS-01   1.1\u003c/text>\n  \u003crect x=\"38\" y=\"118\" width=\"728\" height=\"550\" rx=\"24\" fill=\"#FFFFFF\" />\n  \u003cg id=\"scene\">\n    \u003cg id=\"node-submit\" data-source=\"S1 S2\">\n      \u003crect x=\"68\" y=\"154\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">01\u003c/text>\n      \u003ctext x=\"164\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">登记并提交\u003c/text>\n      \u003ctext x=\"510\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-submit\" data-to=\"review\" data-source=\"S2\">\n      \u003cpath d=\"M124 242v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 260h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-review\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"274\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">02\u003c/text>\n      \u003ctext x=\"164\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">核对资料\u003c/text>\n      \u003ctext x=\"510\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-review\" data-to=\"resolve\" data-source=\"S3\">\n      \u003cpath d=\"M124 362v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 380h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-resolve\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"394\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#00675C\" />\n      \u003ctext x=\"94\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">03\u003c/text>\n      \u003ctext x=\"164\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">处理并回传\u003c/text>\n      \u003ctext x=\"510\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-resolve\" data-to=\"close\" data-source=\"S3\">\n      \u003cpath d=\"M124 482v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 500h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-close\" data-source=\"S4\">\n      \u003crect x=\"68\" y=\"514\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">04\u003c/text>\n      \u003ctext x=\"164\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">反馈并关单\u003c/text>\n      \u003ctext x=\"510\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n  \u003c/g>\n  \u003cg id=\"detail-resolve\" data-source=\"S3\">\n    \u003ctext x=\"810\" y=\"184\" font-size=\"23\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">03   /   04      二线支持\u003c/text>\n    \u003ctext x=\"810\" y=\"249\" font-size=\"32\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">处理并回传\u003c/text>\n    \u003ctext x=\"810\" y=\"312.0\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">处理后，在原工单写回结论和建议动作。\u003c/text>\n    \u003cg id=\"route-0\" data-to=\"close\" data-source=\"S3\">\n      \u003ctext x=\"810\" y=\"478.0\" font-size=\"20\" font-weight=\"400\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">交回一线 → 04\u003c/text>\n    \u003c/g>\n    \u003ctext x=\"810\" y=\"651\" font-size=\"18\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">合成示例 · 待业务复核\u003c/text>\n  \u003c/g>\n  \u003crect x=\"0\" y=\"708\" width=\"960.0\" height=\"12\" rx=\"0\" fill=\"#00675C\" />\n\u003c/svg>\n","\u003csvg font-family=\"Noto Sans CJK SC, sans-serif\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1280\" height=\"720\" viewBox=\"0 0 1280 720\">\n  \u003ctitle>客户工单如何升级与关闭 · 反馈并关单\u003c/title>\n  \u003crect x=\"0\" y=\"0\" width=\"1280\" height=\"720\" rx=\"0\" fill=\"#F1F5F7\" />\n  \u003ctext x=\"44\" y=\"78\" font-size=\"36\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">客户工单如何升级与关闭\u003c/text>\n  \u003ctext x=\"1236\" y=\"73\" font-size=\"21\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"end\">流程推演    /    CS-01   1.1\u003c/text>\n  \u003crect x=\"38\" y=\"118\" width=\"728\" height=\"550\" rx=\"24\" fill=\"#FFFFFF\" />\n  \u003cg id=\"scene\">\n    \u003cg id=\"node-submit\" data-source=\"S1 S2\">\n      \u003crect x=\"68\" y=\"154\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">01\u003c/text>\n      \u003ctext x=\"164\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">登记并提交\u003c/text>\n      \u003ctext x=\"510\" y=\"205.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-submit\" data-to=\"review\" data-source=\"S2\">\n      \u003cpath d=\"M124 242v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 260h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-review\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"274\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">02\u003c/text>\n      \u003ctext x=\"164\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">核对资料\u003c/text>\n      \u003ctext x=\"510\" y=\"325.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-review\" data-to=\"resolve\" data-source=\"S3\">\n      \u003cpath d=\"M124 362v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 380h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-resolve\" data-source=\"S3\">\n      \u003crect x=\"68\" y=\"394\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#E6F4F0\" />\n      \u003ctext x=\"94\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">03\u003c/text>\n      \u003ctext x=\"164\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">处理并回传\u003c/text>\n      \u003ctext x=\"510\" y=\"445.0\" font-size=\"24\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#E6F4F0\" text-anchor=\"start\">二线支持\u003c/text>\n    \u003c/g>\n    \u003cg id=\"edge-resolve\" data-to=\"close\" data-source=\"S3\">\n      \u003cpath d=\"M124 482v22\" stroke=\"#00675C\" stroke-width=\"3\" />\n      \u003cpath d=\"M116 500h16l-8 10Z\" fill=\"#00675C\" />\n    \u003c/g>\n    \u003cg id=\"node-close\" data-source=\"S4\">\n      \u003crect x=\"68\" y=\"514\" width=\"666\" height=\"86\" rx=\"14\" fill=\"#00675C\" />\n      \u003ctext x=\"94\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">04\u003c/text>\n      \u003ctext x=\"164\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">反馈并关单\u003c/text>\n      \u003ctext x=\"510\" y=\"565.0\" font-size=\"24\" font-weight=\"700\" fill=\"#FFFFFF\" data-bg=\"#00675C\" text-anchor=\"start\">一线客服\u003c/text>\n    \u003c/g>\n  \u003c/g>\n  \u003cg id=\"detail-close\" data-source=\"S4\">\n    \u003ctext x=\"810\" y=\"184\" font-size=\"23\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">04   /   04      一线客服\u003c/text>\n    \u003ctext x=\"810\" y=\"249\" font-size=\"32\" font-weight=\"700\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">反馈并关单\u003c/text>\n    \u003ctext x=\"810\" y=\"312.0\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">按结论反馈客户，在原工单记录反馈\u003c/text>\n    \u003ctext x=\"810\" y=\"347.65\" font-size=\"23\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">时间和反馈渠道，再标记为已关闭。\u003c/text>\n    \u003ctext x=\"810\" y=\"478\" font-size=\"21\" font-weight=\"700\" fill=\"#00675C\" data-bg=\"#FFFFFF\" text-anchor=\"start\">已到最后一步\u003c/text>\n    \u003ctext x=\"810\" y=\"651\" font-size=\"18\" font-weight=\"400\" fill=\"#102C38\" data-bg=\"#FFFFFF\" text-anchor=\"start\">合成示例 · 待业务复核\u003c/text>\n  \u003c/g>\n  \u003crect x=\"0\" y=\"708\" width=\"1280.0\" height=\"12\" rx=\"0\" fill=\"#00675C\" />\n\u003c/svg>\n"]};
+const {steps,frames} = data;
+const get = selector => document.querySelector(selector);
+const small = matchMedia("(max-width:760px)");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+const trail = [];
+let current = 0, timer = null;
+document.title = data.title;
+get("h1").textContent = data.title;
+function button(parent, text, action) {
+  const b = document.createElement("button");
+  b.textContent = text;
+  b.onclick = action;
+  get(parent).append(b);
+  return b;
+}
+const tabs = steps.map((s,i) => button("#steps", (i+1)+" · "+s.title, () => go(i)));
+function stop() {
+  clearTimeout(timer);
+  timer = null;
+  get("#play").textContent = current===steps.length-1 ? "重播" : "播放";
+  get("#status").textContent = steps[current].routes.length>1 ? "请先选择操作结果" :
+    current===steps.length-1 ? "演示结束" : "可逐步查看或播放";
+}
+function play() {
+  stop();
+  if (steps[current].routes.length !== 1) return;
+  get("#play").textContent = "暂停";
+  get("#status").textContent = "播放中";
+  timer = setTimeout(() => go(current+1, true), 4000/Number(get("#speed").value));
+}
+function display(previous) {
+  const step=steps[current];
+  const graphic = new DOMParser().parseFromString(frames[current], "image/svg+xml").documentElement;
+  if (small.matches) {
+    graphic.setAttribute("viewBox","38 118 728 550");
+    graphic.setAttribute("width",728);
+    graphic.setAttribute("height",550);
+  }
+  const zoom = get("#zoom");
+  zoom.hidden=data.kind!=="software";
+  zoom.textContent="放大控件";
+  const normal=graphic.getAttribute("viewBox");
+  zoom.onclick=()=>{
+    stop();
+    const svg=get("#stage svg");
+    const box=svg.querySelector("#focus").getBBox();
+    const width=Math.max(box.width+100,300);
+    const height=width*Number(svg.getAttribute("height"))/Number(svg.getAttribute("width"));
+    const view=[box.x+(box.width-width)/2,box.y+(box.height-height)/2,width,height];
+    const expand=svg.getAttribute("viewBox")===normal;
+    svg.setAttribute("viewBox",expand ? view.join(" ") : normal);
+    zoom.textContent=expand ? "还原视图" : "放大控件";
+  };
+  get("#stage").replaceChildren(document.importNode(graphic,true));
+  if (data.kind==="software") {
+    const focus=get("#focus");
+    focus.setAttribute("aria-label","切换控件放大视图");
+    focus.setAttribute("role","button");
+    focus.setAttribute("tabindex","0");
+    focus.onclick=()=>zoom.click();
+    focus.onkeydown=e=>{if (e.key==="Enter" || e.key===" ") { e.preventDefault(); zoom.click(); }};
+  }
+  if (!reduce.matches && previous!==current) {
+    if(data.kind==="assembly") {
+      get("#stage").querySelectorAll("[data-layer]").forEach(part=>{
+        const delta=Number(part.dataset.gap);
+        const start=Number(part.dataset.layer)>previous ? -delta : 0;
+        const end=Number(part.dataset.layer)>current ? -delta : 0;
+        if(start!==end) part.animate([{transform:"translateY("+start+"px)"},{transform:"translateY("+end+"px)"}],
+                                     {duration:650,easing:"ease-in-out"});
+      });
+    } else {
+      const el=document.getElementById(data.kind==="software" ? "focus" : "node-"+step.id);
+      el.animate([{transform:"translateX(-6px)"},{transform:"translateX(0)"}],{duration:360,easing:"ease-out"});
+    }
+  }
+  tabs.forEach((b,i) => b.setAttribute("aria-current", i===current ? "step" : "false"));
+  get("#transcript small").textContent=data.document+" · "+data.version+" · "+data.review;
+  get("h2").textContent=(current+1)+" / "+steps.length+"　"+step.title+" · "+step.owner;
+  if(data.kind==="assembly") get("#dimensions").textContent=step.id+" · 长宽厚 "+step.size.join(" × ")+" mm";
+  get("#transcript p").textContent=step.body;
+  get("#routes").replaceChildren();
+  step.routes.forEach(r=>{
+    const next=steps.findIndex(s=>s.id===r.to);
+    button("#routes",r.label+" → "+(next+1)+" "+steps[next].title,()=>go(next));
+  });
+  const refs=new Set(step.source.concat(step.routes.flatMap(r=>r.source)));
+  get("#evidence").textContent=[data.review,...[...refs].map(k=>k+" · "+data.sources[k])].join("\n");
+  get("#play").disabled=step.routes.length>1;
+  get("#back").disabled=trail.length===0;
+}
+function go(index, auto=false, remember=true) {
+  const previous=current;
+  if(remember && previous!==index) trail.push(previous);
+  current=index;
+  display(previous);
+  stop();
+  if(auto) play();
+}
+get("#play").onclick=()=>{
+  if(timer!==null) stop();
+  else if(current===steps.length-1){ trail.length=0; go(0,true,false); }
+  else play();
+};
+get("#reset").onclick=()=>{trail.length=0;go(0,false,false)};
+get("#back").onclick=()=>{if(trail.length)go(trail.pop(),false,false)};
+get("#speed").onchange=()=>{if(timer!==null)play()};
+small.addEventListener("change",()=>display(current));
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+go(0);
+</script>
+</html>

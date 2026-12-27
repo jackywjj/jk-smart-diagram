@@ -1,0 +1,49 @@
+<svg font-family="Noto Sans CJK SC, sans-serif" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>三层色块怎样叠合 · 先辨认底板</title>
+  <rect x="0" y="0" width="1280" height="720" rx="0" fill="#F1F5F7" />
+  <text x="44" y="78" font-size="36" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">三层色块怎样叠合</text>
+  <text x="1236" y="73" font-size="21" font-weight="700" fill="#00675C" data-bg="#FFFFFF" text-anchor="end">分层装配    /    BLOCK   R1</text>
+  <rect x="38" y="118" width="728" height="550" rx="24" fill="#FFFFFF" />
+  <g id="scene">
+    <path d="M286 154V600" stroke="#69858A" stroke-width="2" stroke-dasharray="6 7" />
+    <g id="part-P01" data-source="A B" transform="translate(0 0.00)" data-layer="0" data-gap="0.00">
+      <polygon fill="#17766E" points="325.67,574.73 87.63,508.61 87.63,543.88 325.67,610.00" />
+      <polygon fill="#10514C" points="484.37,530.65 325.67,574.73 325.67,610.00 484.37,565.92" />
+      <polygon fill="#98D8D0" points="246.33,464.53 484.37,530.65 325.67,574.73 87.63,508.61" />
+    </g>
+    <rect x="514" y="500" width="224" height="84" rx="10" fill="#E6F4F0" />
+    <rect x="529" y="520" width="16" height="16" rx="4" fill="#17766E" />
+    <text x="556" y="534" font-size="21" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">P01  底板</text>
+    <text x="529" y="566" font-size="17" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">120 × 80 × 16 mm</text>
+    <g id="part-P02" data-source="A B" transform="translate(0 -106.00)" data-layer="1" data-gap="106.00">
+      <polygon fill="#AF5913" points="317.74,530.65 119.37,475.55 119.37,510.82 317.74,565.92" />
+      <polygon fill="#874017" points="452.63,493.18 317.74,530.65 317.74,565.92 452.63,528.45" />
+      <polygon fill="#FFCF82" points="254.26,438.08 452.63,493.18 317.74,530.65 119.37,475.55" />
+    </g>
+    <rect x="514" y="343" width="224" height="84" rx="10" fill="#FFFFFF" />
+    <rect x="529" y="363" width="16" height="16" rx="4" fill="#AF5913" />
+    <text x="556" y="377" font-size="21" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">P02  中板</text>
+    <text x="529" y="409" font-size="17" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">100 × 68 × 16 mm</text>
+    <g id="part-P03" data-source="A B" transform="translate(0 -212.00)" data-layer="2" data-gap="212.00">
+      <polygon fill="#3466AE" points="309.80,486.57 151.11,442.49 151.11,477.76 309.80,521.84" />
+      <polygon fill="#274573" points="420.89,455.71 309.80,486.57 309.80,521.84 420.89,490.98" />
+      <polygon fill="#A4C8FF" points="262.20,411.63 420.89,455.71 309.80,486.57 151.11,442.49" />
+    </g>
+    <rect x="514" y="186" width="224" height="84" rx="10" fill="#FFFFFF" />
+    <rect x="529" y="206" width="16" height="16" rx="4" fill="#3466AE" />
+    <text x="556" y="220" font-size="21" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">P03  顶板</text>
+    <text x="529" y="252" font-size="17" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">80 × 56 × 16 mm</text>
+    <text x="68" y="646" font-size="18" font-weight="700" fill="#00675C" data-bg="#FFFFFF" text-anchor="start">教学示意   /   分离间距不代表尺寸</text>
+  </g>
+  <g id="detail-P01" data-source="A B">
+    <text x="810" y="184" font-size="23" font-weight="700" fill="#00675C" data-bg="#FFFFFF" text-anchor="start">01   /   03      底板</text>
+    <text x="810" y="249" font-size="32" font-weight="700" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">先辨认底板</text>
+    <text x="810" y="312.0" font-size="23" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">从下往上核对三块板。最宽的底板保持</text>
+    <text x="810" y="347.65" font-size="23" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">不动，另两块板沿中心线上下对齐。</text>
+    <g id="route-0" data-to="P02" data-source="B">
+      <text x="810" y="478.0" font-size="20" font-weight="400" fill="#00675C" data-bg="#FFFFFF" text-anchor="start">底板已定位 → 02</text>
+    </g>
+    <text x="810" y="651" font-size="18" font-weight="400" fill="#102C38" data-bg="#FFFFFF" text-anchor="start">原创教学模型 · 未经工程审签</text>
+  </g>
+  <rect x="0" y="708" width="426.6666666666667" height="12" rx="0" fill="#00675C" />
+</svg>

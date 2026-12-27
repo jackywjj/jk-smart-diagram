@@ -1,0 +1,33 @@
+{
+  "schema": 1, "kind": "software",
+  "title": "怎样下载 A4 工单讲义", "audience": "第一次使用图解工坊的讲师",
+  "document": "GUIDE", "version": "1.4", "review": "本地页面实测 · 截图演练",
+  "styleId": "DG-01", "targets": ["web"],
+  "sources": {
+    "F": "指南 #multi 的 #format，初始选中手机速查，选项 A4-01 为桌面讲义。",
+    "T": "同页 #multi-name，选择 A4-01 后标题为 A4 · 桌面讲义。",
+    "P": "同页 #multi-pdf，A4-01 对应多端图解/A4-01.pdf。非纸稿版隐藏 PDF 链接。"
+  },
+  "steps": [
+    {
+      "id": "format", "owner": "选择版式", "title": "打开版式菜单",
+      "body": "在多端图解区打开「按用途看版式」，选中「A4 · 桌面讲义」。",
+      "source": ["F"], "screen": "select.png", "box": [22,40,220,46],
+      "routes": [{"to": "paper", "label": "已选择 A4", "source": ["F"]}]
+    },
+    {
+      "id": "paper", "owner": "核对纸型", "title": "检查讲义标题",
+      "body": "右侧标题应显示 A4。若切换了网页风格，请重新选择纸型。",
+      "source": ["T","P"], "screen": "paper.png", "box": [31,77,167,36],
+      "routes": [
+        {"to": "download", "label": "标题正确", "source": ["T"]},
+        {"to": "format", "label": "没有 PDF，返回重选", "source": ["P"]}
+      ]
+    },
+    {
+      "id": "download", "owner": "下载文件", "title": "点击打印 PDF",
+      "body": "点击原页面的「打印 PDF」。核对 A4-01.pdf，按实际大小打印。",
+      "source": ["P"], "screen": "paper.png", "box": [255,199,79,24], "routes": []
+    }
+  ]
+}
