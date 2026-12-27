@@ -12,6 +12,22 @@
 
 **作者** [Jacky Wu](references/author.md)
 
+## 同一份流程，手机、投影和打印分别排版
+
+[切换九种输出规格与十二种 DG 风格](demo/index.html#multi) · [样例与检查记录](demo/多端图解/README.md) · [完整使用说明](references/diagram.md)
+
+> 用 $jk-smart-diagram 根据附件客服 SOP 制作手机 9:16 速查图、16:9 投影版和 A4 讲义。采用 DG-01 极简商务，保留资料缺失时的返回步骤。核对来源和版面，交付 SVG、PNG、打印 PDF 和来源表。
+
+提供原始资料，助手负责整理规格。有序流程按目标分别排版，手机纵排，投影横排，3:4 组图按步骤分页。还可选公众号长图、网页、2K、4K 和 A3。复杂泳道、课程概念和工程剖面继续用专项规则制图。直接试跑包内示例可用以下命令。
+
+```sh
+python3 scripts/diagram.py demo/多端图解/spec.json --output outputs/cs01
+python3 scripts/diagram.py demo/多端图解/spec.json --check outputs/cs01
+python3 scripts/check_diagram.py outputs/cs01/mobile-01.svg --width 390
+```
+
+前两条只需 Python 3.10+。第三条需要 Playwright 和本机 Chrome。第一条加 `--proof` 可在生成时实测并导出 PNG 与纸张 PDF，输出目录须为新目录。PNG、PDF 独立检查分别需 Pillow、PyMuPDF。业务结论、实际打印和扫码另验。
+
 ## 使用与交付
 
 - **使用方式** 提供企业 SOP、作业指导书、岗位操作手册、教程、教案或技术材料，并说明受众、图的用途及目标尺寸。可指定 PB 画风、独立配色或其原始变体。工程剖面需已确认、可获准使用的几何基准。

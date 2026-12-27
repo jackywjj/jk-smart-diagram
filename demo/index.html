@@ -27,7 +27,7 @@
         </svg>Jacky的图解工坊
       </a>
       <nav aria-label="指南目录">
-        <a href="#start">快速上手</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
+        <a href="#start">快速上手</a><a href="#multi">多端图解</a><a href="#posters">现场海报</a><a href="#examples">案例图册</a><a href="#styles">画风对照</a><a href="#assets">模型与素材</a>
       </nav>
       <a class="source" href="../SKILL.md" target="_blank" rel="noopener">SKILL.md <svg class="icon"><use href="#open"/></svg></a>
     </div>
@@ -42,7 +42,7 @@
           <p>从企业 SOP、操作手册到课程讲义，用可编辑的图解讲清每一步、每次交接和每个判断。</p>
           <div class="actions">
             <a class="button primary" href="#start">快速上手 <svg class="icon"><use href="#arrow"/></svg></a>
-            <a class="button" href="#examples">浏览案例</a>
+            <a class="button" href="#multi">试选版式</a>
           </div>
         </div>
         <figure class="sheet">
@@ -80,6 +80,74 @@
         <summary>普通教程、板书也可以只交付打印 PDF 吗？</summary>
         <p>可以。在指令里说明纸型、方向和页序，例如「将这份教程做成 A4 横向可打印 PDF，按操作顺序合并，每张图一页，只交付 PDF」。未指定纸型时，讲义和手填单优先 A4，张贴看板优先 A3。</p>
         <p>已有高清 PNG 或 JPEG 时，也可使用<a href="../references/print.md">本地打印脚本与验收说明</a>。印前检查每一页的中文、箭头和边距。</p>
+      </details>
+    </section>
+
+    <section id="multi" class="wrap">
+      <h2>一份工单流程，分端排版</h2>
+      <p class="sub">对照同一份客服 SOP。选版式看步骤如何排列，选风格看 12 种网页稿。留意第 02 步的两条去向。</p>
+      <div class="switches">
+        <label>按用途看版式
+          <select id="format">
+            <option value="mobile-01">手机速查 · 9:16</option>
+            <option value="social-01">小红书 · 3:4 上篇</option>
+            <option value="social-02">小红书 · 3:4 下篇</option>
+            <option value="wechat-01">公众号 · 长图</option>
+            <option value="web-01">网页 · 横向</option>
+            <option value="slide-01">投影 · 16:9</option>
+            <option value="2k-01">2K · 2560 × 1440</option>
+            <option value="4k-01">4K · 3840 × 2160</option>
+            <option value="A4-01">A4 · 桌面讲义</option>
+            <option value="A3-01">A3 · 现场看板</option>
+          </select>
+        </label>
+        <label>按风格看网页稿
+          <select id="dg">
+            <option value="">选择 DG 风格</option>
+            <option value="web-01">DG-01 极简商务</option>
+            <option value="DG-02">DG-02 咨询报告</option>
+            <option value="DG-03">DG-03 科技蓝图</option>
+            <option value="DG-04">DG-04 工程制图</option>
+            <option value="DG-05">DG-05 黑白技术手册</option>
+            <option value="DG-06">DG-06 彩色模块化</option>
+            <option value="DG-07">DG-07 手绘白板</option>
+            <option value="DG-08">DG-08 等距三维</option>
+            <option value="DG-09">DG-09 杂志信息图</option>
+            <option value="DG-10">DG-10 深色科技</option>
+            <option value="DG-11">DG-11 日式说明书</option>
+            <option value="DG-12">DG-12 像素图解</option>
+          </select>
+        </label>
+      </div>
+      <div class="example">
+        <a class="multi-image" href="多端图解/mobile-01.png" target="_blank" rel="noopener">
+          <img loading="lazy" decoding="async" alt="工单流程手机速查版" src="多端图解/mobile-01.webp">
+        </a>
+        <div class="detail" aria-live="polite">
+          <small id="multi-info">CS-01 / v1.0</small>
+          <h3 id="multi-name">手机速查 · 9:16</h3>
+          <p id="multi-tip">四步纵排，资料不全退回第 01 步。</p>
+          <div class="links">
+            <a id="multi-svg" href="多端图解/mobile-01.svg" target="_blank" rel="noopener" download>可编辑 SVG ↓</a>
+            <a id="multi-png" href="多端图解/mobile-01.png" target="_blank" rel="noopener" download>高清 PNG ↓</a>
+            <a id="multi-pdf" href="多端图解/A4-01.pdf" hidden target="_blank" rel="noopener" download>打印 PDF ↓</a>
+          </div>
+          <div class="prompt">
+            <div><strong>复用此版</strong><button aria-controls="multi-request"><svg class="icon"><use href="#copy"/></svg><span>复制指令</span></button></div>
+            <p id="multi-request">用 $jk-smart-diagram 把附件 SOP 做成手机速查图，标明责任人、退回条件和步骤编号。</p>
+          </div>
+          <div class="links">
+            <a href="企业SOP样例/01-客服工单/sop.md">原始 SOP</a>
+            <a href="多端图解/spec.json" target="_blank" rel="noopener" download>制图规格</a>
+            <a href="多端图解/sources.md">来源索引</a>
+            <a href="多端图解/README.md">检查记录</a>
+          </div>
+        </div>
+      </div>
+      <details>
+        <summary>怎样一次生成多个版本，检查结果怎么看？</summary>
+        <p>附上现行文件，说明「分别做成手机 9:16、16:9 投影和 A4 讲义，沿用同一组步骤编号，检查来源、分支和文字边界」。手机竖排，投影横排，纸稿按实际纸型导出。需要换色时可再说「沿用 DG-01 版式，改用 DG-03 配色」。</p>
+        <p>本例资料齐全时从 02 进入 03，缺项退回 01，补齐后重新提交。程序能查引用和排版，仍需业务人员确认实际规则。<a href="../references/diagram.md">查看规格、命令和验收范围</a></p>
       </details>
     </section>
 

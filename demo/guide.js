@@ -128,3 +128,39 @@ function updateAsset() {
 }
 [assetKind, position, assetWidth, assetFit].forEach(control => control.addEventListener("input", updateAsset));
 updateAsset();
+
+const format = find("#format");
+const dg = find("#dg");
+function showSheet() {
+  const name = dg.value || format.value;
+  const style = name.startsWith("DG") ? name : "DG-01";
+  const target = format.selectedOptions[0].textContent;
+  const title = dg.value ? dg.selectedOptions[0].textContent : target;
+  const paper = name.startsWith("A");
+  const stem = "多端图解/" + name;
+  const picture = find(".multi-image img");
+  picture.src = stem + ".webp";
+  picture.alt = "工单流程 · " + title;
+  find(".multi-image").href = find("#multi-png").href = stem + ".png";
+  find("#multi-svg").href = stem + ".svg";
+  find("#multi-pdf").hidden = !paper;
+  if (paper) find("#multi-pdf").href = stem + ".pdf";
+  find("#multi-name").textContent = title;
+  find("#multi-info").textContent = "CS-01 / v1.0 · " + (dg.value ? "网页横版" : style);
+  const tips = {
+    mobile: "四步纵排。手机全宽查看时，沿编号看交接，缺项就回到 01 补齐。",
+    social: "两张一组。上篇讲提交与退回，下篇讲处理与关单。切换上、下篇分别下载。",
+    wechat: "按正文长度决定图高，逐步往下读，保留退回条件。"
+  };
+  find("#multi-tip").textContent = tips[name.split("-")[0]] || (paper ?
+    "按纸型重新排版，下载 PDF 后按实际大小打印。张贴或分发前请试印。" :
+    "横向看四步交接。对照第 02 步，资料齐全进入 03，缺项退回 01。点图放大。");
+  const use = name.startsWith("social") ? "小红书 3:4 组图" : target;
+  find("#multi-request").textContent = "用 $jk-smart-diagram 把附件 SOP 做成" + use +
+    "，采用 " + style + "。标明岗位、分支条件和返回编号，核对条款、字号及文字边界。交付 SVG、PNG、来源索引" +
+    (paper ? "和打印 PDF。" : "。");
+  find('[aria-controls="multi-request"] span').textContent = "复制指令";
+}
+format.addEventListener("change", () => { dg.value = ""; showSheet(); });
+dg.addEventListener("change", () => { format.value = "web-01"; showSheet(); });
+showSheet();

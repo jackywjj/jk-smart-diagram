@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440" role="img">
+  <title>客户工单如何升级与关闭</title>
+  <desc>一线客服与二线支持 · 合成示例 · 待业务复核</desc>
+  <rect x="0" y="0" width="1080" height="1440" fill="#EDF4F3" rx="0" stroke="none" stroke-width="0" />
+  <rect x="60" y="31" width="11" height="35" fill="#00675C" rx="0" stroke="none" stroke-width="0" />
+  <text x="86" y="62" fill="#00675C" font-size="40" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#EDF4F3">CS-01 / v1.0</text>
+  <text x="1020" y="62" fill="#132F39" font-size="37" font-weight="700" text-anchor="end" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#EDF4F3">02 / 02</text>
+  <text x="60" y="181" fill="#132F39" font-size="64" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#EDF4F3">客户工单如何升级与关闭</text>
+  <text x="60" y="1392" fill="#132F39" font-size="37" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#EDF4F3">合成示例 · 待业务复核</text>
+  <text x="1020" y="1392" fill="#00675C" font-size="35" font-weight="700" text-anchor="end" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#EDF4F3">DG-01</text>
+  <g data-source="S3" id="resolve">
+    <rect x="60" y="238" width="960" height="412" fill="#FFFFFF" rx="20" stroke="#00675C" stroke-width="1" />
+    <rect x="81" y="344" width="75" height="70" fill="#00675C" rx="35" stroke="none" stroke-width="0" />
+    <text x="119" y="395" fill="#FFFFFF" font-size="44" font-weight="700" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#00675C">03</text>
+    <text x="174" y="394" fill="#00675C" font-size="48" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">处理并回传 · 二线支持</text>
+    <text x="174" y="456" fill="#132F39" font-size="44" font-weight="400" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">处理后，在原工单写回结论和建议动作。</text>
+    <g id="edge-resolve-0" data-to="close" data-source="S3">
+      <text x="174" y="516" fill="#00675C" font-size="44" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">交回一线 → 04</text>
+      <path stroke-width="4" d="M-8.7 0H8.7 M0 -6.611999999999999L8.7 0L0 6.611999999999999" transform="translate(117.2 664.5) rotate(90)" stroke="#00675C" fill="none" />
+    </g>
+  </g>
+  <g data-source="S4" id="close">
+    <rect x="60" y="679" width="960" height="412" fill="#FFFFFF" rx="20" stroke="#00675C" stroke-width="1" />
+    <rect x="81" y="785" width="75" height="70" fill="#00675C" rx="35" stroke="none" stroke-width="0" />
+    <text x="119" y="836" fill="#FFFFFF" font-size="44" font-weight="700" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#00675C">04</text>
+    <text x="174" y="835" fill="#00675C" font-size="48" font-weight="700" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">反馈并关单 · 一线客服</text>
+    <text x="174" y="897" fill="#132F39" font-size="44" font-weight="400" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">按结论反馈客户，在原工单记录</text>
+    <text x="174" y="957" fill="#132F39" font-size="44" font-weight="400" text-anchor="start" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-bg="#FFFFFF">反馈时间，再标记为已关闭。</text>
+  </g>
+</svg>

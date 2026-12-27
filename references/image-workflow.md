@@ -64,6 +64,6 @@ python3.11 scripts/compose.py --assets assets.local.json --base outputs/figure.s
 python3.11 scripts/compose.py --assets assets.local.json --base outputs/base.png --output outputs/preview.png
 ```
 
-- 优先在本地可信、自包含且 viewBox 从 `0 0` 开始的 SVG 源稿上合成。每项素材为可独立移动的内嵌 image 元素，再由最终 SVG 渲染预览。位图模式仅输出 PNG，另保留编辑源稿。
+- 底稿先通过[静态 SVG 检查](diagram.md)，拒绝脚本、事件、外链资源和复杂样式，预检不能替代来源审核。优先在本地可信、自包含且 viewBox 从 `0 0` 开始的 SVG 源稿上合成。每项素材为可独立移动的内嵌 image 元素，再由最终 SVG 渲染预览。位图模式仅输出 PNG，另保留编辑源稿。
 - 脚本检查边界及二维码与其他素材的重叠。脚本无法判断底图的内容或主体是否完整，必须渲染复核。对照原稿检查是否遮挡正文、箭头、标注和静区。按实际投放尺寸扫码，核对客户确认的目标。未验证时标「待复核」。
 - 在本地 sources.md 记录素材 ID、指定文件及版本、脚本打印的原件 SHA-256、最终坐标和尺寸、适配与裁切方式、授权范围与复核状态。交付前检查元数据，避免带出私有路径、密钥及内部回执。

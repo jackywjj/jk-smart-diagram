@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "title": "客户工单如何升级与关闭",
+  "audience": "一线客服与二线支持",
+  "document": "CS-01",
+  "version": "1.0",
+  "review": "合成示例 · 待业务复核",
+  "styleId": "DG-01",
+  "targets": ["mobile", "social", "wechat", "slide", "2k", "4k", "web", "A4", "A3"],
+  "sources": {
+    "S1": "§1 触发与登记",
+    "S2": "§2 提交二线",
+    "S3": "§3 核对与回传",
+    "S4": "§4 关闭"
+  },
+  "steps": [
+    {
+      "id": "submit", "owner": "一线客服", "title": "登记并提交",
+      "body": "知识库无法解决时，登记并提交工单号、问题描述、复现信息及已尝试操作。",
+      "source": ["S1", "S2"],
+      "routes": [{"to": "review", "label": "提交二线", "source": ["S2"]}]
+    },
+    {
+      "id": "review", "owner": "二线支持", "title": "核对资料",
+      "body": "核对问题描述、复现信息及已尝试的操作。",
+      "source": ["S3"],
+      "routes": [
+        {"to": "resolve", "label": "资料齐全", "source": ["S3"]},
+        {"to": "submit", "label": "资料不全，在原单写明缺项，退一线补齐后重提", "source": ["S1", "S2", "S3"]}
+      ]
+    },
+    {
+      "id": "resolve", "owner": "二线支持", "title": "处理并回传",
+      "body": "处理后，在原工单写回结论和建议动作。",
+      "source": ["S3"],
+      "routes": [{"to": "close", "label": "交回一线", "source": ["S3"]}]
+    },
+    {
+      "id": "close", "owner": "一线客服", "title": "反馈并关单",
+      "body": "按结论反馈客户，在原工单记录反馈时间，再标记为已关闭。",
+      "source": ["S4"], "routes": []
+    }
+  ]
+}

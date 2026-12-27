@@ -136,7 +136,8 @@ def compose(base, layers, output=None):
     if svg:
         ET.register_namespace("", SVG)
         ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
-        root = ET.parse(base).getroot()
+        from check_diagram import check_svg
+        root = check_svg(base.read_text(encoding="utf-8"), editable=False)
         if root.tag != f"{{{SVG}}}svg" or set(layers).intersection(e.get("id") for e in root.iter()):
             raise ValueError("需要有效的 SVG 底稿，且素材 id 不得与原稿重复")
         view = root.get("viewBox", "").replace(",", " ").split()
